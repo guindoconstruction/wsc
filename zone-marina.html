@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zone Marina - Secteur Lacustre</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0f172a;
+            color: #e2e8f0;
+        }
+        
+        .nav-tab {
+            padding: 8px 16px;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: 500;
+            transition: all 0.2s;
+            border: none;
+            background: transparent;
+            color: #64748b;
+            cursor: pointer;
+        }
+        
+        .nav-tab.active {
+            background-color: #1e40af;
+            color: #ffffff;
+        }
+        
+        .nav-tab:hover:not(.active) {
+            background-color: #1e293b;
+            color: #94a3b8;
+        }
+        
+        .metric-card {
+            background: #1e293b;
+            border-radius: 8px;
+            padding: 16px;
+            border: 1px solid #334155;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .metric-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+        }
+        
+        .metric-info {
+            flex: 1;
+        }
+        
+        .metric-value {
+            font-size: 18px;
+            font-weight: 600;
+            color: #ffffff;
+            margin-bottom: 2px;
+        }
+        
+        .metric-label {
+            font-size: 12px;
+            color: #64748b;
+        }
+        
+        .metric-unit {
+            font-size: 12px;
+            color: #64748b;
+            margin-left: 4px;
+        }
+
+        .phase-card {
+            background: #1e293b;
+            border-radius: 8px;
+            padding: 16px;
+            border: 1px solid #334155;
+            margin-bottom: 16px;
+        }
+
+        .phase-header {
+            display: flex;
+            justify-content: between;
+            align-items: center;
+            margin-bottom: 12px;
+        }
+
+        .phase-title {
+            font-size: 16px;
+            font-weight: 600;
+            color: #ffffff;
+        }
+
+        .phase-duration {
+            background: #3b82f6;
+            color: white;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: 500;
+        }
+
+        .phase-cost {
+            background: #10b981;
+            color: white;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: 500;
+        }
+
+        .phase-content {
+            color: #94a3b8;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="bg-slate-900 border-b border-slate-700">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center space-x-4">
+                    <a href="world-state-city.html" class="text-slate-400 hover:text-white">
+                        ← Retour à World State City
+                    </a>
+                    <span class="text-slate-300">- Zone Marina</span>
+                </div>
+                
+                <!-- Navigation Tabs -->
+                <div class="flex items-center space-x-1">
+                    <a href="zone-marina.html" class="nav-tab active">Zone</a>
+                    <a href="couts-et-timeline-marina.html" class="nav-tab">Coûts et Timeline</a>
+                    <a href="financier-marina.html" class="nav-tab">Financier</a>
+                    <a href="esg-marina.html" class="nav-tab">ESG</a>
+                    <a href="plans-marina.html" class="nav-tab">Plans</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <div class="mb-8">
+            <h2 class="text-3xl font-bold text-white mb-2">
+                🌊 Zone Marina
+            </h2>
+            <p class="text-slate-400">
+                Code: WSC-Z25006 | Position: Lacustre | 53 bâtiments/équipements
+            </p>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-4">
+            <!-- Surface totale -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #10b981;">🏞️</div>
+                <div class="metric-info">
+                    <div class="metric-value">11.65<span class="metric-unit">ha</span></div>
+                    <div class="metric-label">Surface totale</div>
+                </div>
+            </div>
+
+            <!-- Surface constructible -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #3b82f6;">🏗️</div>
+                <div class="metric-info">
+                    <div class="metric-value">7<span class="metric-unit">ha</span></div>
+                    <div class="metric-label">Surface constructible (60%)</div>
+                </div>
+            </div>
+
+            <!-- Surface bâtie totale au sol -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #f59e0b;">🏢</div>
+                <div class="metric-info">
+                    <div class="metric-value">25 335<span class="metric-unit">m²</span></div>
+                    <div class="metric-label">Surface bâtie au sol</div>
+                </div>
+            </div>
+
+            <!-- Surface bâtie totale en hauteur -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #ef4444;">🏗️</div>
+                <div class="metric-info">
+                    <div class="metric-value">28 500<span class="metric-unit">m²</span></div>
+                    <div class="metric-label">Surface bâtie en hauteur</div>
+                </div>
+            </div>
+
+            <!-- Coefficient d'occupation sols -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #8b5cf6;">📏</div>
+                <div class="metric-info">
+                    <div class="metric-value">0.218</div>
+                    <div class="metric-label">Coefficient occupation sols</div>
+                </div>
+            </div>
+
+            <!-- Nombre total d'assets -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #06b6d4;">🏛️</div>
+                <div class="metric-info">
+                    <div class="metric-value">53</div>
+                    <div class="metric-label">Bâtiments/Équipements</div>
+                </div>
+            </div>
+
+            <!-- Densité de construction -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #a855f7;">📊</div>
+                <div class="metric-info">
+                    <div class="metric-value">2 176<span class="metric-unit">m²/ha</span></div>
+                    <div class="metric-label">Densité construction</div>
+                </div>
+            </div>
+
+            <!-- Espaces verts -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #22c55e;">🌳</div>
+                <div class="metric-info">
+                    <div class="metric-value">2.91<span class="metric-unit">ha</span></div>
+                    <div class="metric-label">Espaces verts (25%)</div>
+                </div>
+            </div>
+
+            <!-- Voirie interne -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #14b8a6;">🛣️</div>
+                <div class="metric-info">
+                    <div class="metric-value">2.0<span class="metric-unit">km</span></div>
+                    <div class="metric-label">Voirie interne</div>
+                </div>
+            </div>
+
+            <!-- Places de parking -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #6366f1;">🅿️</div>
+                <div class="metric-info">
+                    <div class="metric-value">350</div>
+                    <div class="metric-label">Places parking (30% couvertes)</div>
+                </div>
+            </div>
+
+            <!-- Espaces piétons -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #f97316;">🚶</div>
+                <div class="metric-info">
+                    <div class="metric-value">17 000<span class="metric-unit">m²</span></div>
+                    <div class="metric-label">Espaces piétons</div>
+                </div>
+            </div>
+
+            <!-- Pistes cyclables -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #a855f7;">🚴</div>
+                <div class="metric-info">
+                    <div class="metric-value">1.2<span class="metric-unit">km</span></div>
+                    <div class="metric-label">Pistes cyclables</div>
+                </div>
+            </div>
+
+            <!-- Plans d'eau/bassins -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #06b6d4;">💧</div>
+                <div class="metric-info">
+                    <div class="metric-value">0<span class="metric-unit">m²</span></div>
+                    <div class="metric-label">Plans d'eau/bassins internes</div>
+                </div>
+            </div>
+
+            <!-- Longueur réseaux électriques -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #facc15;">⚡</div>
+                <div class="metric-info">
+                    <div class="metric-value">5.8<span class="metric-unit">km</span></div>
+                    <div class="metric-label">Réseaux électriques</div>
+                </div>
+            </div>
+
+            <!-- Longueur réseaux eau -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #3b82f6;">🚰</div>
+                <div class="metric-info">
+                    <div class="metric-value">5.8<span class="metric-unit">km</span></div>
+                    <div class="metric-label">Réseaux eau</div>
+                </div>
+            </div>
+
+            <!-- Longueur réseaux assainissement -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #7c2d12;"> канализа</div>
+                <div class="metric-info">
+                    <div class="metric-value">5.8<span class="metric-unit">km</span></div>
+                    <div class="metric-label">Réseaux assainissement</div>
+                </div>
+            </div>
+
+            <!-- Longueur réseaux télécoms -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #c026d3;">📡</div>
+                <div class="metric-info">
+                    <div class="metric-value">5.8<span class="metric-unit">km</span></div>
+                    <div class="metric-label">Réseaux télécoms</div>
+                </div>
+            </div>
+
+            <!-- Postes de transformation -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #fbbf24;">🔌</div>
+                <div class="metric-info">
+                    <div class="metric-value">2</div>
+                    <div class="metric-label">Postes de transformation</div>
+                </div>
+            </div>
+
+            <!-- Stations de traitement -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #059669;">🧪</div>
+                <div class="metric-info">
+                    <div class="metric-value">1</div>
+                    <div class="metric-label">Stations de traitement</div>
+                </div>
+            </div>
+
+            <!-- Entrées/sorties zone -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #dc2626;">🚪</div>
+                <div class="metric-info">
+                    <div class="metric-value">1</div>
+                    <div class="metric-label">Accès principal</div>
+                </div>
+            </div>
+
+            <!-- Capacité de circulation -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #f59e0b;">🚗</div>
+                <div class="metric-info">
+                    <div class="metric-value">900<span class="metric-unit">véhicules/h</span></div>
+                    <div class="metric-label">Capacité circulation</div>
+                </div>
+            </div>
+
+            <!-- Navettes internes -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #10b981;">🚐</div>
+                <div class="metric-info">
+                    <div class="metric-value">2</div>
+                    <div class="metric-label">Navettes électriques (12 places)</div>
+                </div>
+            </div>
+
+            <!-- Distance centre-ville -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #6366f1;">📍</div>
+                <div class="metric-info">
+                    <div class="metric-value">3<span class="metric-unit">km</span></div>
+                    <div class="metric-label">Distance centre-ville</div>
+                </div>
+            </div>
+
+            <!-- Centrale énergétique -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #dc2626;">💡</div>
+                <div class="metric-info">
+                    <div class="metric-value">1.2<span class="metric-unit">MW</span></div>
+                    <div class="metric-label">Centrale énergétique</div>
+                </div>
+            </div>
+
+            <!-- Station d'épuration locale -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #2563eb;">🌊</div>
+                <div class="metric-info">
+                    <div class="metric-value">600<span class="metric-unit">m³/jour</span></div>
+                    <div class="metric-label">Station épuration locale</div>
+                </div>
+            </div>
+
+            <!-- Collecte déchets -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #6b7280;">🗑️</div>
+                <div class="metric-info">
+                    <div class="metric-value">1.2<span class="metric-unit">tonnes/jour</span></div>
+                    <div class="metric-label">Collecte déchets</div>
+                </div>
+            </div>
+
+            <!-- Poste de secours -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #ef4444;">🚒</div>
+                <div class="metric-info">
+                    <div class="metric-value">1</div>
+                    <div class="metric-label">Poste de secours</div>
+                </div>
+            </div>
+
+            <!-- Centre de service mutualisé -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #4b5563;">🛠️</div>
+                <div class="metric-info">
+                    <div class="metric-value">1</div>
+                    <div class="metric-label">Centre de service mutualisé</div>
+                </div>
+            </div>
+
+            <!-- Espaces de stockage communs -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #9ca3af;">📦</div>
+                <div class="metric-info">
+                    <div class="metric-value">500<span class="metric-unit">m²</span></div>
+                    <div class="metric-label">Stockage communs</div>
+                </div>
+            </div>
+
+            <!-- Production énergies renouvelables -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #22c55e;">☀️</div>
+                <div class="metric-info">
+                    <div class="metric-value">0.5<span class="metric-unit">MW</span></div>
+                    <div class="metric-label">Énergies renouvelables</div>
+                </div>
+            </div>
+
+            <!-- Taux d'autonomie énergétique -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #f59e0b;">🔋</div>
+                <div class="metric-info">
+                    <div class="metric-value">20<span class="metric-unit">%</span></div>
+                    <div class="metric-label">Autonomie énergétique</div>
+                </div>
+            </div>
+
+            <!-- Gestion eaux pluviales -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #0ea5e9;">🌧️</div>
+                <div class="metric-info">
+                    <div class="metric-value">3 000<span class="metric-unit">m³</span></div>
+                    <div class="metric-label">Gestion eaux pluviales</div>
+                </div>
+            </div>
+
+            <!-- Biodiversité -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #16a34a;">🌱</div>
+                <div class="metric-info">
+                    <div class="metric-value">60</div>
+                    <div class="metric-label">Espèces végétales locales</div>
+                </div>
+            </div>
+
+            <!-- Capteurs IoT déployés -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #8b5cf6;">📡</div>
+                <div class="metric-info">
+                    <div class="metric-value">250</div>
+                    <div class="metric-label">Capteurs IoT</div>
+                </div>
+            </div>
+
+            <!-- Bornes wifi publiques -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #ec4899;">📶</div>
+                <div class="metric-info">
+                    <div class="metric-value">20</div>
+                    <div class="metric-label">Bornes WiFi</div>
+                </div>
+            </div>
+
+            <!-- Éclairage intelligent -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #14b8a6;">💡</div>
+                <div class="metric-info">
+                    <div class="metric-value">180</div>
+                    <div class="metric-label">Éclairage intelligent</div>
+                </div>
+            </div>
+
+            <!-- Population max -->
+            <div class="metric-card">
+                <div class="metric-card">
+                    <div class="metric-icon" style="background: #6b7280;">👥</div>
+                    <div class="metric-info">
+                        <div class="metric-value">10 000</div>
+                        <div class="metric-label">Population max (événementiel)</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Emplois zone -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #6b7280;">💼</div>
+                <div class="metric-info">
+                    <div class="metric-value">300</div>
+                    <div class="metric-label">Emplois zone</div>
+                </div>
+            </div>
+
+            <!-- Visiteurs/jour -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #ef4444;">👥</div>
+                <div class="metric-info">
+                    <div class="metric-value">3 000</div>
+                    <div class="metric-label">Visiteurs/jour</div>
+                </div>
+            </div>
+
+            <!-- Véhicules/jour -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #f59e0b;">🚗</div>
+                <div class="metric-info">
+                    <div class="metric-value">1 200</div>
+                    <div class="metric-label">Véhicules/jour</div>
+                </div>
+            </div>
+
+            <!-- Consommation électrique -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #dc2626;">⚡</div>
+                <div class="metric-info">
+                    <div class="metric-value">4 000<span class="metric-unit">MWh/an</span></div>
+                    <div class="metric-label">Consommation électrique</div>
+                </div>
+            </div>
+
+            <!-- Consommation eau -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #3b82f6;">🚰</div>
+                <div class="metric-info">
+                    <div class="metric-value">80 000<span class="metric-unit">m³/an</span></div>
+                    <div class="metric-label">Consommation eau</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Équipements Marina -->
+        <div class="mt-8 bg-slate-800 rounded-lg border border-slate-700 p-6">
+            <h3 class="text-xl font-semibold text-white mb-6">🌊 Équipements Marina</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div class="p-4 bg-blue-900/20 rounded-lg border border-blue-700/30">
+                    <h4 class="font-medium text-blue-400">🏛️ Accueil Principal</h4>
+                    <p class="text-2xl font-bold text-white">2 885<span class="text-sm">m²</span></p>
+                    <p class="text-sm text-blue-300">Bâtiment d'accueil</p>
+                </div>
+                <div class="p-4 bg-green-900/20 rounded-lg border border-green-700/30">
+                    <h4 class="font-medium text-green-400">🛎️ Hôtel Bungalows</h4>
+                    <p class="text-2xl font-bold text-white">4 303<span class="text-sm">m²</span></p>
+                    <p class="text-sm text-green-300">50 bungalows</p>
+                </div>
+                <div class="p-4 bg-purple-900/20 rounded-lg border border-purple-700/30">
+                    <h4 class="font-medium text-purple-400">🎡 Espaces de Jeux</h4>
+                    <p class="text-2xl font-bold text-white">17 367<span class="text-sm">m²</span></p>
+                    <p class="text-sm text-purple-300">Équipements de loisirs</p>
+                </div>
+                <div class="p-4 bg-orange-900/20 rounded-lg border border-orange-700/30">
+                    <h4 class="font-medium text-orange-400">🍽️ Restaurant</h4>
+                    <p class="text-2xl font-bold text-white">780<span class="text-sm">m²</span></p>
+                    <p class="text-sm text-orange-300">Restaurant sur le lac</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Phases de Construction -->
+        <div class="mt-8 bg-slate-800 rounded-lg border border-slate-700 p-6">
+            <h3 class="text-xl font-semibold text-white mb-6">🏗️ Phases de Construction</h3>
+            
+            <!-- Phase 1 -->
+            <div class="phase-card">
+                <div class="phase-header">
+                    <span class="phase-title">Phase 1 : PRÉPARATION DU SITE</span>
+                    <div class="flex space-x-2">
+                        <span class="phase-duration">4 mois</span>
+                        <span class="phase-cost">5 066 994 €</span>
+                    </div>
+                </div>
+                <div class="phase-content">
+                    Terrassements, VRD, fondations générales, aménagement du front de lac
+                </div>
+            </div>
+
+            <!-- Phase 2 -->
+            <div class="phase-card">
+                <div class="phase-header">
+                    <span class="phase-title">Phase 2 : STRUCTURE & GROS ŒUVRE</span>
+                    <div class="flex space-x-2">
+                        <span class="phase-duration">8 mois</span>
+                        <span class="phase-cost">25 334 970 €</span>
+                    </div>
+                </div>
+                <div class="phase-content">
+                    Élévation, charpente, mise hors d'eau/hors d'air
+                </div>
+            </div>
+
+            <!-- Phase 3 -->
+            <div class="phase-card">
+                <div class="phase-header">
+                    <span class="phase-title">Phase 3 : ÉQUIPEMENTS TECHNIQUES</span>
+                    <div class="flex space-x-2">
+                        <span class="phase-duration">5 mois</span>
+                        <span class="phase-cost">12 667 485 €</span>
+                    </div>
+                </div>
+                <div class="phase-content">
+                    CVC, électricité, plomberie, sécurité incendie
+                </div>
+            </div>
+
+            <!-- Phase 4 -->
+            <div class="phase-card">
+                <div class="phase-header">
+                    <span class="phase-title">Phase 4 : AMÉNAGEMENTS & FINITIONS</span>
+                    <div class="flex space-x-2">
+                        <span class="phase-duration">6 mois</span>
+                        <span class="phase-cost">15 200 982 €</span>
+                    </div>
+                </div>
+                <div class="phase-content">
+                    Cloisonnement, revêtements, mobilier, aménagements paysagers
+                </div>
+            </div>
+
+            <!-- Phase 5 -->
+            <div class="phase-card">
+                <div class="phase-header">
+                    <span class="phase-title">Phase 5 : MISE EN SERVICE</span>
+                    <div class="flex space-x-2">
+                        <span class="phase-duration">2 mois</span>
+                        <span class="phase-cost">1 266 749 €</span>
+                    </div>
+                </div>
+                <div class="phase-content">
+                    Tests techniques, formation du personnel, réception, ouverture au public
+                </div>
+            </div>
+
+            <!-- Total -->
+            <div class="mt-6 p-4 bg-blue-900/20 rounded-lg border border-blue-700/30">
+                <div class="flex justify-between items-center">
+                    <span class="text-lg font-semibold text-white">TOTAL CONSTRUCTION</span>
+                    <span class="text-2xl font-bold text-blue-400">59 536 180 €</span>
+                </div>
+                <p class="text-sm text-blue-300 mt-2">Durée totale : 25 mois</p>
+            </div>
+        </div>
+
+        <!-- Services et Connexions -->
+        <div class="mt-8 bg-slate-800 rounded-lg border border-slate-700 p-6">
+            <h3 class="text-xl font-semibold text-white mb-6">🔗 Services et Connexions</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div>
+                    <h4 class="font-medium text-slate-300 mb-3">🚇 Transport en Commun</h4>
+                    <ul class="text-sm text-slate-400 space-y-1">
+                        <li>• Ligne de tramway WSC-Lac – terminus Marina</li>
+                        <li>• Mini-voitures électriques partagées (2-4 places)</li>
+                        <li>• Navettes internes : 2 véhicules électriques (12 places)</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-medium text-slate-300 mb-3">🌉 Connexions Inter-zones</h4>
+                    <ul class="text-sm text-slate-400 space-y-1">
+                        <li>• 2 promenades lacustres vers zone résidentielle</li>
+                        <li>• 1 passerelle piétonne vers parc central</li>
+                        <li>• Connexion routière avec zone centrale (Polo Club)</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-medium text-slate-300 mb-3">📱 Applications Mobiles</h4>
+                    <ul class="text-sm text-slate-400 space-y-1">
+                        <li>• WSC Marina (activités/loisirs)</li>
+                        <li>• WSC Move (mobilité)</li>
+                        <li>• WSC Alertes (incidents/météo)</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-medium text-slate-300 mb-3">🔧 Services Partagés</h4>
+                    <ul class="text-sm text-slate-400 space-y-1">
+                        <li>• Sécurité incendie mutualisée</li>
+                        <li>• Navette interne WSC</li>
+                        <li>• Maintenance technique centralisée</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Bottom Navigation -->
+    <footer class="bg-slate-900 border-t border-slate-700 fixed bottom-0 left-0 right-0">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-center h-16">
+                <div class="flex items-center space-x-1">
+                    <a href="zone-marina.html" class="nav-tab active">Zone</a>
+                    <a href="timeline-marina.html" class="nav-tab">Timeline</a>
+                    <a href="couts-marina.html" class="nav-tab">Coûts</a>
+                    <a href="financier-marina.html" class="nav-tab">Financier</a>
+                    <a href="esg-marina.html" class="nav-tab">ESG</a>
+                    <a href="plans-marina.html" class="nav-tab">Plans</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <div class="h-16"></div> <!-- Spacer for fixed footer -->
+</body>
+</html>

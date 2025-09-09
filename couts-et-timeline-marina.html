@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coûts et Timeline - Zone Marina</title>
+    <style>
+        *{box-sizing:border-box}html,body{height:100%}
+        :root{
+          --month:25px;              /* 12 ticks per year */
+          --year:300px;              /* 12 * month */
+          --pad:10px;
+          --tw:calc(72 * var(--month));  /* Jan 2026 → Dec 2031 = 72 months, no extra tail */
+          --p1:#8fd3ff; --p2:#67b8ff; --p3:#3ca5ff; --p4:#1f86e3; --p5:#156ec8;
+        }
+        body{
+          margin:0;font:600 15px/1.5 ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto;color:#e7f1ff;
+          background:linear-gradient(180deg,#0a1c2f,#0b1a2a);
+          display:grid;place-items:center;min-height:100svh;position:relative;
+        }
+        body::before{content:"";position:fixed;inset:0;background:
+          linear-gradient(to bottom right, rgba(6,12,40,.58), rgba(4,8,22,.72)),
+          url("https://wscity.sirv.com/City/Cloud-to-city.png") center/cover no-repeat;z-index:-1}
+        .container{width:min(1800px,98%);margin:auto;background:rgba(12,26,45,.80);
+          border:1px solid rgba(255,255,255,.10);border-radius:20px;box-shadow:0 14px 40px rgba(0,0,0,.55);
+          backdrop-filter:blur(6px);overflow:hidden}
+        .header{display:flex;justify-content:center;align-items:end;padding:28px 28px 16px;border-bottom:1px solid rgba(255,255,255,.12)}
+        .h{font-weight:800;letter-spacing:.2px;margin:0;font-size:28px;text-align:center}.sub{opacity:.9;margin:6px 0 0;text-align:center}
+
+        /* Legend */
+        .legend{display:flex;gap:12px;flex-wrap:wrap;align-items:center;padding:12px 28px 28px;justify-content:center}
+        .badge{display:inline-flex;gap:8px;align-items:center;padding:8px 12px;border:1px solid rgba(255,255,255,.18);border-radius:9px;color:white;box-shadow:0 6px 14px rgba(0,0,0,.25);cursor:pointer;user-select:none;position:relative}
+        .badge:focus-visible{outline:2px solid #fff;outline-offset:2px}
+        .badge[aria-pressed="true"]{border-color:#fff;box-shadow:0 0 0 2px rgba(255,255,255,.25) inset,0 8px 18px rgba(0,0,0,.35);transform:translateY(-1px)}
+        .badge .dot{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.85)}
+        .b-p1{background:linear-gradient(180deg,#bfe8ff,#8fd3ff)}
+        .b-p2{background:linear-gradient(180deg,#a7d5ff,#67b8ff)}
+        .b-p3{background:linear-gradient(180deg,#86c8ff,#3ca5ff)}
+        .b-p4{background:linear-gradient(180deg,#5ba2ea,#1f86e3)}
+        .b-p5{background:linear-gradient(180deg,#2b7cd3,#156ec8)}
+
+        /* Scale and grid (labels closer to bars) */
+        .scale{display:grid;grid-template-columns:160px 1fr;gap:8px;padding:10px 28px 10px;color:#cfe2ff;align-items:center}
+        .scale-right{position:relative;width:var(--tw)}
+        .scale-right .years{position:relative;height:10px}
+        .scale-right .year{position:absolute;top:0;left:0;font-size:18px;opacity:.95;letter-spacing:.2px;transform:none}
+        .scale-right .grid{height:14px;margin:8px 0 12px 0;padding-left:var(--pad);
+          background:
+            repeating-linear-gradient(to right, rgba(255,255,255,.15) 0, rgba(255,255,255,.15) 1px, transparent 1px, transparent var(--month)),
+            repeating-linear-gradient(to right, rgba(255,255,255,.35) 0, rgba(255,255,255,.35) 1px, transparent 1px, transparent var(--year));
+          background-clip: content-box;background-origin: content-box;
+        }
+
+        .grid{display:grid;grid-template-columns:170px 1fr;gap:8px;padding:0px 0px 15px 15px}
+        .asset{display:flex;align-items:center;gap:10px;font-weight:700;opacity:.98}
+        .asset .icon{width:22px;height:22px;color:#cfe2ff;opacity:.95}
+        .asset .icon svg{display:block;width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+        .track{position:relative;height:64px;border-radius:15px;overflow:hidden;padding:var(--pad);
+          background-color:rgba(255,255,255,.06);
+          background-image:
+            repeating-linear-gradient(to right, rgba(255,255,255,.15) 0, rgba(255,255,255,.15) 1px, transparent 1px, transparent var(--month)),
+            repeating-linear-gradient(to right, rgba(255,255,255,.35) 0, rgba(255,255,255,.35) 1px, transparent 1px, transparent var(--year));
+          background-clip: content-box;background-origin: content-box;
+        }
+
+        /* Phase blocks */
+        .block{height:44px;border-radius:5px;border:1px solid rgba(255,255,255,.28);
+          display:flex;align-items:center;justify-content:center;position:absolute;top:var(--pad);
+          box-shadow:0 6px 16px rgba(0,0,0,.35);padding:0 8px;gap:6px;overflow:hidden;box-sizing:border-box}
+        .block .dot{width:8px;height:8px;border-radius:50%}
+        .block .label{font-size:14px;color:white;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+        .block.tiny{padding:0 2px}.block.tiny .dot{display:none}.block.tiny .label{font-size:12px;letter-spacing:0}
+
+        .p1{background:var(--p1)} .p2{background:var(--p2)} .p3{background:var(--p3)} .p4{background:var(--p4)} .p5{background:var(--p5)}
+        .dot.p1{background:var(--p1)} .dot.p2{background:var(--p2)} .dot.p3{background:var(--p3)} .dot.p4{background:var(--p4)} .dot.p5{background:var(--p5)}
+
+        /* Phase filtering via legend */
+        body[data-phase] .block{transition:opacity .15s,filter .15s,transform .15s}
+        body[data-phase="1"] .block:not(.p1){opacity:.25;filter:grayscale(.35)}
+        body[data-phase="2"] .block:not(.p2){opacity:.25;filter:grayscale(.35)}
+        body[data-phase="3"] .block:not(.p3){opacity:.25;filter:grayscale(.35)}
+        body[data-phase="4"] .block:not(.p4){opacity:.25;filter:grayscale(.35)}
+        body[data-phase="5"] .block:not(.p5){opacity:.25;filter:grayscale(.35)}
+        body[data-phase="1"] .block.p1,
+        body[data-phase="2"] .block.p2,
+        body[data-phase="3"] .block.p3,
+        body[data-phase="4"] .block.p4,
+        body[data-phase="5"] .block.p5{transform:scale(1.02)}
+
+        /* Legend blue dots under buttons */
+        .legend .legend-dot{position:absolute;left:50%;bottom:-12px;transform:translateX(-50%);
+          width:12px;height:12px;border-radius:50%;
+          background:radial-gradient(circle at 30% 30%, #bfe2ff, #3ca5ff 60%, #156ec8 100%);
+          border:1px solid rgba(255,255,255,.85);box-shadow:0 2px 6px rgba(0,0,0,.55);
+          cursor:pointer;outline:none;padding:0;border-width:1px}
+        .legend .legend-dot:focus-visible{outline:2px solid #fff;outline-offset:2px}
+
+        /* Legend info card shown when a phase is selected */
+        .legend-info{width:min(900px,94%);margin:6px auto 10px auto;padding:14px 16px;border-radius:12px;
+          background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);backdrop-filter:blur(8px);
+          display:none;color:#e7f1ff;font-size:14px;line-height:1.5}
+        .legend-info.show{display:block}
+        .legend-info h3{margin:0 0 8px 0;font-size:16px;font-weight:700;color:#fff}
+        .legend-info p{margin:0;opacity:.9}
+
+        /* Navigation */
+        .nav{position:fixed;top:20px;left:20px;z-index:1000}
+        .nav a{display:inline-block;padding:8px 16px;background:rgba(255,255,255,.1);color:#fff;text-decoration:none;border-radius:8px;margin-right:8px;backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.2);transition:all .2s}
+        .nav a:hover{background:rgba(255,255,255,.2);transform:translateY(-1px)}
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <div class="nav">
+        <a href="world-state-city.html">← Retour</a>
+        <a href="zone-marina.html">Zone</a>
+        <a href="couts-marina.html">Coûts</a>
+        <a href="financier-marina.html">Financier</a>
+        <a href="esg-marina.html">ESG</a>
+        <a href="plans-marina.html">Plans</a>
+    </div>
+
+    <div class="container">
+        <div class="header">
+            <div>
+                <h1 class="h">Zone Marina - Timeline de Construction</h1>
+                <p class="sub">Planning détaillé en 5 phases • 25 mois • 59.5 M€</p>
+            </div>
+        </div>
+
+        <!-- Legend -->
+        <div class="legend">
+            <button class="badge b-p1" data-phase="1" aria-pressed="false">
+                <span class="dot"></span>
+                Phase 1: Préparation (4 mois)
+            </button>
+            <button class="badge b-p2" data-phase="2" aria-pressed="false">
+                <span class="dot"></span>
+                Phase 2: Construction (8 mois)
+            </button>
+            <button class="badge b-p3" data-phase="3" aria-pressed="false">
+                <span class="dot"></span>
+                Phase 3: Équipements (5 mois)
+            </button>
+            <button class="badge b-p4" data-phase="4" aria-pressed="false">
+                <span class="dot"></span>
+                Phase 4: Finitions (6 mois)
+            </button>
+            <button class="badge b-p5" data-phase="5" aria-pressed="false">
+                <span class="dot"></span>
+                Phase 5: Mise en service (2 mois)
+            </button>
+        </div>
+
+        <!-- Legend Info -->
+        <div class="legend-info" id="legendInfo">
+            <h3 id="phaseTitle">Sélectionnez une phase</h3>
+            <p id="phaseDescription">Cliquez sur une phase pour voir les détails</p>
+        </div>
+
+        <!-- Scale -->
+        <div class="scale">
+            <div></div>
+            <div class="scale-right">
+                <div class="years">
+                    <div class="year" style="left: 0px;">2026</div>
+                    <div class="year" style="left: 300px;">2027</div>
+                    <div class="year" style="left: 600px;">2028</div>
+                    <div class="year" style="left: 900px;">2029</div>
+                    <div class="year" style="left: 1200px;">2030</div>
+                    <div class="year" style="left: 1500px;">2031</div>
+                </div>
+                <div class="grid"></div>
+            </div>
+        </div>
+
+        <!-- Timeline Grid -->
+        <div class="grid">
+            <div class="asset">
+                <div class="icon">🌊</div>
+                Espaces de Jeux
+            </div>
+            <div class="track">
+                <div class="block p1" style="left: 0px; width: 100px;">
+                    <div class="dot p1"></div>
+                    <div class="label">Préparation</div>
+                </div>
+                <div class="block p2" style="left: 100px; width: 200px;">
+                    <div class="dot p2"></div>
+                    <div class="label">Construction</div>
+                </div>
+                <div class="block p3" style="left: 300px; width: 125px;">
+                    <div class="dot p3"></div>
+                    <div class="label">Équipements</div>
+                </div>
+                <div class="block p4" style="left: 425px; width: 150px;">
+                    <div class="dot p4"></div>
+                    <div class="label">Finitions</div>
+                </div>
+                <div class="block p5" style="left: 575px; width: 50px;">
+                    <div class="dot p5"></div>
+                    <div class="label">Service</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid">
+            <div class="asset">
+                <div class="icon">🏨</div>
+                Hôtel Bungalows
+            </div>
+            <div class="track">
+                <div class="block p1" style="left: 0px; width: 100px;">
+                    <div class="dot p1"></div>
+                    <div class="label">Préparation</div>
+                </div>
+                <div class="block p2" style="left: 100px; width: 200px;">
+                    <div class="dot p2"></div>
+                    <div class="label">Construction</div>
+                </div>
+                <div class="block p3" style="left: 300px; width: 125px;">
+                    <div class="dot p3"></div>
+                    <div class="label">Équipements</div>
+                </div>
+                <div class="block p4" style="left: 425px; width: 150px;">
+                    <div class="dot p4"></div>
+                    <div class="label">Finitions</div>
+                </div>
+                <div class="block p5" style="left: 575px; width: 50px;">
+                    <div class="dot p5"></div>
+                    <div class="label">Service</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid">
+            <div class="asset">
+                <div class="icon">🏛️</div>
+                Accueil Principal
+            </div>
+            <div class="track">
+                <div class="block p1" style="left: 0px; width: 100px;">
+                    <div class="dot p1"></div>
+                    <div class="label">Préparation</div>
+                </div>
+                <div class="block p2" style="left: 100px; width: 200px;">
+                    <div class="dot p2"></div>
+                    <div class="label">Construction</div>
+                </div>
+                <div class="block p3" style="left: 300px; width: 125px;">
+                    <div class="dot p3"></div>
+                    <div class="label">Équipements</div>
+                </div>
+                <div class="block p4" style="left: 425px; width: 150px;">
+                    <div class="dot p4"></div>
+                    <div class="label">Finitions</div>
+                </div>
+                <div class="block p5" style="left: 575px; width: 50px;">
+                    <div class="dot p5"></div>
+                    <div class="label">Service</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid">
+            <div class="asset">
+                <div class="icon">🍽️</div>
+                Restaurant
+            </div>
+            <div class="track">
+                <div class="block p1" style="left: 0px; width: 100px;">
+                    <div class="dot p1"></div>
+                    <div class="label">Préparation</div>
+                </div>
+                <div class="block p2" style="left: 100px; width: 200px;">
+                    <div class="dot p2"></div>
+                    <div class="label">Construction</div>
+                </div>
+                <div class="block p3" style="left: 300px; width: 125px;">
+                    <div class="dot p3"></div>
+                    <div class="label">Équipements</div>
+                </div>
+                <div class="block p4" style="left: 425px; width: 150px;">
+                    <div class="dot p4"></div>
+                    <div class="label">Finitions</div>
+                </div>
+                <div class="block p5" style="left: 575px; width: 50px;">
+                    <div class="dot p5"></div>
+                    <div class="label">Service</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid">
+            <div class="asset">
+                <div class="icon">🏗️</div>
+                Préparation Site
+            </div>
+            <div class="track">
+                <div class="block p1" style="left: 0px; width: 100px;">
+                    <div class="dot p1"></div>
+                    <div class="label">Préparation</div>
+                </div>
+                <div class="block p2" style="left: 100px; width: 200px;">
+                    <div class="dot p2"></div>
+                    <div class="label">Construction</div>
+                </div>
+                <div class="block p3" style="left: 300px; width: 125px;">
+                    <div class="dot p3"></div>
+                    <div class="label">Équipements</div>
+                </div>
+                <div class="block p4" style="left: 425px; width: 150px;">
+                    <div class="dot p4"></div>
+                    <div class="label">Finitions</div>
+                </div>
+                <div class="block p5" style="left: 575px; width: 50px;">
+                    <div class="dot p5"></div>
+                    <div class="label">Service</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid">
+            <div class="asset">
+                <div class="icon">🚀</div>
+                Mise en Service
+            </div>
+            <div class="track">
+                <div class="block p5" style="left: 575px; width: 50px;">
+                    <div class="dot p5"></div>
+                    <div class="label">Service</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Phase information
+        const phaseInfo = {
+            1: {
+                title: "Phase 1: Préparation du Site",
+                description: "Cette première phase consiste à préparer le terrain pour l'ensemble des constructions de la zone marina, englobant les 6 équipements lacustres et touristiques."
+            },
+            2: {
+                title: "Phase 2: Construction des Bâtiments",
+                description: "Construction des structures principales : espaces de jeux, hôtel bungalows, accueil principal, restaurant et infrastructures de base."
+            },
+            3: {
+                title: "Phase 3: Installation des Équipements",
+                description: "Installation des équipements techniques, systèmes de sécurité, équipements nautiques et aménagements intérieurs."
+            },
+            4: {
+                title: "Phase 4: Aménagements et Finitions",
+                description: "Cloisonnement, revêtements, mobilier, aménagements paysagers et finitions décoratives."
+            },
+            5: {
+                title: "Phase 5: Mise en Service",
+                description: "Dernière étape, elle consiste à préparer et valider l'ouverture effective de tous les équipements de la zone marina."
+            }
+        };
+
+        // Legend functionality
+        const badges = document.querySelectorAll('.badge');
+        const legendInfo = document.getElementById('legendInfo');
+        const phaseTitle = document.getElementById('phaseTitle');
+        const phaseDescription = document.getElementById('phaseDescription');
+
+        badges.forEach(badge => {
+            badge.addEventListener('click', () => {
+                const phase = badge.getAttribute('data-phase');
+                
+                // Toggle active state
+                badges.forEach(b => b.setAttribute('aria-pressed', 'false'));
+                badge.setAttribute('aria-pressed', 'true');
+                
+                // Update body data attribute for filtering
+                document.body.setAttribute('data-phase', phase);
+                
+                // Show phase info
+                if (phaseInfo[phase]) {
+                    phaseTitle.textContent = phaseInfo[phase].title;
+                    phaseDescription.textContent = phaseInfo[phase].description;
+                    legendInfo.classList.add('show');
+                }
+            });
+        });
+
+        // Click outside to reset
+        document.addEventListener('click', (e) => {
+            if (!e.target.closest('.badge') && !e.target.closest('.legend-info')) {
+                badges.forEach(b => b.setAttribute('aria-pressed', 'false'));
+                document.body.removeAttribute('data-phase');
+                legendInfo.classList.remove('show');
+            }
+        });
+    </script>
+</body>
+</html>

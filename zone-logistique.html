@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zone Logistique - Secteur Nord-Est</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="auth.js"></script>
+    <link rel="stylesheet" href="site-background.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0f172a;
+            color: #e2e8f0;
+        }
+        
+        .nav-tab {
+            padding: 8px 16px;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: 500;
+            transition: all 0.2s;
+            border: none;
+            background: transparent;
+            color: #64748b;
+            cursor: pointer;
+        }
+        
+        .nav-tab.active {
+            background-color: #1e40af;
+            color: #ffffff;
+        }
+        
+        .nav-tab:hover:not(.active) {
+            background-color: #1e293b;
+            color: #94a3b8;
+        }
+        
+        .metric-card {
+            background: #1e293b;
+            border-radius: 8px;
+            padding: 16px;
+            border: 1px solid #334155;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .metric-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+        }
+        
+        .metric-info {
+            flex: 1;
+        }
+        
+        .metric-value {
+            font-size: 18px;
+            font-weight: 600;
+            color: #ffffff;
+            margin-bottom: 2px;
+        }
+        
+        .metric-label {
+            font-size: 12px;
+            color: #64748b;
+        }
+        
+        .metric-unit {
+            font-size: 12px;
+            color: #64748b;
+            margin-left: 4px;
+        }
+    </style>
+</head>
+<body class="site-bg">
+    <!-- Header -->
+    <header class="bg-slate-900 border-b border-slate-700">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center space-x-4">
+                    <a href="world-state-city.html" class="text-slate-400 hover:text-white">
+                        ← Retour à World State City
+                    </a>
+                    <span class="text-slate-300">- Zone Logistique</span>
+                </div>
+                
+                <!-- Navigation Tabs -->
+                <div class="flex items-center space-x-1">
+                    <a href="zone-logistique.html" class="nav-tab active">Zone</a>
+                    <a href="couts-et-timeline-logistique.html" class="nav-tab">Coûts et Timeline</a>
+                    <a href="financier-logistique.html" class="nav-tab">Financier</a>
+                    <a href="esg-logistique.html" class="nav-tab">ESG</a>
+                    <a href="plans-logistique.html" class="nav-tab">Plans</a>
+                </div>
+                
+                <!-- Controls -->
+                <div class="flex items-center space-x-4">
+                    <div class="flex items-center space-x-2">
+                        <svg class="w-5 h-5 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                        <span class="text-slate-300">FR</span>
+                    </div>
+                    <button class="p-2 text-slate-400 hover:text-white">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h1m4 0h1m-6 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </button>
+                    <div class="w-32 h-2 bg-slate-700 rounded-full">
+                        <div class="w-1/3 h-full bg-blue-500 rounded-full"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <div class="mb-8">
+            <h2 class="text-3xl font-bold text-white mb-2">
+                🚛 Zone Logistique
+            </h2>
+            <p class="text-slate-400">
+                Code: WSC-Z25002 | Position: EST | 357 emplois
+            </p>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-4">
+            <!-- Surface totale -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #10b981;">🏞️</div>
+                <div class="metric-info">
+                    <div class="metric-value">14.7<span class="metric-unit">ha</span></div>
+                    <div class="metric-label">Surface totale</div>
+                </div>
+            </div>
+
+            <!-- Surface constructible -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #3b82f6;">🏗️</div>
+                <div class="metric-info">
+                    <div class="metric-value">9.7<span class="metric-unit">ha</span></div>
+                    <div class="metric-label">Surface constructible</div>
+                </div>
+            </div>
+
+            <!-- Entrepôts -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #8b5a2b;">🏭</div>
+                <div class="metric-info">
+                    <div class="metric-value">14</div>
+                    <div class="metric-label">Warehouses</div>
+                </div>
+            </div>
+
+            <!-- Surface bâtie -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #ef4444;">📦</div>
+                <div class="metric-info">
+                    <div class="metric-value">93 150<span class="metric-unit">m²</span></div>
+                    <div class="metric-label">Surface bâtie totale</div>
+                </div>
+            </div>
+
+            <!-- Emplois -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #6b7280;">👥</div>
+                <div class="metric-info">
+                    <div class="metric-value">5 000</div>
+                    <div class="metric-label">Emplois directs</div>
+                </div>
+            </div>
+
+            <!-- Densité construction -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #f59e0b;">📊</div>
+                <div class="metric-info">
+                    <div class="metric-value">6 337<span class="metric-unit">m²/ha</span></div>
+                    <div class="metric-label">Densité construction</div>
+                </div>
+            </div>
+
+            <!-- Voirie -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #8b5cf6;">🛣️</div>
+                <div class="metric-info">
+                    <div class="metric-value">4.255<span class="metric-unit">km</span></div>
+                    <div class="metric-label">Voirie interne</div>
+                </div>
+            </div>
+
+            <!-- Places parking -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #ec4899;">🅿️</div>
+                <div class="metric-info">
+                    <div class="metric-value">200</div>
+                    <div class="metric-label">Places parking</div>
+                </div>
+            </div>
+
+            <!-- Énergie renouvelable -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #f97316;">☀️</div>
+                <div class="metric-info">
+                    <div class="metric-value">1.01<span class="metric-unit">MW</span></div>
+                    <div class="metric-label">Énergie renouvelable</div>
+                </div>
+            </div>
+
+            <!-- Capteurs IoT -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #3b82f6;">📡</div>
+                <div class="metric-info">
+                    <div class="metric-value">30</div>
+                    <div class="metric-label">Capteurs IoT</div>
+                </div>
+            </div>
+
+            <!-- Espaces verts -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #10b981;">🌳</div>
+                <div class="metric-info">
+                    <div class="metric-value">1.13<span class="metric-unit">ha</span></div>
+                    <div class="metric-label">Espaces verts (15%)</div>
+                </div>
+            </div>
+
+            <!-- Stockage commun -->
+            <div class="metric-card">
+                <div class="metric-icon" style="background: #ef4444;">📦</div>
+                <div class="metric-info">
+                    <div class="metric-value">5 040<span class="metric-unit">m²</span></div>
+                    <div class="metric-label">Stockage commun</div>
+                </div>
+            </div>
+        </div>
+
+
+
+        <!-- Types d'entrepôts -->
+        <div class="mt-8 bg-slate-800 rounded-lg border border-slate-700 p-6">
+            <h3 class="text-xl font-semibold text-white mb-6">🏭 Types d'Entrepôts</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div class="p-4 bg-blue-900/20 rounded-lg border border-blue-700/30">
+                    <h4 class="font-medium text-blue-400">🤖 Traitement automatisé</h4>
+                    <p class="text-sm text-blue-300">Entrepôt de traitement automatisé</p>
+                </div>
+                <div class="p-4 bg-green-900/20 rounded-lg border border-green-700/30">
+                    <h4 class="font-medium text-green-400">❄️ Température contrôlée</h4>
+                    <p class="text-sm text-green-300">Entrepôt à température contrôlée</p>
+                </div>
+                <div class="p-4 bg-purple-900/20 rounded-lg border border-purple-700/30">
+                    <h4 class="font-medium text-purple-400">🛒 E-commerce</h4>
+                    <p class="text-sm text-purple-300">Centre de distribution e-commerce</p>
+                </div>
+                <div class="p-4 bg-orange-900/20 rounded-lg border border-orange-700/30">
+                    <h4 class="font-medium text-orange-400">🔄 Logistique inversée</h4>
+                    <p class="text-sm text-orange-300">Hub de logistique inversée</p>
+                </div>
+                <div class="p-4 bg-red-900/20 rounded-lg border border-red-700/30">
+                    <h4 class="font-medium text-red-400">🔒 Sécurisé</h4>
+                    <p class="text-sm text-red-300">Entrepôt sécurisé</p>
+                </div>
+                <div class="p-4 bg-yellow-900/20 rounded-lg border border-yellow-700/30">
+                    <h4 class="font-medium text-yellow-400">⚠️ Matières dangereuses</h4>
+                    <p class="text-sm text-yellow-300">Entrepôt de matières dangereuses</p>
+                </div>
+                <div class="p-4 bg-indigo-900/20 rounded-lg border border-indigo-700/30">
+                    <h4 class="font-medium text-indigo-400">📦 Stockage vrac</h4>
+                    <p class="text-sm text-indigo-300">Entrepôt de stockage en vrac</p>
+                </div>
+                <div class="p-4 bg-pink-900/20 rounded-lg border border-pink-700/30">
+                    <h4 class="font-medium text-pink-400">🏢 PME</h4>
+                    <p class="text-sm text-pink-300">Entrepôt flexible pour PME</p>
+                </div>
+                <div class="p-4 bg-teal-900/20 rounded-lg border border-teal-700/30">
+                    <h4 class="font-medium text-teal-400">🌍 Distribution internationale</h4>
+                    <p class="text-sm text-teal-300">Entrepôt de distribution internationale</p>
+                </div>
+                <div class="p-4 bg-cyan-900/20 rounded-lg border border-cyan-700/30">
+                    <h4 class="font-medium text-cyan-400">🔬 Innovation</h4>
+                    <p class="text-sm text-cyan-300">Centre d'innovation logistique</p>
+                </div>
+                <div class="p-4 bg-lime-900/20 rounded-lg border border-lime-700/30">
+                    <h4 class="font-medium text-lime-400">♻️ Reconditionnement</h4>
+                    <p class="text-sm text-lime-300">Centre de reconditionnement</p>
+                </div>
+                <div class="p-4 bg-emerald-900/20 rounded-lg border border-emerald-700/30">
+                    <h4 class="font-medium text-emerald-400">🏭 Polyvalent</h4>
+                    <p class="text-sm text-emerald-300">Entrepôt polyvalent</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Infrastructures et services -->
+        <div class="mt-8 bg-slate-800 rounded-lg border border-slate-700 p-6">
+            <h3 class="text-xl font-semibold text-white mb-6">⚡ Infrastructures & Services</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="p-4 bg-slate-700 rounded-lg border border-slate-600">
+                    <h4 class="font-medium text-slate-300 mb-2">🔌 Réseaux</h4>
+                    <p class="text-sm text-slate-400">Électrique: 3.85 km</p>
+                    <p class="text-sm text-slate-400">Eau: 3.85 km</p>
+                    <p class="text-sm text-slate-400">Assainissement: 4.25 km</p>
+                    <p class="text-sm text-slate-400">Télécoms: 5.12 km</p>
+                </div>
+                <div class="p-4 bg-slate-700 rounded-lg border border-slate-600">
+                    <h4 class="font-medium text-slate-300 mb-2">🚇 Transport</h4>
+                    <p class="text-sm text-slate-400">Tramway T1: 1 station</p>
+                    <p class="text-sm text-slate-400">Capacité: 1 755 véhicules/h</p>
+                    <p class="text-sm text-slate-400">3 accès principaux</p>
+                </div>
+                <div class="p-4 bg-slate-700 rounded-lg border border-slate-600">
+                    <h4 class="font-medium text-slate-300 mb-2">🌱 Environnement</h4>
+                    <p class="text-sm text-slate-400">Autonomie énergétique: 33.2%</p>
+                    <p class="text-sm text-slate-400">Qualité air: Modérée (PM10 ≈ 35 µg/m³)</p>
+                    <p class="text-sm text-slate-400">Rétention eaux: 7 560 m³</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Smart Zone -->
+        <div class="mt-8 bg-slate-800 rounded-lg border border-slate-700 p-6">
+            <h3 class="text-xl font-semibold text-white mb-6">🤖 Smart Zone</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="p-4 bg-slate-700 rounded-lg border border-slate-600">
+                    <h4 class="font-medium text-slate-300 mb-2">📡 IoT & Connectivité</h4>
+                    <p class="text-2xl font-bold text-white">30</p>
+                    <p class="text-sm text-slate-400">Capteurs IoT déployés</p>
+                    <p class="text-sm text-slate-400">6 bornes WiFi publiques</p>
+                    <p class="text-sm text-slate-400">150 points lumineux connectés</p>
+                </div>
+                <div class="p-4 bg-slate-700 rounded-lg border border-slate-600">
+                    <h4 class="font-medium text-slate-300 mb-2">⚡ Services mutualisés</h4>
+                    <p class="text-sm text-slate-400">Centrale: 3.05 MW</p>
+                    <p class="text-sm text-slate-400">Épuration: 45 m³/jour</p>
+                    <p class="text-sm text-slate-400">Déchets: 8 tonnes/jour</p>
+                    <p class="text-sm text-slate-400">1 centre de service</p>
+                </div>
+                <div class="p-4 bg-slate-700 rounded-lg border border-slate-600">
+                    <h4 class="font-medium text-slate-300 mb-2">🔄 Flux quotidiens</h4>
+                    <p class="text-2xl font-bold text-white">102</p>
+                    <p class="text-sm text-slate-400">Visiteurs/jour</p>
+                    <p class="text-2xl font-bold text-white">571</p>
+                    <p class="text-sm text-slate-400">Véhicules/jour</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Bottom Navigation -->
+    <footer class="bg-slate-900 border-t border-slate-700 fixed bottom-0 left-0 right-0">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-center h-16">
+                <div class="flex items-center space-x-1">
+                    <a href="zone-logistique.html" class="nav-tab active">
+                        <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-1.447-.894L15 4m0 13V4m-6 3l6-3"></path>
+                        </svg>
+                        Zone
+                    </a>
+                    <a href="couts-et-timeline-logistique.html" class="nav-tab">
+                        <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1"></path>
+                        </svg>
+                        Coûts et Timeline
+                    </a>
+                    <a href="financier-logistique.html" class="nav-tab">
+                        <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path>
+                        </svg>
+                        Financier
+                    </a>
+                    <a href="esg-logistique.html" class="nav-tab">
+                        <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
+                        </svg>
+                        ESG
+                    </a>
+                    <a href="plans-logistique.html" class="nav-tab">
+                        <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                        </svg>
+                        Plans
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <div class="h-16"></div> <!-- Spacer for fixed footer -->
+
+
+</body>
+</html> 

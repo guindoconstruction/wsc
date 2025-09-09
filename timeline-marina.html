@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timeline Construction - Zone Marina</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0f172a;
+            color: #e2e8f0;
+        }
+        
+        .nav-tab {
+            padding: 8px 16px;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: 500;
+            transition: all 0.2s;
+            border: none;
+            background: transparent;
+            color: #64748b;
+            cursor: pointer;
+        }
+        
+        .nav-tab.active {
+            background-color: #1e40af;
+            color: #ffffff;
+        }
+        
+        .nav-tab:hover:not(.active) {
+            background-color: #1e293b;
+            color: #94a3b8;
+        }
+
+        .timeline-card {
+            background: #1e293b;
+            border-radius: 12px;
+            padding: 20px;
+            border: 1px solid #334155;
+            margin-bottom: 24px;
+        }
+
+        .timeline-header {
+            display: flex;
+            justify-content: between;
+            align-items: center;
+            margin-bottom: 16px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid #334155;
+        }
+
+        .timeline-title {
+            font-size: 20px;
+            font-weight: 600;
+            color: #ffffff;
+        }
+
+        .timeline-surface {
+            background: #3b82f6;
+            color: white;
+            padding: 6px 12px;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        .phase-item {
+            background: #334155;
+            border-radius: 8px;
+            padding: 16px;
+            margin-bottom: 12px;
+            border-left: 4px solid #3b82f6;
+        }
+
+        .phase-header {
+            display: flex;
+            justify-content: between;
+            align-items: center;
+            margin-bottom: 8px;
+        }
+
+        .phase-name {
+            font-size: 16px;
+            font-weight: 600;
+            color: #ffffff;
+        }
+
+        .phase-meta {
+            display: flex;
+            gap: 8px;
+        }
+
+        .phase-duration {
+            background: #10b981;
+            color: white;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: 500;
+        }
+
+        .phase-cost {
+            background: #f59e0b;
+            color: white;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: 500;
+        }
+
+        .phase-content {
+            color: #94a3b8;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        .total-section {
+            background: #1e40af;
+            border-radius: 8px;
+            padding: 16px;
+            margin-top: 16px;
+        }
+
+        .total-header {
+            display: flex;
+            justify-content: between;
+            align-items: center;
+            margin-bottom: 8px;
+        }
+
+        .total-title {
+            font-size: 18px;
+            font-weight: 600;
+            color: #ffffff;
+        }
+
+        .total-cost {
+            font-size: 24px;
+            font-weight: 700;
+            color: #ffffff;
+        }
+
+        .total-duration {
+            color: #94a3b8;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="bg-slate-900 border-b border-slate-700">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center space-x-4">
+                    <a href="world-state-city.html" class="text-slate-400 hover:text-white">
+                        ← Retour à World State City
+                    </a>
+                    <span class="text-slate-300">- Zone Marina</span>
+                </div>
+                
+                <!-- Navigation Tabs -->
+                <div class="flex items-center space-x-1">
+                    <a href="zone-marina.html" class="nav-tab">Zone</a>
+                    <a href="timeline-marina.html" class="nav-tab active">Timeline</a>
+                    <a href="couts-marina.html" class="nav-tab">Coûts</a>
+                    <a href="financier-marina.html" class="nav-tab">Financier</a>
+                    <a href="esg-marina.html" class="nav-tab">ESG</a>
+                    <a href="plans-marina.html" class="nav-tab">Plans</a>
+                </div>
+                
+                <!-- Controls -->
+                <div class="flex items-center space-x-4">
+                    <div class="flex items-center space-x-2">
+                        <svg class="w-5 h-5 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                        <span class="text-slate-300">FR</span>
+                    </div>
+                    <button class="p-2 text-slate-400 hover:text-white">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h1m4 0h1m-6 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </button>
+                    <div class="w-32 h-2 bg-slate-700 rounded-full">
+                        <div class="w-1/3 h-full bg-blue-500 rounded-full"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <div class="mb-8">
+            <h2 class="text-3xl font-bold text-white mb-2">
+                🏗️ Timeline Construction - Zone Marina
+            </h2>
+            <p class="text-slate-400">
+                Phases de construction détaillées pour chaque équipement
+            </p>
+        </div>
+
+        <!-- Zone Marina Globale -->
+        <div class="timeline-card">
+            <div class="timeline-header">
+                <span class="timeline-title">🌊 Zone Marina (25 334,97 m²)</span>
+                <span class="timeline-surface">25 335 m²</span>
+            </div>
+            
+            <div class="phase-item">
+                <div class="phase-header">
+                    <span class="phase-name">Phase 1 : PRÉPARATION DU SITE</span>
+                    <div class="phase-meta">
+                        <span class="phase-duration">4 mois</span>
+                        <span class="phase-cost">5 066 994 €</span>
+                    </div>
+                </div>
+                <div class="phase-content">
+                    Terrassements, VRD, fondations générales, aménagement du front de lac
+                </div>
+            </div>
+
+            <div class="phase-item">
+                <div class="phase-header">
+                    <span class="phase-name">Phase 2 : STRUCTURE & GROS ŒUVRE</span>
+                    <div class="phase-meta">
+                        <span class="phase-duration">8 mois</span>
+                        <span class="phase-cost">25 334 970 €</span>
+                    </div>
+                </div>
+                <div class="phase-content">
+                    Élévation, charpente, mise hors d'eau/hors d'air
+                </div>
+            </div>
+
+            <div class="phase-item">
+                <div class="phase-header">
+                    <span class="phase-name">Phase 3 : ÉQUIPEMENTS TECHNIQUES</span>
+                    <div class="phase-meta">
+                        <span class="phase-duration">5 mois</span>
+                        <span class="phase-cost">12 667 485 €</span>
+                    </div>
+                </div>
+                <div class="phase-content">
+                    CVC, électricité, plomberie, sécurité incendie
+                </div>
+            </div>
+
+            <div class="phase-item">
+                <div class="phase-header">
+                    <span class="phase-name">Phase 4 : AMÉNAGEMENTS & FINITIONS</span>
+                    <div class="phase-meta">
+                        <span class="phase-duration">6 mois</span>
+                        <span class="phase-cost">15 200 982 €</span>
+                    </div>
+                </div>
+                <div class="phase-content">
+                    Cloisonnement, revêtements, mobilier, aménagements paysagers
+                </div>
+            </div>
+
+            <div class="phase-item">
+                <div class="phase-header">
+                    <span class="phase-name">Phase 5 : MISE EN SERVICE</span>
+                    <div class="phase-meta">
+                        <span class="phase-duration">2 mois</span>
+                        <span class="phase-cost">1 266 749 €</span>
+                    </div>
+                </div>
+                <div class="phase-content">
+                    Tests techniques, formation du personnel, réception, ouverture au public
+                </div>
+            </div>
+
+            <div class="total-section">
+                <div class="total-header">
+                    <span class="total-title">TOTAL ZONE MARINA</span>
+                    <span class="total-cost">59 536 180 €</span>
+                </div>
+                <div class="total-duration">Durée totale : 25 mois</div>
+            </div>
+        </div>
+
+        <!-- Accueil Principal -->
+        <div class="timeline-card">
+            <div class="timeline-header">
+                <span class="timeline-title">🏛️ Accueil Principal (2 885 m²)</span>
+                <span class="timeline-surface">2 885 m²</span>
+            </div>
+            
+            <div class="phase-item">
+                <div class="phase-header">
+                    <span class="phase-name">Phase 1 : PRÉPARATION DU SITE</span>
+                    <div class="phase-meta">
+                        <span class="phase-duration">2 mois</span>
+                        <span class="phase-cost">580 000 €</span>
+                    </div>
+                </div>
+                <div class="phase-content">
+                    Terrassements, VRD, fondations
+                </div>
+            </div>
+
+            <div class="phase-item">
+                <div class="phase-header">
+                    <span class="phase-name">Phase 2 : STRUCTURE & GROS ŒUVRE</span>
+                    <div class="phase-meta">
+                        <span class="phase-duration">4 mois</span>
+                        <span class="phase-cost">2 885 000 €</span>
+                    </div>
+                </div>
+                <div class="phase-content">
+                    Élévation, charpente, hors d'eau/hors d'air
+                </div>
+            </div>
+
+            <div class="phase-item">
+                <div class="phase-header">
+                    <span class="phase-name">Phase 3 : ÉQUIPEMENTS TECHNIQUES</span>
+                    <div class="phase-meta">
+                        <span class="phase-duration">3 mois</span>
+                        <span class="phase-cost">1 442 500 €</span>
+                    </div>
+                </div>
+                <div class="phase-content">
+                    CVC, électricité, plomberie, sécurité
+                </div>
+            </div>
+
+            <div class="phase-item">
+                <div class="phase-header">
+                    <span class="phase-name">Phase 4 : AMÉNAGEMENTS & FINITIONS</span>
+                    <div class="phase-meta">
+                        <span class="phase-duration">3 mois</span>
+                        <span class="phase-cost">1 731 000 €</span>
+                    </div>
+                </div>
+                <div class="phase-content">
+                    Cloisonnement, revêtements, mobilier
+                </div>
+            </div>
+
+            <div class="phase-item">
+                <div class="phase-header">
+                    <span class="phase-name">Phase 5 : MISE EN SERVICE</span>
+                    <div class="phase-meta">
+                        <span class="phase-duration">1 mois</span>
+                        <span class="phase-cost">144 250 €</span>
+                    </div>
+                </div>
+                <div class="phase-content">
+                    Tests, formation, réception, ouverture
+                </div>
+            </div>
+
+            <div class="total-section">
+                <div class="total-header">
+                    <span class="total-title">TOTAL ACCUEIL PRINCIPAL</span>
+                    <span class="total-cost">6 782 750 €</span>
+                </div>
+                <div class="total-duration">Durée totale : 13 mois</div>
+            </div>
+        </div>
+
+        <!-- Hôtel en Bungalows -->
+        <div class="timeline-card">
+            <div class="timeline-header">
+                <span class="timeline-title">🛎️ Hôtel en Bungalows (4 303 m²)</span>
+                <span class="timeline-surface">4 303 m²</span>
+            </div>
+            
+            <div class="phase-item">
+                <div class="phase-header">
+                    <span class="phase-name">Phase 1 : PRÉPARATION DU SITE</span>
+                    <div class="phase-meta">
+                        <span class="phase-duration">3 mois</span>
+                        <span class="phase-cost">860 600 €</span>
+                    </div>
+                </div>
+                <div class="phase-content">
+                    Terrassements, VRD, fondations
+                </div>
+            </div>
+
+            <div class="phase-item">
+                <div class="phase-header">
+                    <span class="phase-name">Phase 2 : STRUCTURE & GROS ŒUVRE</span>
+                    <div class="phase-meta">
+                        <span class="phase-duration">5 mois</span>
+                        <span class="phase-cost">4 303 000 €</span>
+                    </div>
+                </div>
+                <div class="phase-content">
+                    Élévation, charpente, hors d'eau/hors d'air
+                </div>
+            </div>
+
+            <div class="phase-item">
+                <div class="phase-header">
+                    <span class="phase-name">Phase 3 : ÉQUIPEMENTS TECHNIQUES</span>
+                    <div class="phase-meta">
+                        <span class="phase-duration">3 mois</span>
+                        <span class="phase-cost">2 151 500 €</span>
+                    </div>
+                </div>
+                <div class="phase-content">
+                    CVC, électricité, plomberie, sécurité
+                </div>
+            </div>
+
+            <div class="phase-item">
+                <div class="phase-header">
+                    <span class="phase-name">Phase 4 : AMÉNAGEMENTS & FINITIONS</span>
+                    <div class="phase-meta">
+                        <span class="phase-duration">4 mois</span>
+                        <span class="phase-cost">2 581 800 €</span>
+                    </div>
+                </div>
+                <div class="phase-content">
+                    Cloisonnement, revêtements, mobilier
+                </div>
+            </div>
+
+            <div class="phase-item">
+                <div class="phase-header">
+                    <span class="phase-name">Phase 5 : MISE EN SERVICE</span>
+                    <div class="phase-meta">
+                        <span class="phase-duration">1 mois</span>
+                        <span class="phase-cost">215 150 €</span>
+                    </div>
+                </div>
+                <div class="phase-content">
+                    Tests, formation, réception, ouverture
+                </div>
+            </div>
+
+            <div class="total-section">
+                <div class="total-header">
+                    <span class="total-title">TOTAL HÔTEL BUNGALOWS</span>
+                    <span class="total-cost">10 112 050 €</span>
+                </div>
+                <div class="total-duration">Durée totale : 16 mois</div>
+            </div>
+        </div>
+
+        <!-- Espaces de Jeux -->
+        <div class="timeline-card">
+            <div class="timeline-header">
+                <span class="timeline-title">🎡 Espaces de Jeux (17 367 m²)</span>
+                <span class="timeline-surface">17 367 m²</span>
+            </div>
+            
+            <div class="phase-item">
+                <div class="phase-header">
+                    <span class="phase-name">Phase 1 : PRÉPARATION DU SITE</span>
+                    <div class="phase-meta">
+                        <span class="phase-duration">2 mois</span>
+                        <span class="phase-cost">3 473 400 €</span>
+                    </div>
+                </div>
+                <div class="phase-content">
+                    Terrassements, VRD, fondations
+                </div>
+            </div>
+
+            <div class="phase-item">
+                <div class="phase-header">
+                    <span class="phase-name">Phase 2 : STRUCTURE & GROS ŒUVRE</span>
+                    <div class="phase-meta">
+                        <span class="phase-duration">4 mois</span>
+                        <span class="phase-cost">17 367 000 €</span>
+                    </div>
+                </div>
+                <div class="phase-content">
+                    Élévation, charpente, hors d'eau/hors d'air
+                </div>
+            </div>
+
+            <div class="phase-item">
+                <div class="phase-header">
+                    <span class="phase-name">Phase 3 : ÉQUIPEMENTS TECHNIQUES</span>
+                    <div class="phase-meta">
+                        <span class="phase-duration">2 mois</span>
+                        <span class="phase-cost">8 683 500 €</span>
+                    </div>
+                </div>
+                <div class="phase-content">
+                    CVC, électricité, plomberie, sécurité
+                </div>
+            </div>
+
+            <div class="phase-item">
+                <div class="phase-header">
+                    <span class="phase-name">Phase 4 : AMÉNAGEMENTS & FINITIONS</span>
+                    <div class="phase-meta">
+                        <span class="phase-duration">3 mois</span>
+                        <span class="phase-cost">10 420 200 €</span>
+                    </div>
+                </div>
+                <div class="phase-content">
+                    Cloisonnement, revêtements, mobilier
+                </div>
+            </div>
+
+            <div class="phase-item">
+                <div class="phase-header">
+                    <span class="phase-name">Phase 5 : MISE EN SERVICE</span>
+                    <div class="phase-meta">
+                        <span class="phase-duration">1 mois</span>
+                        <span class="phase-cost">868 350 €</span>
+                    </div>
+                </div>
+                <div class="phase-content">
+                    Tests, formation, réception, ouverture
+                </div>
+            </div>
+
+            <div class="total-section">
+                <div class="total-header">
+                    <span class="total-title">TOTAL ESPACES DE JEUX</span>
+                    <span class="total-cost">40 812 450 €</span>
+                </div>
+                <div class="total-duration">Durée totale : 12 mois</div>
+            </div>
+        </div>
+
+        <!-- Restaurant -->
+        <div class="timeline-card">
+            <div class="timeline-header">
+                <span class="timeline-title">🍽️ Restaurant (780 m²)</span>
+                <span class="timeline-surface">780 m²</span>
+            </div>
+            
+            <div class="phase-item">
+                <div class="phase-header">
+                    <span class="phase-name">Phase 1 : PRÉPARATION DU SITE</span>
+                    <div class="phase-meta">
+                        <span class="phase-duration">1 mois</span>
+                        <span class="phase-cost">156 000 €</span>
+                    </div>
+                </div>
+                <div class="phase-content">
+                    Terrassements, VRD, fondations
+                </div>
+            </div>
+
+            <div class="phase-item">
+                <div class="phase-header">
+                    <span class="phase-name">Phase 2 : STRUCTURE & GROS ŒUVRE</span>
+                    <div class="phase-meta">
+                        <span class="phase-duration">3 mois</span>
+                        <span class="phase-cost">780 000 €</span>
+                    </div>
+                </div>
+                <div class="phase-content">
+                    Élévation, charpente, hors d'eau/hors d'air
+                </div>
+            </div>
+
+            <div class="phase-item">
+                <div class="phase-header">
+                    <span class="phase-name">Phase 3 : ÉQUIPEMENTS TECHNIQUES</span>
+                    <div class="phase-meta">
+                        <span class="phase-duration">2 mois</span>
+                        <span class="phase-cost">390 000 €</span>
+                    </div>
+                </div>
+                <div class="phase-content">
+                    CVC, électricité, plomberie, sécurité
+                </div>
+            </div>
+
+            <div class="phase-item">
+                <div class="phase-header">
+                    <span class="phase-name">Phase 4 : AMÉNAGEMENTS & FINITIONS</span>
+                    <div class="phase-meta">
+                        <span class="phase-duration">2 mois</span>
+                        <span class="phase-cost">468 000 €</span>
+                    </div>
+                </div>
+                <div class="phase-content">
+                    Cloisonnement, revêtements, mobilier
+                </div>
+            </div>
+
+            <div class="phase-item">
+                <div class="phase-header">
+                    <span class="phase-name">Phase 5 : MISE EN SERVICE</span>
+                    <div class="phase-meta">
+                        <span class="phase-duration">1 mois</span>
+                        <span class="phase-cost">39 000 €</span>
+                    </div>
+                </div>
+                <div class="phase-content">
+                    Tests, formation, réception, ouverture
+                </div>
+            </div>
+
+            <div class="total-section">
+                <div class="total-header">
+                    <span class="total-title">TOTAL RESTAURANT</span>
+                    <span class="total-cost">1 833 000 €</span>
+                </div>
+                <div class="total-duration">Durée totale : 9 mois</div>
+            </div>
+        </div>
+
+        <!-- Résumé Global -->
+        <div class="mt-8 bg-slate-800 rounded-lg border border-slate-700 p-6">
+            <h3 class="text-xl font-semibold text-white mb-6">📊 Résumé Global de la Construction</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="p-4 bg-blue-900/20 rounded-lg border border-blue-700/30">
+                    <h4 class="font-medium text-blue-400 mb-2">💰 Coût Total</h4>
+                    <p class="text-3xl font-bold text-white">59 536 180 €</p>
+                    <p class="text-sm text-blue-300">Investissement global</p>
+                </div>
+                <div class="p-4 bg-green-900/20 rounded-lg border border-green-700/30">
+                    <h4 class="font-medium text-green-400 mb-2">⏱️ Durée Totale</h4>
+                    <p class="text-3xl font-bold text-white">25 mois</p>
+                    <p class="text-sm text-green-300">Planning de construction</p>
+                </div>
+                <div class="p-4 bg-purple-900/20 rounded-lg border border-purple-700/30">
+                    <h4 class="font-medium text-purple-400 mb-2">🏗️ Surface Totale</h4>
+                    <p class="text-3xl font-bold text-white">25 335 m²</p>
+                    <p class="text-sm text-purple-300">Surface construite</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Bottom Navigation -->
+    <footer class="bg-slate-900 border-t border-slate-700 fixed bottom-0 left-0 right-0">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-center h-16">
+                <div class="flex items-center space-x-1">
+                    <a href="zone-marina.html" class="nav-tab">Zone</a>
+                    <a href="timeline-marina.html" class="nav-tab active">Timeline</a>
+                    <a href="couts-marina.html" class="nav-tab">Coûts</a>
+                    <a href="financier-marina.html" class="nav-tab">Financier</a>
+                    <a href="esg-marina.html" class="nav-tab">ESG</a>
+                    <a href="plans-marina.html" class="nav-tab">Plans</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <div class="h-16"></div> <!-- Spacer for fixed footer -->
+</body>
+</html>

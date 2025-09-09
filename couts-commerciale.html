@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coûts - Zone Commerciale | World State City</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-900 text-white min-h-screen">
+    <!-- Header -->
+    <header class="bg-slate-800 border-b border-slate-700">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-4">
+                    <a href="world-state-city.html" class="text-slate-400 hover:text-white transition-colors">
+                        ← Retour à World State City
+                    </a>
+                    <div class="w-px h-6 bg-slate-600"></div>
+                    <h1 class="text-xl font-semibold">Zone Commerciale</h1>
+                </div>
+                
+                <!-- Navigation Tabs -->
+                <div class="flex items-center space-x-1">
+                    <a href="zone-commerciale.html" class="nav-tab">Zone</a>
+                    <a href="timeline-commerciale.html" class="nav-tab">Timeline</a>
+                    <a href="couts-commerciale.html" class="nav-tab active">Coûts</a>
+                    <a href="financier-commerciale.html" class="nav-tab">Financier</a>
+                    <a href="esg-commerciale.html" class="nav-tab">ESG</a>
+                    <a href="plans-commerciale.html" class="nav-tab">Plans</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-8">
+        <div class="mb-8">
+            <h2 class="text-2xl font-bold mb-2">💰 Coûts Zone Commerciale</h2>
+            <p class="text-slate-400">Détail des coûts et budget pour le développement de la zone commerciale</p>
+        </div>
+
+        <!-- Budget Overview -->
+        <div class="grid grid-cols-1 lg:grid-cols-4 gap-6 mb-8">
+            <div class="bg-slate-800 rounded-lg border border-slate-700 p-6">
+                <div class="flex items-center mb-4">
+                    <div class="w-12 h-12 bg-blue-600 rounded-lg flex items-center justify-center mr-4">
+                        <span class="text-2xl">💰</span>
+                    </div>
+                    <div>
+                        <h3 class="font-semibold">Budget Total</h3>
+                        <p class="text-2xl font-bold text-blue-400">3.2 Mds MAD</p>
+                    </div>
+                </div>
+                <div class="text-sm text-slate-400">
+                    <div class="flex justify-between">
+                        <span>Dépensé:</span>
+                        <span>1.1 Mds MAD</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span>Restant:</span>
+                        <span>2.1 Mds MAD</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-slate-800 rounded-lg border border-slate-700 p-6">
+                <div class="flex items-center mb-4">
+                    <div class="w-12 h-12 bg-green-600 rounded-lg flex items-center justify-center mr-4">
+                        <span class="text-2xl">🏗️</span>
+                    </div>
+                    <div>
+                        <h3 class="font-semibold">Construction</h3>
+                        <p class="text-2xl font-bold text-green-400">2.1 Mds MAD</p>
+                    </div>
+                </div>
+                <div class="text-sm text-slate-400">65% du budget total</div>
+            </div>
+
+            <div class="bg-slate-800 rounded-lg border border-slate-700 p-6">
+                <div class="flex items-center mb-4">
+                    <div class="w-12 h-12 bg-purple-600 rounded-lg flex items-center justify-center mr-4">
+                        <span class="text-2xl">🛣️</span>
+                    </div>
+                    <div>
+                        <h3 class="font-semibold">Infrastructure</h3>
+                        <p class="text-2xl font-bold text-purple-400">640 M MAD</p>
+                    </div>
+                </div>
+                <div class="text-sm text-slate-400">20% du budget total</div>
+            </div>
+
+            <div class="bg-slate-800 rounded-lg border border-slate-700 p-6">
+                <div class="flex items-center mb-4">
+                    <div class="w-12 h-12 bg-orange-600 rounded-lg flex items-center justify-center mr-4">
+                        <span class="text-2xl">⚙️</span>
+                    </div>
+                    <div>
+                        <h3 class="font-semibold">Équipements</h3>
+                        <p class="text-2xl font-bold text-orange-400">480 M MAD</p>
+                    </div>
+                </div>
+                <div class="text-sm text-slate-400">15% du budget total</div>
+            </div>
+        </div>
+
+        <!-- Répartition Détaillée -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-8">
+            <!-- Coûts par Phase -->
+            <div class="bg-slate-800 rounded-lg border border-slate-700 p-6">
+                <h3 class="text-lg font-semibold mb-6">📊 Répartition par Phase</h3>
+                <div class="space-y-4">
+                    <div class="flex justify-between items-center">
+                        <span>Phase 1: Préparation</span>
+                        <span class="font-semibold">160 M MAD</span>
+                    </div>
+                    <div class="w-full bg-slate-700 rounded-full h-2">
+                        <div class="bg-blue-600 h-2 rounded-full" style="width: 5%"></div>
+                    </div>
+
+                    <div class="flex justify-between items-center">
+                        <span>Phase 2: Infrastructure</span>
+                        <span class="font-semibold">640 M MAD</span>
+                    </div>
+                    <div class="w-full bg-slate-700 rounded-full h-2">
+                        <div class="bg-green-600 h-2 rounded-full" style="width: 20%"></div>
+                    </div>
+
+                    <div class="flex justify-between items-center">
+                        <span>Phase 3: Construction</span>
+                        <span class="font-semibold">2.1 Mds MAD</span>
+                    </div>
+                    <div class="w-full bg-slate-700 rounded-full h-2">
+                        <div class="bg-purple-600 h-2 rounded-full" style="width: 65%"></div>
+                    </div>
+
+                    <div class="flex justify-between items-center">
+                        <span>Phase 4: Équipements</span>
+                        <span class="font-semibold">320 M MAD</span>
+                    </div>
+                    <div class="w-full bg-slate-700 rounded-full h-2">
+                        <div class="bg-orange-600 h-2 rounded-full" style="width: 10%"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Coûts par Type -->
+            <div class="bg-slate-800 rounded-lg border border-slate-700 p-6">
+                <h3 class="text-lg font-semibold mb-6">🏬 Coûts par Type de Commerce</h3>
+                <div class="space-y-4">
+                    <div class="flex justify-between items-center">
+                        <span>Centre Commercial Principal</span>
+                        <span class="font-semibold">1.2 Mds MAD</span>
+                    </div>
+                    <div class="w-full bg-slate-700 rounded-full h-2">
+                        <div class="bg-blue-600 h-2 rounded-full" style="width: 38%"></div>
+                    </div>
+
+                    <div class="flex justify-between items-center">
+                        <span>Outlet Mall</span>
+                        <span class="font-semibold">800 M MAD</span>
+                    </div>
+                    <div class="w-full bg-slate-700 rounded-full h-2">
+                        <div class="bg-green-600 h-2 rounded-full" style="width: 25%"></div>
+                    </div>
+
+                    <div class="flex justify-between items-center">
+                        <span>Espaces de Divertissement</span>
+                        <span class="font-semibold">640 M MAD</span>
+                    </div>
+                    <div class="w-full bg-slate-700 rounded-full h-2">
+                        <div class="bg-purple-600 h-2 rounded-full" style="width: 20%"></div>
+                    </div>
+
+                    <div class="flex justify-between items-center">
+                        <span>Restaurants & Food Court</span>
+                        <span class="font-semibold">320 M MAD</span>
+                    </div>
+                    <div class="w-full bg-slate-700 rounded-full h-2">
+                        <div class="bg-orange-600 h-2 rounded-full" style="width: 10%"></div>
+                    </div>
+
+                    <div class="flex justify-between items-center">
+                        <span>Parking & Services</span>
+                        <span class="font-semibold">240 M MAD</span>
+                    </div>
+                    <div class="w-full bg-slate-700 rounded-full h-2">
+                        <div class="bg-yellow-600 h-2 rounded-full" style="width: 7%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Détail des Coûts -->
+        <div class="bg-slate-800 rounded-lg border border-slate-700 p-6 mb-8">
+            <h3 class="text-lg font-semibold mb-6">📋 Détail des Coûts</h3>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm">
+                    <thead>
+                        <tr class="border-b border-slate-700">
+                            <th class="text-left py-3 px-4">Poste</th>
+                            <th class="text-right py-3 px-4">Budget (MAD)</th>
+                            <th class="text-right py-3 px-4">Dépensé</th>
+                            <th class="text-right py-3 px-4">Restant</th>
+                            <th class="text-right py-3 px-4">%</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-700">
+                        <tr>
+                            <td class="py-3 px-4">Terrassement & VRD</td>
+                            <td class="py-3 px-4 text-right">240 M</td>
+                            <td class="py-3 px-4 text-right text-green-400">180 M</td>
+                            <td class="py-3 px-4 text-right">60 M</td>
+                            <td class="py-3 px-4 text-right">75%</td>
+                        </tr>
+                        <tr>
+                            <td class="py-3 px-4">Réseaux (Eau, Électricité)</td>
+                            <td class="py-3 px-4 text-right">160 M</td>
+                            <td class="py-3 px-4 text-right text-green-400">120 M</td>
+                            <td class="py-3 px-4 text-right">40 M</td>
+                            <td class="py-3 px-4 text-right">75%</td>
+                        </tr>
+                        <tr>
+                            <td class="py-3 px-4">Voirie & Parking</td>
+                            <td class="py-3 px-4 text-right">240 M</td>
+                            <td class="py-3 px-4 text-right text-blue-400">80 M</td>
+                            <td class="py-3 px-4 text-right">160 M</td>
+                            <td class="py-3 px-4 text-right">33%</td>
+                        </tr>
+                        <tr>
+                            <td class="py-3 px-4">Gros Œuvre Bâtiments</td>
+                            <td class="py-3 px-4 text-right">1.4 Mds</td>
+                            <td class="py-3 px-4 text-right text-yellow-400">420 M</td>
+                            <td class="py-3 px-4 text-right">980 M</td>
+                            <td class="py-3 px-4 text-right">30%</td>
+                        </tr>
+                        <tr>
+                            <td class="py-3 px-4">Second Œuvre & Finitions</td>
+                            <td class="py-3 px-4 text-right">700 M</td>
+                            <td class="py-3 px-4 text-right text-red-400">140 M</td>
+                            <td class="py-3 px-4 text-right">560 M</td>
+                            <td class="py-3 px-4 text-right">20%</td>
+                        </tr>
+                        <tr>
+                            <td class="py-3 px-4">Équipements Techniques</td>
+                            <td class="py-3 px-4 text-right">320 M</td>
+                            <td class="py-3 px-4 text-right text-red-400">64 M</td>
+                            <td class="py-3 px-4 text-right">256 M</td>
+                            <td class="py-3 px-4 text-right">20%</td>
+                        </tr>
+                        <tr>
+                            <td class="py-3 px-4">Aménagements Extérieurs</td>
+                            <td class="py-3 px-4 text-right">160 M</td>
+                            <td class="py-3 px-4 text-right text-red-400">16 M</td>
+                            <td class="py-3 px-4 text-right">144 M</td>
+                            <td class="py-3 px-4 text-right">10%</td>
+                        </tr>
+                    </tbody>
+                    <tfoot class="border-t border-slate-700 font-semibold">
+                        <tr>
+                            <td class="py-3 px-4">TOTAL</td>
+                            <td class="py-3 px-4 text-right text-blue-400">3.2 Mds</td>
+                            <td class="py-3 px-4 text-right text-green-400">1.1 Mds</td>
+                            <td class="py-3 px-4 text-right">2.1 Mds</td>
+                            <td class="py-3 px-4 text-right">34%</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </div>
+
+        <!-- Prévisions Financières -->
+        <div class="bg-slate-800 rounded-lg border border-slate-700 p-6">
+            <h3 class="text-lg font-semibold mb-6">📈 Prévisions Financières</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="text-center p-4 bg-slate-700 rounded-lg">
+                    <div class="text-2xl font-bold text-green-400 mb-2">4.8 Mds MAD</div>
+                    <div class="text-sm text-slate-400">Chiffre d'affaires prévisionnel année 1</div>
+                </div>
+                <div class="text-center p-4 bg-slate-700 rounded-lg">
+                    <div class="text-2xl font-bold text-blue-400 mb-2">650</div>
+                    <div class="text-sm text-slate-400">Boutiques et points de vente</div>
+                </div>
+                <div class="text-center p-4 bg-slate-700 rounded-lg">
+                    <div class="text-2xl font-bold text-purple-400 mb-2">15M</div>
+                    <div class="text-sm text-slate-400">Visiteurs annuels prévus</div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-800 border-t border-slate-700 mt-12">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-4">
+                    <a href="world-state-city.html" class="text-slate-400 hover:text-white transition-colors">
+                        ← Retour à World State City
+                    </a>
+                </div>
+                
+                <!-- Navigation Tabs -->
+                <div class="flex items-center space-x-1">
+                    <a href="zone-commerciale.html" class="nav-tab">Zone</a>
+                    <a href="timeline-commerciale.html" class="nav-tab">Timeline</a>
+                    <a href="couts-commerciale.html" class="nav-tab active">Coûts</a>
+                    <a href="financier-commerciale.html" class="nav-tab">Financier</a>
+                    <a href="esg-commerciale.html" class="nav-tab">ESG</a>
+                    <a href="plans-commerciale.html" class="nav-tab">Plans</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <style>
+        .nav-tab {
+            @apply px-3 py-2 text-sm font-medium rounded-md transition-colors;
+            @apply text-slate-400 hover:text-white hover:bg-slate-700;
+        }
+        .nav-tab.active {
+            @apply text-white bg-blue-600;
+        }
+    </style>
+</body>
+</html>

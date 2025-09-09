@@ -1,0 +1,104 @@
+STRUCTURE COMMUNE - DONNÉES PHYSIQUES PAR ZONE
+A. IDENTIFICATION ZONE
+
+Nom de la zone : ZONE RESIDENTIEL 
+Code zone : WSC-Z25001
+Position dans la smart city : NORD-OUEST
+Zones adjacentes : Zone logistique, Zone tertiaire, Zone centrale (Polo Club, équipements)
+
+B. DONNÉES PHYSIQUES ZONE
+SUPERFICIE & OCCUPATION
+
+Surface totale zone :  58 hectares
+Surface constructible au sol  : 21 hectares 
+Surface bâtie totale au sol  : 156 012 m²
+Surface bâtie totale en hauteur   : 1,373,300 m²
+Surface bâtie totale en hauteur   : 1,373,300 m²
+Coefficient d'occupation sols global : 0,58
+Nombre total d'assets :  201 villas 4 tours et 5 complexes buildings 1 poste de police 1 lieux de culte et l'école  - 213 bâtiments/équipements 
+Densité de construction : 5778 m²/ha plancher/hectare
+
+C. ESPACES & AMÉNAGEMENTS
+
+Espaces verts : 6.75 hectares (25% de la zone)
+Voirie interne : 6.2km linéaires (8 m de large moyen)
+Places de parking : 651 places (30.87% couvertes) dans le quartiers des villas et 358 places dans les zones des appartement 
+Espaces piétons : 14580 m² (allées, promenades, places)
+Pistes cyclables : 1.95 km linéaires
+Plans d'eau/bassins : 2770.818 m² 
+ 
+D. RELIEF & TOPOGRAPHIE (NON CONNUE )
+
+Altitude minimale : ___ m
+Altitude maximale : ___ m
+Dénivelé moyen : ___ m
+Pente moyenne : ___%
+Points de vue remarquables : [Liste des panoramas]
+E. INFRASTRUCTURES ZONE
+
+Longueur réseaux électriques : 7,89  km
+Longueur réseaux eau : 6.89km
+Longueur réseaux assainissement : 8.56 km
+Longueur réseaux télécoms : 10.25 km
+Postes de transformation : 6 unités
+Stations de traitement : 2 unités
+
+F. CIRCULATION & TRANSPORT
+
+Entrées/sorties zone : 2 accès principaux (Vers le centre  ville)
+Entrées/sorties zone : 2 accès secondaires  (depuis le VDN )
+Capacité de circulation : 1 200 véhicules/heure (via voirie 6,2 km)
+Transport en commun : Ligne de tramway (1 station dans la zone S1)
+Distance centre-ville : 1157.269 km depuis la zone le plus éloigné de la ville  ( minutes)
+
+G. SERVICES MUTUALISÉS
+
+Centrale énergétique : 7.89 MW installés
+Centrale énergétique : 372.863 m² installés
+Station épuration : 905 m³/jour
+Collecte déchets : 5 tonnes/jour
+
+H. ENVIRONNEMENT & DURABILITÉ
+
+Certification environnementale zone : [Label obtenu]
+Production énergies renouvelables : estimations 4.5 MW répartie principalement sur les 5 immeubles résidentiels
+Taux d'autonomie énergétique : 44,9%
+Biodiversité : 	(espèces local)  espèces végétales répertoriées
+Qualité de l'air : Bon (PM10 < 25 µg/m³)
+
+I. SMART ZONE
+
+Capteurs IoT déployés : 154 unités
+Bornes wifi publiques : 14 points d'accès
+Éclairage intelligent : 354 points lumineux connectés
+Système de gestion centralisé : Plateforme intégrée via réseau comme le fibre optique, assurant la supervision de l’éclairage public, de la consommation énergétique, des capteurs de pollution/qualité de l’air, des alertes de sécurité et du stationnement intelligent
+Applications mobiles dédiées : WSC SmartLife-WSC Énergie-WSC Parking (disponibilité et réservation)-WSC Alertes (incidents, urgences, météo)
+
+J. CAPACITÉS GLOBALES
+
+Population/utilisateurs max : 21920 personnes
+Emplois zone : ___ postes de travail
+Visiteurs/jour : 6576 personnes (estimation soit 30%) 
+Véhicules/jour : 10273 passages
+Consommation électrique zone : 67 760 MWh/an
+Consommation eau zone : 2 192 000 m³/an
+
+K. INTERFACES ZONE
+
+Connexions avec autres zones :
+3 ponts routiers vers zones tertiaires et logistiques
+2 passages piétons tramway vers le centre (Polo Club, commerces)
+1 tunnel technique pour réseaux souterrains (eau, fibre, énergie)
+Services partagés :
+Poste de sécurité commun avec zone commerciale
+Station d’épuration mutualisée avec zones ouest
+Ligne de tramway en traversée
+Station de navette partagée avec zone tertiaire
+Espaces verts linéaires connectés
+Flux inter-zones : ˜ 5 200 personnes/jour
+(résidents se rendant au travail ou aux services des autres zones, et inversement)
+Transport inter-zones :
+Tramway (1 ligne traversante, 1 station)
+Navettes électriques
+Voiries internes connectées à 3 accès principaux
+Pistes cyclables interconnectées aux zones voisines

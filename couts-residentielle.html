@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coûts - Zone Résidentielle | World State City</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-900 text-white min-h-screen">
+    <!-- Header -->
+    <header class="bg-slate-800 border-b border-slate-700">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-4">
+                    <a href="world-state-city.html" class="text-slate-400 hover:text-white transition-colors">
+                        ← Retour à World State City
+                    </a>
+                    <div class="w-px h-6 bg-slate-600"></div>
+                    <h1 class="text-xl font-semibold">Zone Résidentielle</h1>
+                </div>
+                
+                <!-- Navigation Tabs -->
+                <div class="flex items-center space-x-1">
+                    <button class="nav-tab" onclick="window.location.href='zone-residentielle.html'">Zone</button>
+                    <button class="nav-tab" onclick="window.location.href='timeline-residentielle.html'">Timeline</button>
+                    <button class="nav-tab active">Coûts</button>
+                    <button class="nav-tab" onclick="window.location.href='financier-residentielle.html'">Financier</button>
+                    <button class="nav-tab" onclick="window.location.href='esg-residentielle.html'">ESG</button>
+                    <button class="nav-tab" onclick="window.location.href='plans-residentielle.html'">Plans</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-8">
+        <div class="mb-8">
+            <h2 class="text-2xl font-bold mb-2">💰 Coûts Zone Résidentielle</h2>
+            <p class="text-slate-400">Détail des coûts et budget pour le développement de la zone résidentielle</p>
+        </div>
+
+        <!-- Budget Overview -->
+        <div class="grid grid-cols-1 lg:grid-cols-4 gap-6 mb-8">
+            <div class="bg-slate-800 rounded-lg border border-slate-700 p-6">
+                <div class="flex items-center mb-4">
+                    <div class="w-12 h-12 bg-blue-600 rounded-lg flex items-center justify-center mr-4">
+                        <span class="text-2xl">💰</span>
+                    </div>
+                    <div>
+                        <h3 class="font-semibold">Budget Total</h3>
+                        <p class="text-2xl font-bold text-blue-400">2.8 Mds MAD</p>
+                    </div>
+                </div>
+                <div class="text-sm text-slate-400">
+                    <div class="flex justify-between mb-1">
+                        <span>Engagé</span>
+                        <span>1.2 Mds MAD</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span>Restant</span>
+                        <span>1.6 Mds MAD</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-slate-800 rounded-lg border border-slate-700 p-6">
+                <div class="flex items-center mb-4">
+                    <div class="w-12 h-12 bg-green-600 rounded-lg flex items-center justify-center mr-4">
+                        <span class="text-2xl">🏗️</span>
+                    </div>
+                    <div>
+                        <h3 class="font-semibold">Coût Construction</h3>
+                        <p class="text-2xl font-bold text-green-400">1.9 Mds MAD</p>
+                    </div>
+                </div>
+                <div class="text-sm text-slate-400">
+                    <div class="flex justify-between mb-1">
+                        <span>Villas</span>
+                        <span>850 M MAD</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span>Tours</span>
+                        <span>650 M MAD</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-slate-800 rounded-lg border border-slate-700 p-6">
+                <div class="flex items-center mb-4">
+                    <div class="w-12 h-12 bg-purple-600 rounded-lg flex items-center justify-center mr-4">
+                        <span class="text-2xl">🔧</span>
+                    </div>
+                    <div>
+                        <h3 class="font-semibold">Infrastructure</h3>
+                        <p class="text-2xl font-bold text-purple-400">450 M MAD</p>
+                    </div>
+                </div>
+                <div class="text-sm text-slate-400">
+                    <div class="flex justify-between mb-1">
+                        <span>Réseaux</span>
+                        <span>280 M MAD</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span>Voirie</span>
+                        <span>170 M MAD</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-slate-800 rounded-lg border border-slate-700 p-6">
+                <div class="flex items-center mb-4">
+                    <div class="w-12 h-12 bg-orange-600 rounded-lg flex items-center justify-center mr-4">
+                        <span class="text-2xl">🌱</span>
+                    </div>
+                    <div>
+                        <h3 class="font-semibold">Aménagement</h3>
+                        <p class="text-2xl font-bold text-orange-400">450 M MAD</p>
+                    </div>
+                </div>
+                <div class="text-sm text-slate-400">
+                    <div class="flex justify-between mb-1">
+                        <span>Espaces Verts</span>
+                        <span>180 M MAD</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span>Équipements</span>
+                        <span>270 M MAD</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Detailed Cost Breakdown -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-8">
+            <div class="bg-slate-800 rounded-lg border border-slate-700 p-6">
+                <h3 class="text-lg font-semibold mb-6">🏘️ Détail Construction</h3>
+                <div class="space-y-4">
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm">Villas (201 unités)</span>
+                        <span class="font-semibold">850 M MAD</span>
+                    </div>
+                    <div class="w-full bg-slate-700 rounded-full h-2">
+                        <div class="bg-blue-600 h-2 rounded-full" style="width: 30%"></div>
+                    </div>
+                    
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm">Tours Résidentielles (4)</span>
+                        <span class="font-semibold">650 M MAD</span>
+                    </div>
+                    <div class="w-full bg-slate-700 rounded-full h-2">
+                        <div class="bg-green-600 h-2 rounded-full" style="width: 23%"></div>
+                    </div>
+                    
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm">Complexes (5)</span>
+                        <span class="font-semibold">320 M MAD</span>
+                    </div>
+                    <div class="w-full bg-slate-700 rounded-full h-2">
+                        <div class="bg-purple-600 h-2 rounded-full" style="width: 11%"></div>
+                    </div>
+                    
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm">Équipements (école, police)</span>
+                        <span class="font-semibold">80 M MAD</span>
+                    </div>
+                    <div class="w-full bg-slate-700 rounded-full h-2">
+                        <div class="bg-orange-600 h-2 rounded-full" style="width: 3%"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-slate-800 rounded-lg border border-slate-700 p-6">
+                <h3 class="text-lg font-semibold mb-6">🔧 Détail Infrastructure</h3>
+                <div class="space-y-4">
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm">Réseaux électriques (7.89 km)</span>
+                        <span class="font-semibold">120 M MAD</span>
+                    </div>
+                    <div class="w-full bg-slate-700 rounded-full h-2">
+                        <div class="bg-blue-600 h-2 rounded-full" style="width: 4%"></div>
+                    </div>
+                    
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm">Réseaux eau (6.89 km)</span>
+                        <span class="font-semibold">85 M MAD</span>
+                    </div>
+                    <div class="w-full bg-slate-700 rounded-full h-2">
+                        <div class="bg-green-600 h-2 rounded-full" style="width: 3%"></div>
+                    </div>
+                    
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm">Assainissement (8.56 km)</span>
+                        <span class="font-semibold">75 M MAD</span>
+                    </div>
+                    <div class="w-full bg-slate-700 rounded-full h-2">
+                        <div class="bg-purple-600 h-2 rounded-full" style="width: 3%"></div>
+                    </div>
+                    
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm">Télécoms (10.25 km)</span>
+                        <span class="font-semibold">100 M MAD</span>
+                    </div>
+                    <div class="w-full bg-slate-700 rounded-full h-2">
+                        <div class="bg-orange-600 h-2 rounded-full" style="width: 4%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Cost Evolution -->
+        <div class="bg-slate-800 rounded-lg border border-slate-700 p-6 mb-8">
+            <h3 class="text-lg font-semibold mb-6">📈 Évolution des Coûts</h3>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                <div class="text-center">
+                    <div class="text-2xl font-bold text-blue-400 mb-2">Q1 2024</div>
+                    <div class="text-sm text-slate-400">Infrastructure</div>
+                    <div class="text-lg font-semibold">180 M MAD</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-2xl font-bold text-green-400 mb-2">Q2 2024</div>
+                    <div class="text-sm text-slate-400">Terrassement</div>
+                    <div class="text-lg font-semibold">320 M MAD</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-2xl font-bold text-purple-400 mb-2">Q3 2024</div>
+                    <div class="text-sm text-slate-400">Construction</div>
+                    <div class="text-lg font-semibold">450 M MAD</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-2xl font-bold text-orange-400 mb-2">Q4 2024</div>
+                    <div class="text-sm text-slate-400">Aménagement</div>
+                    <div class="text-lg font-semibold">280 M MAD</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Cost Analysis -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            <div class="bg-slate-800 rounded-lg border border-slate-700 p-6">
+                <h3 class="text-lg font-semibold mb-6">📊 Analyse Coût/Surface</h3>
+                <div class="space-y-4">
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm">Coût par m² constructible</span>
+                        <span class="font-semibold">13,300 MAD/m²</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm">Coût par hectare</span>
+                        <span class="font-semibold">48.3 M MAD/ha</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm">Coût par habitant</span>
+                        <span class="font-semibold">127,700 MAD/hab</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm">Coût par logement</span>
+                        <span class="font-semibold">13.1 M MAD/log</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-slate-800 rounded-lg border border-slate-700 p-6">
+                <h3 class="text-lg font-semibold mb-6">⚠️ Risques & Contingences</h3>
+                <div class="space-y-4">
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm">Contingence générale</span>
+                        <span class="font-semibold">140 M MAD (5%)</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm">Inflation matériaux</span>
+                        <span class="font-semibold">84 M MAD (3%)</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm">Délais supplémentaires</span>
+                        <span class="font-semibold">56 M MAD (2%)</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm">Total contingences</span>
+                        <span class="font-semibold text-orange-400">280 M MAD</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-800 border-t border-slate-700 mt-12">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-4">
+                    <a href="world-state-city.html" class="text-slate-400 hover:text-white transition-colors">
+                        ← Retour à World State City
+                    </a>
+                </div>
+                
+                <!-- Navigation Tabs -->
+                <div class="flex items-center space-x-1">
+                    <button class="nav-tab" onclick="window.location.href='zone-residentielle.html'">Zone</button>
+                    <button class="nav-tab" onclick="window.location.href='timeline-residentielle.html'">Timeline</button>
+                    <button class="nav-tab active">Coûts</button>
+                    <button class="nav-tab" onclick="window.location.href='financier-residentielle.html'">Financier</button>
+                    <button class="nav-tab" onclick="window.location.href='esg-residentielle.html'">ESG</button>
+                    <button class="nav-tab" onclick="window.location.href='plans-residentielle.html'">Plans</button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <style>
+        .nav-tab {
+            @apply px-3 py-2 text-sm font-medium rounded-md transition-colors;
+            @apply text-slate-400 hover:text-white hover:bg-slate-700;
+        }
+        .nav-tab.active {
+            @apply text-white bg-blue-600;
+        }
+    </style>
+</body>
+</html>

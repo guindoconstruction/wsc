@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timeline - Zone Logistique | World State City</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-900 text-white min-h-screen">
+    <!-- Header -->
+    <header class="bg-slate-800 border-b border-slate-700">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-4">
+                    <a href="world-state-city.html" class="text-slate-400 hover:text-white transition-colors">
+                        ← Retour à World State City
+                    </a>
+                    <div class="w-px h-6 bg-slate-600"></div>
+                    <h1 class="text-xl font-semibold">Zone Logistique</h1>
+                </div>
+                
+                <!-- Navigation Tabs -->
+                <div class="flex items-center space-x-1">
+                    <button class="nav-tab" onclick="window.location.href='zone-logistique.html'">Zone</button>
+                    <button class="nav-tab active">Timeline</button>
+                    <button class="nav-tab" onclick="window.location.href='couts-logistique.html'">Coûts</button>
+                    <button class="nav-tab" onclick="window.location.href='financier-logistique.html'">Financier</button>
+                    <button class="nav-tab" onclick="window.location.href='esg-logistique.html'">ESG</button>
+                    <button class="nav-tab" onclick="window.location.href='plans-logistique.html'">Plans</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-8">
+        <div class="mb-8">
+            <h2 class="text-2xl font-bold mb-2">📅 Timeline Zone Logistique</h2>
+            <p class="text-slate-400">Planning et phases de développement du hub logistique</p>
+        </div>
+
+        <!-- Vue d'ensemble du projet -->
+        <div class="bg-slate-800 rounded-lg border border-slate-700 p-6 mb-8">
+            <h3 class="text-lg font-semibold mb-6">📊 Vue d'Ensemble du Projet</h3>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                <div class="bg-slate-700 rounded-lg p-4">
+                    <div class="text-2xl mb-2">🏗️</div>
+                    <div class="text-2xl font-bold mb-1">36</div>
+                    <div class="text-sm text-slate-400">Mois de développement</div>
+                </div>
+                <div class="bg-slate-700 rounded-lg p-4">
+                    <div class="text-2xl mb-2">📦</div>
+                    <div class="text-2xl font-bold mb-1">4</div>
+                    <div class="text-sm text-slate-400">Phases principales</div>
+                </div>
+                <div class="bg-slate-700 rounded-lg p-4">
+                    <div class="text-2xl mb-2">🎯</div>
+                    <div class="text-2xl font-bold mb-1">12</div>
+                    <div class="text-sm text-slate-400">Jalons critiques</div>
+                </div>
+                <div class="bg-slate-700 rounded-lg p-4">
+                    <div class="text-2xl mb-2">⚡</div>
+                    <div class="text-2xl font-bold mb-1">85%</div>
+                    <div class="text-sm text-slate-400">Progression actuelle</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Gantt Chart -->
+        <div class="bg-slate-800 rounded-lg border border-slate-700 p-6 mb-8">
+            <h3 class="text-lg font-semibold mb-6">📈 Planning Gantt</h3>
+            <div class="space-y-4">
+                <div class="flex items-center">
+                    <div class="w-32 text-sm font-medium">Phase 1: Études</div>
+                    <div class="flex-1 bg-slate-700 rounded-full h-4 mx-4">
+                        <div class="bg-green-600 h-4 rounded-full" style="width: 100%"></div>
+                    </div>
+                    <div class="w-20 text-xs text-slate-400">Q1-Q2 2024</div>
+                </div>
+                
+                <div class="flex items-center">
+                    <div class="w-32 text-sm font-medium">Phase 2: Infrastructure</div>
+                    <div class="flex-1 bg-slate-700 rounded-full h-4 mx-4">
+                        <div class="bg-blue-600 h-4 rounded-full" style="width: 90%"></div>
+                    </div>
+                    <div class="w-20 text-xs text-slate-400">Q3 2024-Q1 2025</div>
+                </div>
+                
+                <div class="flex items-center">
+                    <div class="w-32 text-sm font-medium">Phase 3: Construction</div>
+                    <div class="flex-1 bg-slate-700 rounded-full h-4 mx-4">
+                        <div class="bg-yellow-600 h-4 rounded-full" style="width: 75%"></div>
+                    </div>
+                    <div class="w-20 text-xs text-slate-400">Q2 2025-Q4 2026</div>
+                </div>
+                
+                <div class="flex items-center">
+                    <div class="w-32 text-sm font-medium">Phase 4: Finalisation</div>
+                    <div class="flex-1 bg-slate-700 rounded-full h-4 mx-4">
+                        <div class="bg-purple-600 h-4 rounded-full" style="width: 25%"></div>
+                    </div>
+                    <div class="w-20 text-xs text-slate-400">Q1-Q2 2027</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Phases détaillées -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-8">
+            <!-- Phase 1 -->
+            <div class="bg-slate-800 rounded-lg border border-slate-700 p-6">
+                <div class="flex items-center mb-4">
+                    <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center mr-3">
+                        <span class="text-sm font-bold">1</span>
+                    </div>
+                    <h4 class="text-lg font-semibold">Phase 1: Études et Préparation</h4>
+                </div>
+                <div class="space-y-3 text-sm">
+                    <div class="flex justify-between">
+                        <span class="text-slate-400">Durée</span>
+                        <span>6 mois</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-slate-400">Statut</span>
+                        <span class="text-green-400">✓ Terminée</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-slate-400">Budget consommé</span>
+                        <span>€2.8M / €3.2M</span>
+                    </div>
+                </div>
+                <div class="mt-4 pt-4 border-t border-slate-700">
+                    <h5 class="font-medium mb-2">Livrables</h5>
+                    <ul class="text-xs space-y-1 text-slate-400">
+                        <li>• Études de faisabilité</li>
+                        <li>• Permis de construire</li>
+                        <li>• Appels d'offres</li>
+                        <li>• Sélection des entreprises</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Phase 2 -->
+            <div class="bg-slate-800 rounded-lg border border-slate-700 p-6">
+                <div class="flex items-center mb-4">
+                    <div class="w-8 h-8 bg-blue-600 rounded-full flex items-center justify-center mr-3">
+                        <span class="text-sm font-bold">2</span>
+                    </div>
+                    <h4 class="text-lg font-semibold">Phase 2: Infrastructure</h4>
+                </div>
+                <div class="space-y-3 text-sm">
+                    <div class="flex justify-between">
+                        <span class="text-slate-400">Durée</span>
+                        <span>9 mois</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-slate-400">Statut</span>
+                        <span class="text-blue-400">🔄 En cours (90%)</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-slate-400">Budget consommé</span>
+                        <span>€18.5M / €20.1M</span>
+                    </div>
+                </div>
+                <div class="mt-4 pt-4 border-t border-slate-700">
+                    <h5 class="font-medium mb-2">Livrables</h5>
+                    <ul class="text-xs space-y-1 text-slate-400">
+                        <li>• Terrassement et fondations</li>
+                        <li>• Réseaux (eau, électricité, fibre)</li>
+                        <li>• Routes d'accès</li>
+                        <li>• Système de sécurité</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Phase 3 -->
+            <div class="bg-slate-800 rounded-lg border border-slate-700 p-6">
+                <div class="flex items-center mb-4">
+                    <div class="w-8 h-8 bg-yellow-600 rounded-full flex items-center justify-center mr-3">
+                        <span class="text-sm font-bold">3</span>
+                    </div>
+                    <h4 class="text-lg font-semibold">Phase 3: Construction</h4>
+                </div>
+                <div class="space-y-3 text-sm">
+                    <div class="flex justify-between">
+                        <span class="text-slate-400">Durée</span>
+                        <span>21 mois</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-slate-400">Statut</span>
+                        <span class="text-yellow-400">🔄 En cours (75%)</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-slate-400">Budget consommé</span>
+                        <span>€45.2M / €58.7M</span>
+                    </div>
+                </div>
+                <div class="mt-4 pt-4 border-t border-slate-700">
+                    <h5 class="font-medium mb-2">Livrables</h5>
+                    <ul class="text-xs space-y-1 text-slate-400">
+                        <li>• Entrepôts et plateformes</li>
+                        <li>• Bureaux administratifs</li>
+                        <li>• Zones de chargement</li>
+                        <li>• Équipements logistiques</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Phase 4 -->
+            <div class="bg-slate-800 rounded-lg border border-slate-700 p-6">
+                <div class="flex items-center mb-4">
+                    <div class="w-8 h-8 bg-purple-600 rounded-full flex items-center justify-center mr-3">
+                        <span class="text-sm font-bold">4</span>
+                    </div>
+                    <h4 class="text-lg font-semibold">Phase 4: Finalisation</h4>
+                </div>
+                <div class="space-y-3 text-sm">
+                    <div class="flex justify-between">
+                        <span class="text-slate-400">Durée</span>
+                        <span>6 mois</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-slate-400">Statut</span>
+                        <span class="text-purple-400">⏳ Prévue</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-slate-400">Budget prévu</span>
+                        <span>€8.2M</span>
+                    </div>
+                </div>
+                <div class="mt-4 pt-4 border-t border-slate-700">
+                    <h5 class="font-medium mb-2">Livrables</h5>
+                    <ul class="text-xs space-y-1 text-slate-400">
+                        <li>• Tests et validation</li>
+                        <li>• Formation du personnel</li>
+                        <li>• Mise en service</li>
+                        <li>• Livraison finale</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Jalons critiques -->
+        <div class="bg-slate-800 rounded-lg border border-slate-700 p-6 mb-8">
+            <h3 class="text-lg font-semibold mb-6">🎯 Jalons Critiques</h3>
+            <div class="space-y-4">
+                <div class="flex items-center justify-between p-4 bg-slate-700 rounded-lg">
+                    <div class="flex items-center">
+                        <div class="w-3 h-3 bg-green-500 rounded-full mr-3"></div>
+                        <div>
+                            <div class="font-medium">Validation des études</div>
+                            <div class="text-sm text-slate-400">15/06/2024</div>
+                        </div>
+                    </div>
+                    <span class="text-green-400">✓ Réalisé</span>
+                </div>
+                
+                <div class="flex items-center justify-between p-4 bg-slate-700 rounded-lg">
+                    <div class="flex items-center">
+                        <div class="w-3 h-3 bg-green-500 rounded-full mr-3"></div>
+                        <div>
+                            <div class="font-medium">Début des travaux</div>
+                            <div class="text-sm text-slate-400">01/09/2024</div>
+                        </div>
+                    </div>
+                    <span class="text-green-400">✓ Réalisé</span>
+                </div>
+                
+                <div class="flex items-center justify-between p-4 bg-slate-700 rounded-lg">
+                    <div class="flex items-center">
+                        <div class="w-3 h-3 bg-blue-500 rounded-full mr-3"></div>
+                        <div>
+                            <div class="font-medium">Fondations terminées</div>
+                            <div class="text-sm text-slate-400">15/12/2024</div>
+                        </div>
+                    </div>
+                    <span class="text-blue-400">🔄 En cours</span>
+                </div>
+                
+                <div class="flex items-center justify-between p-4 bg-slate-700 rounded-lg">
+                    <div class="flex items-center">
+                        <div class="w-3 h-3 bg-gray-500 rounded-full mr-3"></div>
+                        <div>
+                            <div class="font-medium">Livraison Phase 1</div>
+                            <div class="text-sm text-slate-400">01/06/2025</div>
+                        </div>
+                    </div>
+                    <span class="text-gray-400">⏳ Prévu</span>
+                </div>
+                
+                <div class="flex items-center justify-between p-4 bg-slate-700 rounded-lg">
+                    <div class="flex items-center">
+                        <div class="w-3 h-3 bg-gray-500 rounded-full mr-3"></div>
+                        <div>
+                            <div class="font-medium">Ouverture commerciale</div>
+                            <div class="text-sm text-slate-400">01/07/2027</div>
+                        </div>
+                    </div>
+                    <span class="text-gray-400">⏳ Prévu</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Statistiques du projet -->
+        <div class="bg-slate-800 rounded-lg border border-slate-700 p-6">
+            <h3 class="text-lg font-semibold mb-6">📊 Statistiques du Projet</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-slate-700 rounded-lg p-4">
+                    <h4 class="font-medium mb-3">⏱️ Délais</h4>
+                    <div class="space-y-2 text-sm">
+                        <div class="flex justify-between">
+                            <span class="text-slate-400">Délai initial</span>
+                            <span>36 mois</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-slate-400">Délai actuel</span>
+                            <span>+2 mois</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-slate-400">Marge de sécurité</span>
+                            <span>4 mois</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-slate-700 rounded-lg p-4">
+                    <h4 class="font-medium mb-3">💰 Budget</h4>
+                    <div class="space-y-2 text-sm">
+                        <div class="flex justify-between">
+                            <span class="text-slate-400">Budget total</span>
+                            <span>€90.2M</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-slate-400">Dépensé</span>
+                            <span>€66.5M</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-slate-400">Reste à dépenser</span>
+                            <span>€23.7M</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-slate-700 rounded-lg p-4">
+                    <h4 class="font-medium mb-3">👥 Ressources</h4>
+                    <div class="space-y-2 text-sm">
+                        <div class="flex justify-between">
+                            <span class="text-slate-400">Équipe actuelle</span>
+                            <span>45 personnes</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-slate-400">Pic prévu</span>
+                            <span>120 personnes</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-slate-400">Sous-traitants</span>
+                            <span>8 entreprises</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-800 border-t border-slate-700 mt-12">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-4">
+                    <a href="world-state-city.html" class="text-slate-400 hover:text-white transition-colors">
+                        ← Retour à World State City
+                    </a>
+                </div>
+                
+                <!-- Navigation Tabs -->
+                <div class="flex items-center space-x-1">
+                    <button class="nav-tab" onclick="window.location.href='zone-logistique.html'">Zone</button>
+                    <button class="nav-tab active">Timeline</button>
+                    <button class="nav-tab" onclick="window.location.href='couts-logistique.html'">Coûts</button>
+                    <button class="nav-tab" onclick="window.location.href='financier-logistique.html'">Financier</button>
+                    <button class="nav-tab" onclick="window.location.href='esg-logistique.html'">ESG</button>
+                    <button class="nav-tab" onclick="window.location.href='plans-logistique.html'">Plans</button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <style>
+        .nav-tab {
+            @apply px-3 py-2 text-sm font-medium rounded-md transition-colors;
+            @apply text-slate-400 hover:text-white hover:bg-slate-700;
+        }
+        .nav-tab.active {
+            @apply text-white bg-blue-600;
+        }
+    </style>
+</body>
+</html>

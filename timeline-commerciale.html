@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timeline - Zone Commerciale | World State City</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .gantt-bar {
+            background: linear-gradient(90deg, #3b82f6, #1d4ed8);
+            border-radius: 4px;
+            height: 20px;
+            position: relative;
+        }
+        .gantt-bar.completed {
+            background: linear-gradient(90deg, #10b981, #059669);
+        }
+        .gantt-bar.delayed {
+            background: linear-gradient(90deg, #f59e0b, #d97706);
+        }
+        .gantt-bar.pending {
+            background: linear-gradient(90deg, #6b7280, #4b5563);
+        }
+    </style>
+</head>
+<body class="bg-slate-900 text-white min-h-screen">
+    <!-- Header -->
+    <header class="bg-slate-800 border-b border-slate-700">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-4">
+                    <a href="world-state-city.html" class="text-slate-400 hover:text-white transition-colors">
+                        ← Retour à World State City
+                    </a>
+                    <div class="w-px h-6 bg-slate-600"></div>
+                    <h1 class="text-xl font-semibold">Zone Commerciale</h1>
+                </div>
+                
+                <!-- Navigation Tabs -->
+                <div class="flex items-center space-x-1">
+                    <a href="zone-commerciale.html" class="nav-tab">Zone</a>
+                    <a href="timeline-commerciale.html" class="nav-tab active">Timeline</a>
+                    <a href="couts-commerciale.html" class="nav-tab">Coûts</a>
+                    <a href="financier-commerciale.html" class="nav-tab">Financier</a>
+                    <a href="esg-commerciale.html" class="nav-tab">ESG</a>
+                    <a href="plans-commerciale.html" class="nav-tab">Plans</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-8">
+        <div class="mb-8">
+            <h2 class="text-2xl font-bold mb-2">📅 Timeline Zone Commerciale</h2>
+            <p class="text-slate-400">Planification et suivi du développement de la zone commerciale</p>
+        </div>
+
+        <!-- Gantt Chart -->
+        <div class="bg-slate-800 rounded-lg border border-slate-700 p-6 mb-8">
+            <h3 class="text-lg font-semibold mb-6">📊 Diagramme de Gantt</h3>
+            
+            <!-- Timeline Header -->
+            <div class="grid grid-cols-13 gap-1 mb-4 text-xs text-slate-400">
+                <div class="col-span-3 font-medium">Phase</div>
+                <div class="text-center">2024 T1</div>
+                <div class="text-center">2024 T2</div>
+                <div class="text-center">2024 T3</div>
+                <div class="text-center">2024 T4</div>
+                <div class="text-center">2025 T1</div>
+                <div class="text-center">2025 T2</div>
+                <div class="text-center">2025 T3</div>
+                <div class="text-center">2025 T4</div>
+                <div class="text-center">2026 T1</div>
+                <div class="text-center">2026 T2</div>
+            </div>
+
+            <!-- Phase 1: Préparation -->
+            <div class="grid grid-cols-13 gap-1 mb-3 items-center">
+                <div class="col-span-3">
+                    <div class="text-sm font-medium">Phase 1: Préparation</div>
+                    <div class="text-xs text-slate-400">Études & Autorisations</div>
+                </div>
+                <div class="gantt-bar completed" style="width: 100%"></div>
+                <div class="gantt-bar completed" style="width: 80%"></div>
+                <div></div>
+                <div></div>
+                <div></div>
+                <div></div>
+                <div></div>
+                <div></div>
+                <div></div>
+                <div></div>
+            </div>
+
+            <!-- Phase 2: Infrastructure -->
+            <div class="grid grid-cols-13 gap-1 mb-3 items-center">
+                <div class="col-span-3">
+                    <div class="text-sm font-medium">Phase 2: Infrastructure</div>
+                    <div class="text-xs text-slate-400">VRD & Réseaux</div>
+                </div>
+                <div></div>
+                <div class="gantt-bar completed" style="width: 50%"></div>
+                <div class="gantt-bar completed" style="width: 100%"></div>
+                <div class="gantt-bar completed" style="width: 100%"></div>
+                <div class="gantt-bar" style="width: 60%"></div>
+                <div></div>
+                <div></div>
+                <div></div>
+                <div></div>
+                <div></div>
+            </div>
+
+            <!-- Phase 3: Construction -->
+            <div class="grid grid-cols-13 gap-1 mb-3 items-center">
+                <div class="col-span-3">
+                    <div class="text-sm font-medium">Phase 3: Construction</div>
+                    <div class="text-xs text-slate-400">Bâtiments Commerciaux</div>
+                </div>
+                <div></div>
+                <div></div>
+                <div></div>
+                <div class="gantt-bar" style="width: 30%"></div>
+                <div class="gantt-bar" style="width: 100%"></div>
+                <div class="gantt-bar" style="width: 100%"></div>
+                <div class="gantt-bar" style="width: 100%"></div>
+                <div class="gantt-bar pending" style="width: 70%"></div>
+                <div></div>
+                <div></div>
+            </div>
+
+            <!-- Phase 4: Aménagement -->
+            <div class="grid grid-cols-13 gap-1 mb-3 items-center">
+                <div class="col-span-3">
+                    <div class="text-sm font-medium">Phase 4: Aménagement</div>
+                    <div class="text-xs text-slate-400">Finitions & Équipements</div>
+                </div>
+                <div></div>
+                <div></div>
+                <div></div>
+                <div></div>
+                <div></div>
+                <div></div>
+                <div class="gantt-bar pending" style="width: 50%"></div>
+                <div class="gantt-bar pending" style="width: 100%"></div>
+                <div class="gantt-bar pending" style="width: 100%"></div>
+                <div class="gantt-bar pending" style="width: 50%"></div>
+            </div>
+
+            <!-- Phase 5: Ouverture -->
+            <div class="grid grid-cols-13 gap-1 items-center">
+                <div class="col-span-3">
+                    <div class="text-sm font-medium">Phase 5: Ouverture</div>
+                    <div class="text-xs text-slate-400">Commercialisation</div>
+                </div>
+                <div></div>
+                <div></div>
+                <div></div>
+                <div></div>
+                <div></div>
+                <div></div>
+                <div></div>
+                <div></div>
+                <div></div>
+                <div class="gantt-bar pending" style="width: 100%"></div>
+            </div>
+        </div>
+
+        <!-- Détails des Phases -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-8">
+            <!-- Phase en cours -->
+            <div class="bg-slate-800 rounded-lg border border-slate-700 p-6">
+                <h3 class="text-lg font-semibold mb-4">🚧 Phase en Cours</h3>
+                <div class="mb-4">
+                    <div class="flex justify-between items-center mb-2">
+                        <span class="font-medium">Phase 2: Infrastructure</span>
+                        <span class="text-blue-400">60%</span>
+                    </div>
+                    <div class="w-full bg-slate-700 rounded-full h-2">
+                        <div class="bg-blue-600 h-2 rounded-full" style="width: 60%"></div>
+                    </div>
+                </div>
+                <div class="space-y-2 text-sm">
+                    <div class="flex items-center">
+                        <span class="w-2 h-2 bg-green-500 rounded-full mr-2"></span>
+                        <span>Réseaux électriques - Terminé</span>
+                    </div>
+                    <div class="flex items-center">
+                        <span class="w-2 h-2 bg-blue-500 rounded-full mr-2"></span>
+                        <span>Réseaux d'eau - En cours</span>
+                    </div>
+                    <div class="flex items-center">
+                        <span class="w-2 h-2 bg-slate-500 rounded-full mr-2"></span>
+                        <span>Voirie principale - À venir</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Prochaines étapes -->
+            <div class="bg-slate-800 rounded-lg border border-slate-700 p-6">
+                <h3 class="text-lg font-semibold mb-4">⏭️ Prochaines Étapes</h3>
+                <div class="space-y-3">
+                    <div class="border-l-4 border-blue-500 pl-4">
+                        <div class="font-medium">Construction Centre Commercial</div>
+                        <div class="text-sm text-slate-400">Début: T4 2024</div>
+                        <div class="text-sm text-slate-400">Durée: 12 mois</div>
+                    </div>
+                    <div class="border-l-4 border-purple-500 pl-4">
+                        <div class="font-medium">Outlet Mall</div>
+                        <div class="text-sm text-slate-400">Début: T1 2025</div>
+                        <div class="text-sm text-slate-400">Durée: 18 mois</div>
+                    </div>
+                    <div class="border-l-4 border-green-500 pl-4">
+                        <div class="font-medium">Espaces de Divertissement</div>
+                        <div class="text-sm text-slate-400">Début: T2 2025</div>
+                        <div class="text-sm text-slate-400">Durée: 8 mois</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Statistiques -->
+        <div class="bg-slate-800 rounded-lg border border-slate-700 p-6">
+            <h3 class="text-lg font-semibold mb-6">📊 Statistiques du Projet</h3>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="text-center">
+                    <div class="text-2xl font-bold text-blue-400">32%</div>
+                    <div class="text-sm text-slate-400">Avancement Global</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-2xl font-bold text-green-400">18</div>
+                    <div class="text-sm text-slate-400">Mois Restants</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-2xl font-bold text-yellow-400">3</div>
+                    <div class="text-sm text-slate-400">Phases Terminées</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-2xl font-bold text-purple-400">650</div>
+                    <div class="text-sm text-slate-400">Boutiques Prévues</div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-800 border-t border-slate-700 mt-12">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-4">
+                    <a href="world-state-city.html" class="text-slate-400 hover:text-white transition-colors">
+                        ← Retour à World State City
+                    </a>
+                </div>
+                
+                <!-- Navigation Tabs -->
+                <div class="flex items-center space-x-1">
+                    <a href="zone-commerciale.html" class="nav-tab">Zone</a>
+                    <a href="timeline-commerciale.html" class="nav-tab active">Timeline</a>
+                    <a href="couts-commerciale.html" class="nav-tab">Coûts</a>
+                    <a href="financier-commerciale.html" class="nav-tab">Financier</a>
+                    <a href="esg-commerciale.html" class="nav-tab">ESG</a>
+                    <a href="plans-commerciale.html" class="nav-tab">Plans</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <style>
+        .nav-tab {
+            @apply px-3 py-2 text-sm font-medium rounded-md transition-colors;
+            @apply text-slate-400 hover:text-white hover:bg-slate-700;
+        }
+        .nav-tab.active {
+            @apply text-white bg-blue-600;
+        }
+    </style>
+</body>
+</html>

@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coûts - Zone Logistique | World State City</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-900 text-white min-h-screen">
+    <!-- Header -->
+    <header class="bg-slate-800 border-b border-slate-700">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-4">
+                    <a href="world-state-city.html" class="text-slate-400 hover:text-white transition-colors">
+                        ← Retour à World State City
+                    </a>
+                    <div class="w-px h-6 bg-slate-600"></div>
+                    <h1 class="text-xl font-semibold">Zone Logistique</h1>
+                </div>
+                
+                <!-- Navigation Tabs -->
+                <div class="flex items-center space-x-1">
+                    <button class="nav-tab" onclick="window.location.href='zone-logistique.html'">Zone</button>
+                    <button class="nav-tab" onclick="window.location.href='timeline-logistique.html'">Timeline</button>
+                    <button class="nav-tab active">Coûts</button>
+                    <button class="nav-tab" onclick="window.location.href='financier-logistique.html'">Financier</button>
+                    <button class="nav-tab" onclick="window.location.href='esg-logistique.html'">ESG</button>
+                    <button class="nav-tab" onclick="window.location.href='plans-logistique.html'">Plans</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-8">
+        <div class="mb-8">
+            <h2 class="text-2xl font-bold mb-2">💰 Coûts Zone Logistique</h2>
+            <p class="text-slate-400">Analyse budgétaire et répartition des coûts du hub logistique</p>
+        </div>
+
+        <!-- Aperçu budgétaire -->
+        <div class="bg-slate-800 rounded-lg border border-slate-700 p-6 mb-8">
+            <h3 class="text-lg font-semibold mb-6">📊 Aperçu Budgétaire</h3>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                <div class="bg-slate-700 rounded-lg p-4">
+                    <div class="text-2xl mb-2">💶</div>
+                    <div class="text-2xl font-bold mb-1">€90.2M</div>
+                    <div class="text-sm text-slate-400">Budget total</div>
+                </div>
+                <div class="bg-slate-700 rounded-lg p-4">
+                    <div class="text-2xl mb-2">📈</div>
+                    <div class="text-2xl font-bold mb-1">€66.5M</div>
+                    <div class="text-sm text-slate-400">Dépensé (74%)</div>
+                </div>
+                <div class="bg-slate-700 rounded-lg p-4">
+                    <div class="text-2xl mb-2">💸</div>
+                    <div class="text-2xl font-bold mb-1">€23.7M</div>
+                    <div class="text-sm text-slate-400">Reste à dépenser</div>
+                </div>
+                <div class="bg-slate-700 rounded-lg p-4">
+                    <div class="text-2xl mb-2">📊</div>
+                    <div class="text-2xl font-bold mb-1">+2.1%</div>
+                    <div class="text-sm text-slate-400">Dépassement</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Répartition des coûts -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-8">
+            <div class="bg-slate-800 rounded-lg border border-slate-700 p-6">
+                <h3 class="text-lg font-semibold mb-6">📋 Répartition par Phase</h3>
+                <div class="space-y-4">
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm">Phase 1: Études</span>
+                        <span class="font-semibold">€3.2M (3.5%)</span>
+                    </div>
+                    <div class="w-full bg-slate-700 rounded-full h-2">
+                        <div class="bg-green-600 h-2 rounded-full" style="width: 3.5%"></div>
+                    </div>
+                    
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm">Phase 2: Infrastructure</span>
+                        <span class="font-semibold">€20.1M (22.3%)</span>
+                    </div>
+                    <div class="w-full bg-slate-700 rounded-full h-2">
+                        <div class="bg-blue-600 h-2 rounded-full" style="width: 22.3%"></div>
+                    </div>
+                    
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm">Phase 3: Construction</span>
+                        <span class="font-semibold">€58.7M (65.1%)</span>
+                    </div>
+                    <div class="w-full bg-slate-700 rounded-full h-2">
+                        <div class="bg-yellow-600 h-2 rounded-full" style="width: 65.1%"></div>
+                    </div>
+                    
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm">Phase 4: Finalisation</span>
+                        <span class="font-semibold">€8.2M (9.1%)</span>
+                    </div>
+                    <div class="w-full bg-slate-700 rounded-full h-2">
+                        <div class="bg-purple-600 h-2 rounded-full" style="width: 9.1%"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-slate-800 rounded-lg border border-slate-700 p-6">
+                <h3 class="text-lg font-semibold mb-6">🏗️ Répartition par Poste</h3>
+                <div class="space-y-4">
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm">Construction</span>
+                        <span class="font-semibold">€45.8M (50.8%)</span>
+                    </div>
+                    <div class="w-full bg-slate-700 rounded-full h-2">
+                        <div class="bg-red-600 h-2 rounded-full" style="width: 50.8%"></div>
+                    </div>
+                    
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm">Infrastructure</span>
+                        <span class="font-semibold">€18.2M (20.2%)</span>
+                    </div>
+                    <div class="w-full bg-slate-700 rounded-full h-2">
+                        <div class="bg-blue-600 h-2 rounded-full" style="width: 20.2%"></div>
+                    </div>
+                    
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm">Équipements</span>
+                        <span class="font-semibold">€12.9M (14.3%)</span>
+                    </div>
+                    <div class="w-full bg-slate-700 rounded-full h-2">
+                        <div class="bg-green-600 h-2 rounded-full" style="width: 14.3%"></div>
+                    </div>
+                    
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm">Études & Management</span>
+                        <span class="font-semibold">€8.5M (9.4%)</span>
+                    </div>
+                    <div class="w-full bg-slate-700 rounded-full h-2">
+                        <div class="bg-purple-600 h-2 rounded-full" style="width: 9.4%"></div>
+                    </div>
+                    
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm">Imprévus</span>
+                        <span class="font-semibold">€4.8M (5.3%)</span>
+                    </div>
+                    <div class="w-full bg-slate-700 rounded-full h-2">
+                        <div class="bg-orange-600 h-2 rounded-full" style="width: 5.3%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Détail des coûts -->
+        <div class="bg-slate-800 rounded-lg border border-slate-700 p-6 mb-8">
+            <h3 class="text-lg font-semibold mb-6">📋 Détail des Coûts</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-slate-700 rounded-lg p-4">
+                    <div class="flex items-center mb-3">
+                        <div class="w-10 h-10 bg-red-600 rounded-lg flex items-center justify-center mr-3">
+                            <span class="text-lg">🏗️</span>
+                        </div>
+                        <div>
+                            <h4 class="font-medium">Construction</h4>
+                            <p class="text-sm text-slate-400">€45.8M</p>
+                        </div>
+                    </div>
+                    <div class="space-y-2 text-xs">
+                        <div class="flex justify-between">
+                            <span class="text-slate-400">Entrepôts</span>
+                            <span>€28.5M</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-slate-400">Bureaux</span>
+                            <span>€12.3M</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-slate-400">Zones techniques</span>
+                            <span>€5.0M</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-slate-700 rounded-lg p-4">
+                    <div class="flex items-center mb-3">
+                        <div class="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center mr-3">
+                            <span class="text-lg">⚡</span>
+                        </div>
+                        <div>
+                            <h4 class="font-medium">Infrastructure</h4>
+                            <p class="text-sm text-slate-400">€18.2M</p>
+                        </div>
+                    </div>
+                    <div class="space-y-2 text-xs">
+                        <div class="flex justify-between">
+                            <span class="text-slate-400">Terrassement</span>
+                            <span>€6.8M</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-slate-400">Réseaux</span>
+                            <span>€7.2M</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-slate-400">Routes</span>
+                            <span>€4.2M</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-slate-700 rounded-lg p-4">
+                    <div class="flex items-center mb-3">
+                        <div class="w-10 h-10 bg-green-600 rounded-lg flex items-center justify-center mr-3">
+                            <span class="text-lg">📦</span>
+                        </div>
+                        <div>
+                            <h4 class="font-medium">Équipements</h4>
+                            <p class="text-sm text-slate-400">€12.9M</p>
+                        </div>
+                    </div>
+                    <div class="space-y-2 text-xs">
+                        <div class="flex justify-between">
+                            <span class="text-slate-400">Systèmes logistiques</span>
+                            <span>€8.1M</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-slate-400">Sécurité</span>
+                            <span>€2.8M</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-slate-400">IT & Communication</span>
+                            <span>€2.0M</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-slate-700 rounded-lg p-4">
+                    <div class="flex items-center mb-3">
+                        <div class="w-10 h-10 bg-purple-600 rounded-lg flex items-center justify-center mr-3">
+                            <span class="text-lg">📋</span>
+                        </div>
+                        <div>
+                            <h4 class="font-medium">Études & Management</h4>
+                            <p class="text-sm text-slate-400">€8.5M</p>
+                        </div>
+                    </div>
+                    <div class="space-y-2 text-xs">
+                        <div class="flex justify-between">
+                            <span class="text-slate-400">Études techniques</span>
+                            <span>€3.2M</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-slate-400">Management projet</span>
+                            <span>€3.8M</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-slate-400">Permis & autorisations</span>
+                            <span>€1.5M</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-slate-700 rounded-lg p-4">
+                    <div class="flex items-center mb-3">
+                        <div class="w-10 h-10 bg-orange-600 rounded-lg flex items-center justify-center mr-3">
+                            <span class="text-lg">⚠️</span>
+                        </div>
+                        <div>
+                            <h4 class="font-medium">Imprévus</h4>
+                            <p class="text-sm text-slate-400">€4.8M</p>
+                        </div>
+                    </div>
+                    <div class="space-y-2 text-xs">
+                        <div class="flex justify-between">
+                            <span class="text-slate-400">Risques identifiés</span>
+                            <span>€2.1M</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-slate-400">Contingences</span>
+                            <span>€2.7M</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-slate-700 rounded-lg p-4">
+                    <div class="flex items-center mb-3">
+                        <div class="w-10 h-10 bg-yellow-600 rounded-lg flex items-center justify-center mr-3">
+                            <span class="text-lg">💡</span>
+                        </div>
+                        <div>
+                            <h4 class="font-medium">Optimisations</h4>
+                            <p class="text-sm text-slate-400">-€2.2M</p>
+                        </div>
+                    </div>
+                    <div class="space-y-2 text-xs">
+                        <div class="flex justify-between">
+                            <span class="text-slate-400">Économies d'échelle</span>
+                            <span>-€1.5M</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-slate-400">Négociations</span>
+                            <span>-€0.7M</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Évolution des coûts -->
+        <div class="bg-slate-800 rounded-lg border border-slate-700 p-6 mb-8">
+            <h3 class="text-lg font-semibold mb-6">📈 Évolution des Coûts</h3>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <div>
+                    <h4 class="font-medium mb-4">💰 Dépenses Mensuelles</h4>
+                    <div class="space-y-3">
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm">Q1 2024</span>
+                            <span class="font-semibold">€2.8M</span>
+                        </div>
+                        <div class="w-full bg-slate-700 rounded-full h-2">
+                            <div class="bg-green-600 h-2 rounded-full" style="width: 15%"></div>
+                        </div>
+                        
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm">Q2 2024</span>
+                            <span class="font-semibold">€8.5M</span>
+                        </div>
+                        <div class="w-full bg-slate-700 rounded-full h-2">
+                            <div class="bg-blue-600 h-2 rounded-full" style="width: 45%"></div>
+                        </div>
+                        
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm">Q3 2024</span>
+                            <span class="font-semibold">€12.2M</span>
+                        </div>
+                        <div class="w-full bg-slate-700 rounded-full h-2">
+                            <div class="bg-yellow-600 h-2 rounded-full" style="width: 65%"></div>
+                        </div>
+                        
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm">Q4 2024</span>
+                            <span class="font-semibold">€15.8M</span>
+                        </div>
+                        <div class="w-full bg-slate-700 rounded-full h-2">
+                            <div class="bg-purple-600 h-2 rounded-full" style="width: 85%"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="font-medium mb-4">📊 Analyse des Écarts</h4>
+                    <div class="space-y-3">
+                        <div class="flex justify-between items-center p-3 bg-slate-700 rounded-lg">
+                            <span class="text-sm">Budget initial</span>
+                            <span class="font-semibold">€88.4M</span>
+                        </div>
+                        <div class="flex justify-between items-center p-3 bg-slate-700 rounded-lg">
+                            <span class="text-sm">Budget révisé</span>
+                            <span class="font-semibold">€90.2M</span>
+                        </div>
+                        <div class="flex justify-between items-center p-3 bg-slate-700 rounded-lg">
+                            <span class="text-sm">Écart</span>
+                            <span class="font-semibold text-orange-400">+€1.8M (+2.1%)</span>
+                        </div>
+                        <div class="flex justify-between items-center p-3 bg-slate-700 rounded-lg">
+                            <span class="text-sm">Marge de sécurité</span>
+                            <span class="font-semibold text-green-400">€4.5M</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Analyse des coûts -->
+        <div class="bg-slate-800 rounded-lg border border-slate-700 p-6">
+            <h3 class="text-lg font-semibold mb-6">🔍 Analyse des Coûts</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-slate-700 rounded-lg p-4">
+                    <h4 class="font-medium mb-3">📈 Tendances</h4>
+                    <div class="space-y-2 text-sm">
+                        <div class="flex justify-between">
+                            <span class="text-slate-400">Coût/m² construit</span>
+                            <span>€1,250</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-slate-400">Coût/m² terrain</span>
+                            <span>€450</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-slate-400">Coût/place logistique</span>
+                            <span>€85,000</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-slate-700 rounded-lg p-4">
+                    <h4 class="font-medium mb-3">⚡ Efficacité</h4>
+                    <div class="space-y-2 text-sm">
+                        <div class="flex justify-between">
+                            <span class="text-slate-400">Rendement budget</span>
+                            <span class="text-green-400">+5.2%</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-slate-400">Optimisations réalisées</span>
+                            <span>€2.2M</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-slate-400">Marge de manœuvre</span>
+                            <span class="text-blue-400">€4.5M</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-slate-700 rounded-lg p-4">
+                    <h4 class="font-medium mb-3">🎯 Objectifs</h4>
+                    <div class="space-y-2 text-sm">
+                        <div class="flex justify-between">
+                            <span class="text-slate-400">Respect budget</span>
+                            <span class="text-green-400">✓ En ligne</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-slate-400">Délais</span>
+                            <span class="text-yellow-400">⚠️ +2 mois</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-slate-400">Qualité</span>
+                            <span class="text-green-400">✓ Excellente</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-800 border-t border-slate-700 mt-12">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-4">
+                    <a href="world-state-city.html" class="text-slate-400 hover:text-white transition-colors">
+                        ← Retour à World State City
+                    </a>
+                </div>
+                
+                <!-- Navigation Tabs -->
+                <div class="flex items-center space-x-1">
+                    <button class="nav-tab" onclick="window.location.href='zone-logistique.html'">Zone</button>
+                    <button class="nav-tab" onclick="window.location.href='timeline-logistique.html'">Timeline</button>
+                    <button class="nav-tab active">Coûts</button>
+                    <button class="nav-tab" onclick="window.location.href='financier-logistique.html'">Financier</button>
+                    <button class="nav-tab" onclick="window.location.href='esg-logistique.html'">ESG</button>
+                    <button class="nav-tab" onclick="window.location.href='plans-logistique.html'">Plans</button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <style>
+        .nav-tab {
+            @apply px-3 py-2 text-sm font-medium rounded-md transition-colors;
+            @apply text-slate-400 hover:text-white hover:bg-slate-700;
+        }
+        .nav-tab.active {
+            @apply text-white bg-blue-600;
+        }
+    </style>
+</body>
+</html>

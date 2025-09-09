@@ -1,0 +1,119 @@
+STRUCTURE COMMUNE - DONNÉES PHYSIQUES PAR ZONE
+A. IDENTIFICATION ZONE
+
+Nom de la zone :COMMERCIALE
+Code zone : WSC-Z25003
+Position dans la smart city : Sud-Est
+Zones adjacentes : Au nord : Zone centrale (espaces publics, pôles événementiels)- À l’ouest : Zone logistique - À l’est : Zone tertiaire / affaires
+Au sud : Accès périphérique et ceinture verte / logistique
+
+B. DONNÉES PHYSIQUES ZONE
+SUPERFICIE & OCCUPATION
+
+Surface totale zone : 16.8 hectares
+Surface constructible : 8.15 hectares ( 48.51% de la zone)
+Surface bâtie totale : 534 625 m²
+Coefficient d'occupation sols global : 0.09
+Nombre total d'assets : 9 bâtiments/équipements dont 5 centre commerciales 1 centre outlet 1 zone de loisires familiales 1 restaurants mixte avec commerces et 1 BUSINESS INCUBATION 
+Densité de construction :  1 823m² plancher/hectare
+
+ESPACES & AMÉNAGEMENTS
+
+Espaces verts : 2.02 hectares (12% de la zone)
+Voirie interne : 4.2 km linéaires (14 m de large moyen)
+Places de parking : 1692 places (60% couvertes)
+Espaces piétons : ___ 10 080 m² (allées, promenades, places)
+Pistes cyclables : ___ 1.2 km linéaires
+Plans d'eau/bassins : 450 m² (si applicable)
+
+RELIEF & TOPOGRAPHIE
+
+Altitude minimale : ___ m
+Altitude maximale : ___ m
+Dénivelé moyen : ___ m
+Pente moyenne : ___%
+Points de vue remarquables : [Liste des panoramas]
+
+INFRASTRUCTURES ZONE
+
+Longueur réseaux électriques : 3.98 km
+Longueur réseaux eau : 3.98 km
+Longueur réseaux assainissement :4.58 km
+Longueur réseaux télécoms : 3.98 km
+Postes de transformation : 3 unités
+Stations de traitement : 2 unités
+
+CIRCULATION & TRANSPORT
+
+Entrées/sorties zone : 4 accès principaux
+Capacité de circulation : 2200 véhicules/heure
+Transport en commun : Ligne Tram T1 (station à proximité immédiate)
+Navettes internes : NON
+Hélistation : NON
+Distance centre-ville : 1.2 km 
+
+SERVICES MUTUALISÉS
+
+Centrale énergétique : 80,19 MW installés 
+Station épuration : 225 m³/jour
+Collecte déchets : 5.9 tonnes/jour
+Sécurité incendie : Service de personnelle formé 
+Maintenance technique : 1 centres de service
+Espaces de stockage communs : 1450 m²
+
+ENVIRONNEMENT & DURABILITÉ
+
+Certification environnementale zone : [Label obtenu]
+Production énergies renouvelables : 10.69 MW
+Taux d'autonomie énergétique : 0
+Gestion eaux pluviales : 13 440m³ de rétention
+Biodiversité : local espèces végétales répertoriées
+Qualité de l'air : Modérée (PM10 ˜ 35 µg/m³)
+
+SMART ZONE
+
+Capteurs IoT déployés :25 unités
+Bornes wifi publiques : 8 points d'accès
+Éclairage intelligent : 256 points lumineux connectés
+Système de gestion centralisé : [Description]
+Applications mobiles dédiées : a définir 
+
+CAPACITÉS GLOBALES
+
+Population/utilisateurs max : 19 385 personnes (estimation)
+Emplois zone : 7 820 postes de travail (estimation)
+Visiteurs/jour : 3415 personnes (estimation)
+Véhicules/jour : 4203 passages
+Consommation électrique zone : 12 077 MWh/an
+Consommation eau zone : 132 700 m³/an
+
+INTERFACES ZONE
+
+Connexions avec autres zones :
+
+2 accès directs vers la zone logistique (flux de livraison)
+
+3 voiries majeures reliant la zone résidentielle, la zone tertiaire, et le centre urbain
+
+Tramway en limite nord avec 1 station partagée
+
+Services partagés :
+
+Station d’épuration commune avec zone résidentielle
+
+Centrale énergétique interconnectée avec zone tertiaire
+
+Système de navettes commun avec pôle de services et zone d’affaires
+
+Trame verte partagée avec zone résidentielle au sud-ouest
+Flux inter-zones : ˜ 6 000 personnes / jour
+(employés, clients, prestataires et navettes inter-quartiers)
+
+Transport inter-zones :
+Tram T1
+
+Navettes électriques mutualisées
+
+Réseaux viaires à haut débit
+
+Pistes cyclables continues

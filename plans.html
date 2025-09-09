@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plans - Zone de Développement Urbain</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0f172a;
+            color: #e2e8f0;
+        }
+        
+        .nav-tab {
+            padding: 8px 16px;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: 500;
+            transition: all 0.2s;
+            border: none;
+            background: transparent;
+            color: #64748b;
+            cursor: pointer;
+        }
+        
+        .nav-tab.active {
+            background-color: #1e40af;
+            color: #ffffff;
+        }
+        
+        .nav-tab:hover:not(.active) {
+            background-color: #1e293b;
+            color: #94a3b8;
+        }
+        
+        .plan-preview {
+            background: linear-gradient(45deg, #334155 25%, transparent 25%), 
+                        linear-gradient(-45deg, #334155 25%, transparent 25%), 
+                        linear-gradient(45deg, transparent 75%, #334155 75%), 
+                        linear-gradient(-45deg, transparent 75%, #334155 75%);
+            background-size: 20px 20px;
+            background-position: 0 0, 0 10px, 10px -10px, -10px 0px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="bg-slate-900 border-b border-slate-700">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center space-x-4">
+                    <a href="index.html" class="text-slate-400 hover:text-white">
+                        ← Retour à la ville
+                    </a>
+                    <span class="text-slate-300">- Secteur Nord-Est</span>
+                </div>
+                
+                <!-- Navigation Tabs -->
+                <div class="flex items-center space-x-1">
+                    <button class="nav-tab" onclick="window.location.href='index.html'">Zone</button>
+                    <button class="nav-tab" onclick="window.location.href='timeline.html'">Timeline</button>
+                    <button class="nav-tab" onclick="window.location.href='couts.html'">Coûts</button>
+                    <button class="nav-tab" onclick="window.location.href='financier.html'">Financier</button>
+                    <button class="nav-tab" onclick="window.location.href='esg.html'">ESG</button>
+                    <button class="nav-tab active">Plans</button>
+                </div>
+                
+                <!-- Controls -->
+                <div class="flex items-center space-x-4">
+                    <div class="flex items-center space-x-2">
+                        <svg class="w-5 h-5 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                        <span class="text-slate-300">FR</span>
+                    </div>
+                    <button class="p-2 text-slate-400 hover:text-white">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h1m4 0h1m-6 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </button>
+                    <div class="w-32 h-2 bg-slate-700 rounded-full">
+                        <div class="w-1/3 h-full bg-blue-500 rounded-full"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <div class="mb-8">
+            <h2 class="text-3xl font-bold text-white mb-2">
+                📋 Plans et Documents
+            </h2>
+            <p class="text-slate-400">
+                Documentation technique et schémas du projet urbain
+            </p>
+        </div>
+
+        <!-- Vue d'ensemble -->
+        <div class="bg-slate-800 rounded-lg border border-slate-700 p-6 mb-8">
+            <h3 class="text-xl font-semibold text-white mb-6">🗺️ Plan Masse Général</h3>
+            <div class="plan-preview h-96 bg-slate-700 border-2 border-dashed border-slate-600 rounded-lg flex items-center justify-center mb-4" style="min-height: 400px; display: flex !important;">
+                <div class="text-center bg-slate-800/80 p-6 rounded-lg border border-slate-600">
+                    <svg class="w-20 h-20 text-blue-400 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-1.447-.894L15 4m0 13V4m-6 3l6-3"></path>
+                    </svg>
+                    <p class="text-xl font-bold text-white mb-2">Plan Masse - Secteur Nord-Est</p>
+                    <p class="text-lg text-blue-300 mb-4">47 hectares • Échelle 1:2000</p>
+                    
+                    <div class="mt-4 p-4 bg-green-900/20 border border-green-600 rounded-lg hover:bg-green-900/30 cursor-pointer">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center">
+                                <svg class="w-8 h-8 text-green-400 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                                </svg>
+                                <div>
+                                    <h4 class="font-bold text-green-300">📦 Zone Logistique - Système Routier</h4>
+                                    <p class="text-sm text-green-200">M_A_J_WSC_Casablanca_Tracée_du_Systeme_Routier_Zone_Logistiques</p>
+                                </div>
+                            </div>
+                            <span class="px-3 py-1 text-sm font-medium bg-green-600 text-white rounded-full">Nouveau</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div class="p-4 bg-green-900/20 rounded-lg border border-green-700/30">
+                    <h4 class="font-medium text-green-400">🌳 Zones Vertes</h4>
+                    <p class="text-sm text-green-300">33 ha d'espaces naturels</p>
+                </div>
+                <div class="p-4 bg-blue-900/20 rounded-lg border border-blue-700/30">
+                    <h4 class="font-medium text-blue-400">🏘️ Zones Résidentielles</h4>
+                    <p class="text-sm text-blue-300">472 000 m² habitables</p>
+                </div>
+                <div class="p-4 bg-purple-900/20 rounded-lg border border-purple-700/30">
+                    <h4 class="font-medium text-purple-400">🏢 Zones Mixtes</h4>
+                    <p class="text-sm text-purple-300">Commerces + Bureaux</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Catégories de plans -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-8">
+            <!-- Plans architecturaux -->
+            <div class="bg-slate-800 rounded-lg border border-slate-700 p-6">
+                <h3 class="text-xl font-semibold text-white mb-6">🖼️ Images 3D de la zones</h3>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="bg-slate-700 rounded-lg p-4 border border-slate-600">
+                        <div class="aspect-video bg-slate-600 rounded-lg mb-3 flex items-center justify-center">
+                            <span class="text-slate-400 text-sm">Zone Résidentielle</span>
+                        </div>
+                        <h4 class="font-medium text-white text-sm">🏘️ Zone Résidentielle</h4>
+                        <p class="text-xs text-slate-400">21 920 habitants • 58 ha</p>
+                    </div>
+                    
+                    <div class="bg-slate-700 rounded-lg p-4 border border-slate-600">
+                        <div class="aspect-video bg-slate-600 rounded-lg mb-3 flex items-center justify-center">
+                            <span class="text-slate-400 text-sm">Zone Logistique</span>
+                        </div>
+                        <h4 class="font-medium text-white text-sm">📦 Zone Logistique</h4>
+                        <p class="text-xs text-slate-400">357 emplois • 14.7 ha</p>
+                    </div>
+                    
+                    <div class="bg-slate-700 rounded-lg p-4 border border-slate-600">
+                        <div class="aspect-video bg-slate-600 rounded-lg mb-3 flex items-center justify-center">
+                            <span class="text-slate-400 text-sm">Zone Commerciale</span>
+                        </div>
+                        <h4 class="font-medium text-white text-sm">🛍️ Zone Commerciale</h4>
+                        <p class="text-xs text-slate-400">650 boutiques • 16.8 ha</p>
+                    </div>
+                    
+                    <div class="bg-slate-700 rounded-lg p-4 border border-slate-600">
+                        <div class="aspect-video bg-slate-600 rounded-lg mb-3 flex items-center justify-center">
+                            <span class="text-slate-400 text-sm">Zone ECOWAS</span>
+                        </div>
+                        <h4 class="font-medium text-white text-sm">🌍 Zone ECOWAS</h4>
+                        <p class="text-xs text-slate-400">10 bâtiments • 25.1 ha</p>
+                    </div>
+                    
+                    <div class="bg-slate-700 rounded-lg p-4 border border-slate-600">
+                        <div class="aspect-video bg-slate-600 rounded-lg mb-3 flex items-center justify-center">
+                            <span class="text-slate-400 text-sm">Zone Touristique</span>
+                        </div>
+                        <h4 class="font-medium text-white text-sm">🏖️ Zone Touristique</h4>
+                        <p class="text-xs text-slate-400">7 équipements • 47 ha</p>
+                    </div>
+                    
+                    <div class="bg-slate-700 rounded-lg p-4 border border-slate-600">
+                        <div class="aspect-video bg-slate-600 rounded-lg mb-3 flex items-center justify-center">
+                            <span class="text-slate-400 text-sm">Vue d'ensemble</span>
+                        </div>
+                        <h4 class="font-medium text-white text-sm">🏙️ Vue d'ensemble</h4>
+                        <p class="text-xs text-slate-400">Smart City complète</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Plans techniques -->
+            <div class="bg-slate-800 rounded-lg border border-slate-700 p-6">
+                <h3 class="text-xl font-semibold text-white mb-6">⚙️ Plans Techniques</h3>
+                
+                <div class="space-y-4">
+                    <div class="flex items-center justify-between p-4 border border-slate-600 rounded-lg hover:bg-slate-700 cursor-pointer">
+                        <div class="flex items-center">
+                            <svg class="w-8 h-8 text-cyan-400 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                            </svg>
+                            <div>
+                                <h4 class="font-medium text-white">Réseaux électriques</h4>
+                                <p class="text-sm text-slate-400">Distribution HT/BT et éclairage</p>
+                            </div>
+                        </div>
+                        <span class="px-2 py-1 text-xs bg-green-900/30 text-green-400 rounded border border-green-700/30">Validé</span>
+                    </div>
+                    
+                    <div class="flex items-center justify-between p-4 border border-slate-600 rounded-lg hover:bg-slate-700 cursor-pointer">
+                        <div class="flex items-center">
+                            <svg class="w-8 h-8 text-blue-400 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 8h14M5 8a2 2 0 110-4h14a2 2 0 110 4M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8m-9 4h4"></path>
+                            </svg>
+                            <div>
+                                <h4 class="font-medium text-white">Réseaux hydrauliques</h4>
+                                <p class="text-sm text-slate-400">Eau potable, eaux usées, eaux pluviales</p>
+                            </div>
+                        </div>
+                        <span class="px-2 py-1 text-xs bg-green-900/30 text-green-400 rounded border border-green-700/30">Validé</span>
+                    </div>
+                    
+                    <div class="flex items-center justify-between p-4 border border-slate-600 rounded-lg hover:bg-slate-700 cursor-pointer">
+                        <div class="flex items-center">
+                            <svg class="w-8 h-8 text-red-400 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z"></path>
+                            </svg>
+                            <div>
+                                <h4 class="font-medium text-white">Chauffage et ventilation</h4>
+                                <p class="text-sm text-slate-400">CVC, géothermie, VMC double flux</p>
+                            </div>
+                        </div>
+                        <span class="px-2 py-1 text-xs bg-yellow-900/30 text-yellow-400 rounded border border-yellow-700/30">En cours</span>
+                    </div>
+                    
+                    <div class="flex items-center justify-between p-4 border border-slate-600 rounded-lg hover:bg-slate-700 cursor-pointer">
+                        <div class="flex items-center">
+                            <svg class="w-8 h-8 text-purple-400 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.111 16.404a5.5 5.5 0 017.778 0M12 20h.01m-7.08-7.071c3.904-3.905 10.236-3.905 14.141 0M1.394 9.393c5.857-5.857 15.355-5.857 21.213 0"></path>
+                            </svg>
+                            <div>
+                                <h4 class="font-medium text-white">Réseaux numériques</h4>
+                                <p class="text-sm text-slate-400">Fibre, 5G, IoT, smart city</p>
+                            </div>
+                        </div>
+                        <span class="px-2 py-1 text-xs bg-yellow-900/30 text-yellow-400 rounded border border-yellow-700/30">En cours</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Plans paysagers et infrastructure -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-8">
+            <div class="bg-slate-800 rounded-lg border border-slate-700 p-6">
+                <h3 class="text-lg font-semibold text-white mb-4">🌳 Plans Paysagers</h3>
+                <div class="space-y-3">
+                    <div class="p-3 bg-green-900/20 rounded-lg border border-green-700/30">
+                        <h4 class="font-medium text-green-400">Parcs et jardins</h4>
+                        <p class="text-sm text-green-300">5 parcs majeurs</p>
+                    </div>
+                    <div class="p-3 bg-emerald-900/20 rounded-lg border border-emerald-700/30">
+                        <h4 class="font-medium text-emerald-400">Plantations</h4>
+                        <p class="text-sm text-emerald-300">2 500 arbres</p>
+                    </div>
+                    <div class="p-3 bg-teal-900/20 rounded-lg border border-teal-700/30">
+                        <h4 class="font-medium text-teal-400">Gestion des eaux</h4>
+                        <p class="text-sm text-teal-300">Bassins de rétention</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-slate-800 rounded-lg border border-slate-700 p-6">
+                <h3 class="text-lg font-semibold text-white mb-4">🛣️ Voirie et Circulation</h3>
+                <div class="space-y-3">
+                    <div class="p-3 bg-slate-700 rounded-lg border border-slate-600">
+                        <h4 class="font-medium text-slate-300">Voies principales</h4>
+                        <p class="text-sm text-slate-400">6 km de routes</p>
+                    </div>
+                    <div class="p-3 bg-blue-900/20 rounded-lg border border-blue-700/30">
+                        <h4 class="font-medium text-blue-400">Pistes cyclables</h4>
+                        <p class="text-sm text-blue-300">3.6 km dédiés</p>
+                    </div>
+                    <div class="p-3 bg-indigo-900/20 rounded-lg border border-indigo-700/30">
+                        <h4 class="font-medium text-indigo-400">Parkings</h4>
+                        <p class="text-sm text-indigo-300">3 300 places</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-slate-800 rounded-lg border border-slate-700 p-6">
+                <h3 class="text-lg font-semibold text-white mb-4">📊 Plans 3D et Rendus</h3>
+                <div class="space-y-3">
+                    <div class="p-3 bg-purple-900/20 rounded-lg border border-purple-700/30">
+                        <h4 class="font-medium text-purple-400">Modélisation BIM</h4>
+                        <p class="text-sm text-purple-300">Maquette numérique</p>
+                    </div>
+                    <div class="p-3 bg-pink-900/20 rounded-lg border border-pink-700/30">
+                        <h4 class="font-medium text-pink-400">Vues aériennes</h4>
+                        <p class="text-sm text-pink-300">Perspectives 360°</p>
+                    </div>
+                    <div class="p-3 bg-rose-900/20 rounded-lg border border-rose-700/30">
+                        <h4 class="font-medium text-rose-400">Réalité virtuelle</h4>
+                        <p class="text-sm text-rose-300">Visite immersive</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Documents administratifs -->
+        <div class="bg-slate-800 rounded-lg border border-slate-700 p-6">
+            <h3 class="text-xl font-semibold text-white mb-6">📁 Documents Administratifs</h3>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+                <div class="p-4 border border-slate-600 rounded-lg hover:bg-slate-700 cursor-pointer">
+                    <div class="flex items-center mb-2">
+                        <svg class="w-6 h-6 text-green-400 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                        <span class="px-2 py-1 text-xs bg-green-900/30 text-green-400 rounded border border-green-700/30">Obtenu</span>
+                    </div>
+                    <h4 class="font-medium text-white">Permis de construire</h4>
+                    <p class="text-sm text-slate-400">PC 2024-001-NE</p>
+                </div>
+                
+                <div class="p-4 border border-slate-600 rounded-lg hover:bg-slate-700 cursor-pointer">
+                    <div class="flex items-center mb-2">
+                        <svg class="w-6 h-6 text-yellow-400 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                        <span class="px-2 py-1 text-xs bg-yellow-900/30 text-yellow-400 rounded border border-yellow-700/30">En cours</span>
+                    </div>
+                    <h4 class="font-medium text-white">Autorisation environnementale</h4>
+                    <p class="text-sm text-slate-400">ICPE-2024-045</p>
+                </div>
+                
+                <div class="p-4 border border-slate-600 rounded-lg hover:bg-slate-700 cursor-pointer">
+                    <div class="flex items-center mb-2">
+                        <svg class="w-6 h-6 text-green-400 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                        <span class="px-2 py-1 text-xs bg-green-900/30 text-green-400 rounded border border-green-700/30">Validé</span>
+                    </div>
+                    <h4 class="font-medium text-white">Étude d'impact</h4>
+                    <p class="text-sm text-slate-400">EI-NE-2023-12</p>
+                </div>
+                
+                <div class="p-4 border border-slate-600 rounded-lg hover:bg-slate-700 cursor-pointer">
+                    <div class="flex items-center mb-2">
+                        <svg class="w-6 h-6 text-slate-400 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                        <span class="px-2 py-1 text-xs bg-slate-700 text-slate-400 rounded border border-slate-600">Planifié</span>
+                    </div>
+                    <h4 class="font-medium text-white">Déclaration d'achèvement</h4>
+                    <p class="text-sm text-slate-400">DA-2028-Q2</p>
+                </div>
+            </div>
+
+            <div class="mt-6 p-4 bg-blue-900/20 rounded-lg border border-blue-700/30">
+                <h4 class="font-medium text-blue-400 mb-2">📥 Centre de Téléchargement</h4>
+                <p class="text-sm text-blue-300 mb-3">Accès sécurisé aux documents techniques et administratifs</p>
+                <button class="px-4 py-2 bg-blue-600 text-white text-sm font-medium rounded-lg hover:bg-blue-700">
+                    Accéder à l'espace documents
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Bottom Navigation -->
+    <footer class="bg-slate-900 border-t border-slate-700 fixed bottom-0 left-0 right-0">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-center h-16">
+                <div class="flex items-center space-x-1">
+                    <button class="nav-tab" onclick="window.location.href='index.html'">
+                        <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-1.447-.894L15 4m0 13V4m-6 3l6-3"></path>
+                        </svg>
+                        Zone
+                    </button>
+                    <button class="nav-tab" onclick="window.location.href='timeline.html'">
+                        <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <circle cx="12" cy="12" r="10"/>
+                            <polyline points="12,6 12,12 16,14"/>
+                        </svg>
+                        Timeline
+                    </button>
+                    <button class="nav-tab" onclick="window.location.href='couts.html'">
+                        <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1"></path>
+                        </svg>
+                        Coûts
+                    </button>
+                    <button class="nav-tab" onclick="window.location.href='financier.html'">
+                        <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path>
+                        </svg>
+                        Financier
+                    </button>
+                    <button class="nav-tab" onclick="window.location.href='esg.html'">
+                        <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
+                        </svg>
+                        ESG
+                    </button>
+                    <button class="nav-tab active">
+                        <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                        </svg>
+                        Plans
+                    </button>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <div class="h-16"></div> <!-- Spacer for fixed footer -->
+</body>
+</html>

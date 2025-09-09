@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Financier - Zone ECOWAS</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-900 text-white min-h-screen">
+    <!-- Header -->
+    <header class="bg-slate-800 border-b border-slate-700">
+        <div class="container mx-auto px-4 py-6">
+            <div class="flex justify-between items-center">
+                <div>
+                    <h1 class="text-3xl font-bold text-blue-400">Zone ECOWAS</h1>
+                    <p class="text-slate-400 mt-2">Analyse Financière Détaillée</p>
+                </div>
+                <nav class="flex space-x-4">
+                    <a href="zone-ecowas.html" class="px-4 py-2 bg-blue-600 hover:bg-blue-700 rounded-lg transition-colors">
+                        Vue d'overview
+                    </a>
+                    <a href="plans-ecowas.html" class="px-4 py-2 bg-slate-700 hover:bg-slate-600 rounded-lg transition-colors">
+                        Plans
+                    </a>
+                    <a href="couts-et-timeline-ecowas.html" class="px-4 py-2 bg-slate-700 hover:bg-slate-600 rounded-lg transition-colors">
+                        Coûts et Timeline
+                    </a>
+                    <a href="esg-ecowas.html" class="px-4 py-2 bg-slate-700 hover:bg-slate-600 rounded-lg transition-colors">
+                        ESG
+                    </a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-8">
+        <!-- Résumé Financier -->
+        <section class="mb-12">
+            <h2 class="text-2xl font-bold mb-6 text-blue-400">💰 Résumé Financier Global</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-slate-800 p-6 rounded-lg border border-slate-700">
+                    <h3 class="text-lg font-semibold mb-2">Investissement Total</h3>
+                    <p class="text-3xl font-bold text-green-400">347 750 000 €</p>
+                    <p class="text-slate-400 text-sm">Coût total de construction</p>
+                </div>
+                <div class="bg-slate-800 p-6 rounded-lg border border-slate-700">
+                    <h3 class="text-lg font-semibold mb-2">Surface Totale</h3>
+                    <p class="text-3xl font-bold text-blue-400">400 000 m²</p>
+                    <p class="text-slate-400 text-sm">Surface bâtie totale</p>
+                </div>
+                <div class="bg-slate-800 p-6 rounded-lg border border-slate-700">
+                    <h3 class="text-lg font-semibold mb-2">Coût au m²</h3>
+                    <p class="text-3xl font-bold text-yellow-400">869 €/m²</p>
+                    <p class="text-slate-400 text-sm">Coût moyen par m²</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Répartition par Équipement -->
+        <section class="mb-12">
+            <h2 class="text-2xl font-bold mb-6 text-blue-400">🏛️ Répartition par Équipement</h2>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <div class="bg-slate-800 p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-4 text-green-400">Siège ECOWAS</h3>
+                    <div class="space-y-3">
+                        <div class="flex justify-between">
+                            <span>Coût total</span>
+                            <span class="text-green-400 font-bold">115 250 000 €</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Surface</span>
+                            <span class="text-blue-400 font-bold">150 000 m²</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Coût au m²</span>
+                            <span class="text-yellow-400 font-bold">768 €/m²</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>% du total</span>
+                            <span class="text-purple-400 font-bold">33.1%</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Type</span>
+                            <span class="text-blue-400 font-bold">Institutionnel</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-slate-800 p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-4 text-green-400">Ambassades</h3>
+                    <div class="space-y-3">
+                        <div class="flex justify-between">
+                            <span>Coût total</span>
+                            <span class="text-green-400 font-bold">93 000 000 €</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Surface</span>
+                            <span class="text-blue-400 font-bold">120 000 m²</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Coût au m²</span>
+                            <span class="text-yellow-400 font-bold">775 €/m²</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>% du total</span>
+                            <span class="text-purple-400 font-bold">26.7%</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Nombre</span>
+                            <span class="text-blue-400 font-bold">15 ambassades</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-slate-800 p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-4 text-green-400">Centre de Conférences</h3>
+                    <div class="space-y-3">
+                        <div class="flex justify-between">
+                            <span>Coût total</span>
+                            <span class="text-green-400 font-bold">62 000 000 €</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Surface</span>
+                            <span class="text-blue-400 font-bold">60 000 m²</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Coût au m²</span>
+                            <span class="text-yellow-400 font-bold">1 033 €/m²</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>% du total</span>
+                            <span class="text-purple-400 font-bold">17.8%</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Capacité</span>
+                            <span class="text-blue-400 font-bold">2 000 personnes</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-slate-800 p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-4 text-green-400">Hôtels Diplomatiques</h3>
+                    <div class="space-y-3">
+                        <div class="flex justify-between">
+                            <span>Coût total</span>
+                            <span class="text-green-400 font-bold">46 500 000 €</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Surface</span>
+                            <span class="text-blue-400 font-bold">40 000 m²</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Coût au m²</span>
+                            <span class="text-yellow-400 font-bold">1 163 €/m²</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>% du total</span>
+                            <span class="text-purple-400 font-bold">13.4%</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Chambres</span>
+                            <span class="text-blue-400 font-bold">200 chambres</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-slate-800 p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-4 text-green-400">Centre de Formation</h3>
+                    <div class="space-y-3">
+                        <div class="flex justify-between">
+                            <span>Coût total</span>
+                            <span class="text-green-400 font-bold">31 000 000 €</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Surface</span>
+                            <span class="text-blue-400 font-bold">30 000 m²</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Coût au m²</span>
+                            <span class="text-yellow-400 font-bold">1 033 €/m²</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>% du total</span>
+                            <span class="text-purple-400 font-bold">8.9%</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Capacité</span>
+                            <span class="text-blue-400 font-bold">500 stagiaires</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Répartition par Phase -->
+        <section class="mb-12">
+            <h2 class="text-2xl font-bold mb-6 text-blue-400">📊 Répartition par Phase de Construction</h2>
+            <div class="grid grid-cols-1 md:grid-cols-5 gap-6">
+                <div class="bg-slate-800 p-6 rounded-lg text-center">
+                    <h3 class="text-lg font-semibold mb-2 text-blue-400">Phase 1</h3>
+                    <p class="text-2xl font-bold text-green-400 mb-2">34 775 000 €</p>
+                    <p class="text-slate-400 text-sm">Préparation du site</p>
+                    <p class="text-xs text-slate-500 mt-2">10.0%</p>
+                </div>
+                <div class="bg-slate-800 p-6 rounded-lg text-center">
+                    <h3 class="text-lg font-semibold mb-2 text-blue-400">Phase 2</h3>
+                    <p class="text-2xl font-bold text-green-400 mb-2">121 712 500 €</p>
+                    <p class="text-slate-400 text-sm">Structure & gros œuvre</p>
+                    <p class="text-xs text-slate-500 mt-2">35.0%</p>
+                </div>
+                <div class="bg-slate-800 p-6 rounded-lg text-center">
+                    <h3 class="text-lg font-semibold mb-2 text-blue-400">Phase 3</h3>
+                    <p class="text-2xl font-bold text-green-400 mb-2">86 937 500 €</p>
+                    <p class="text-slate-400 text-sm">Équipements techniques</p>
+                    <p class="text-xs text-slate-500 mt-2">25.0%</p>
+                </div>
+                <div class="bg-slate-800 p-6 rounded-lg text-center">
+                    <h3 class="text-lg font-semibold mb-2 text-blue-400">Phase 4</h3>
+                    <p class="text-2xl font-bold text-green-400 mb-2">69 550 000 €</p>
+                    <p class="text-slate-400 text-sm">Aménagements & finitions</p>
+                    <p class="text-xs text-slate-500 mt-2">20.0%</p>
+                </div>
+                <div class="bg-slate-800 p-6 rounded-lg text-center">
+                    <h3 class="text-lg font-semibold mb-2 text-blue-400">Phase 5</h3>
+                    <p class="text-2xl font-bold text-green-400 mb-2">34 775 000 €</p>
+                    <p class="text-slate-400 text-sm">Mise en service</p>
+                    <p class="text-xs text-slate-500 mt-2">10.0%</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Métriques Clés -->
+        <section class="mb-12">
+            <h2 class="text-2xl font-bold mb-6 text-blue-400">📈 Métriques Clés</h2>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                <div class="bg-slate-800 p-6 rounded-lg text-center">
+                    <div class="text-3xl font-bold text-blue-400 mb-2">5</div>
+                    <div class="text-slate-400">Équipements Principaux</div>
+                </div>
+                <div class="bg-slate-800 p-6 rounded-lg text-center">
+                    <div class="text-3xl font-bold text-green-400 mb-2">400 000</div>
+                    <div class="text-slate-400">m² Surface Totale</div>
+                </div>
+                <div class="bg-slate-800 p-6 rounded-lg text-center">
+                    <div class="text-3xl font-bold text-yellow-400 mb-2">42</div>
+                    <div class="text-slate-400">Mois Durée Max</div>
+                </div>
+                <div class="bg-slate-800 p-6 rounded-lg text-center">
+                    <div class="text-3xl font-bold text-red-400 mb-2">347.8M</div>
+                    <div class="text-slate-400">€ Investissement Total</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Analyse de Rentabilité -->
+        <section class="mb-12">
+            <h2 class="text-2xl font-bold mb-6 text-blue-400">💹 Analyse de Rentabilité</h2>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <div class="bg-slate-800 p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-4 text-green-400">Revenus Annuels Estimés</h3>
+                    <div class="space-y-3">
+                        <div class="flex justify-between">
+                            <span>Services institutionnels</span>
+                            <span class="text-green-400 font-bold">25 000 000 €/an</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Hébergement diplomatique</span>
+                            <span class="text-green-400 font-bold">15 000 000 €/an</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Formation et conférences</span>
+                            <span class="text-green-400 font-bold">12 000 000 €/an</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Services annexes</span>
+                            <span class="text-green-400 font-bold">8 000 000 €/an</span>
+                        </div>
+                        <div class="flex justify-between border-t border-slate-600 pt-2">
+                            <span class="font-bold">Total revenus</span>
+                            <span class="text-green-400 font-bold text-lg">60 000 000 €/an</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-slate-800 p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-4 text-green-400">Indicateurs de Performance</h3>
+                    <div class="space-y-3">
+                        <div class="flex justify-between">
+                            <span>ROI annuel</span>
+                            <span class="text-green-400 font-bold">17.3%</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Période de retour</span>
+                            <span class="text-blue-400 font-bold">5.8 ans</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Marge opérationnelle</span>
+                            <span class="text-yellow-400 font-bold">55%</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Valeur locative</span>
+                            <span class="text-purple-400 font-bold">150 €/m²/an</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Détail des Revenus par Secteur -->
+        <section class="mb-12">
+            <h2 class="text-2xl font-bold mb-6 text-blue-400">🏛️ Détail des Revenus par Secteur</h2>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <div class="bg-slate-800 p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-4 text-green-400">Services Institutionnels</h3>
+                    <div class="space-y-3">
+                        <div class="flex justify-between">
+                            <span>Siège ECOWAS</span>
+                            <span class="text-green-400 font-bold">15 000 000 €/an</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Ambassades</span>
+                            <span class="text-green-400 font-bold">8 000 000 €/an</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Services diplomatiques</span>
+                            <span class="text-green-400 font-bold">2 000 000 €/an</span>
+                        </div>
+                        <div class="flex justify-between border-t border-slate-600 pt-2">
+                            <span class="font-bold">Total institutionnel</span>
+                            <span class="text-green-400 font-bold">25 000 000 €/an</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-slate-800 p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-4 text-green-400">Hébergement Diplomatique</h3>
+                    <div class="space-y-3">
+                        <div class="flex justify-between">
+                            <span>Hôtels diplomatiques</span>
+                            <span class="text-green-400 font-bold">12 000 000 €/an</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Services hôteliers</span>
+                            <span class="text-green-400 font-bold">2 000 000 €/an</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Services VIP</span>
+                            <span class="text-green-400 font-bold">1 000 000 €/an</span>
+                        </div>
+                        <div class="flex justify-between border-t border-slate-600 pt-2">
+                            <span class="font-bold">Total hébergement</span>
+                            <span class="text-green-400 font-bold">15 000 000 €/an</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-slate-800 p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-4 text-green-400">Formation et Conférences</h3>
+                    <div class="space-y-3">
+                        <div class="flex justify-between">
+                            <span>Centre de conférences</span>
+                            <span class="text-green-400 font-bold">8 000 000 €/an</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Centre de formation</span>
+                            <span class="text-green-400 font-bold">3 000 000 €/an</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Événements spéciaux</span>
+                            <span class="text-green-400 font-bold">1 000 000 €/an</span>
+                        </div>
+                        <div class="flex justify-between border-t border-slate-600 pt-2">
+                            <span class="font-bold">Total formation</span>
+                            <span class="text-green-400 font-bold">12 000 000 €/an</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-slate-800 p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-4 text-green-400">Services Annexes</h3>
+                    <div class="space-y-3">
+                        <div class="flex justify-between">
+                            <span>Restauration</span>
+                            <span class="text-green-400 font-bold">4 000 000 €/an</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Services de sécurité</span>
+                            <span class="text-green-400 font-bold">2 000 000 €/an</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Services divers</span>
+                            <span class="text-green-400 font-bold">2 000 000 €/an</span>
+                        </div>
+                        <div class="flex justify-between border-t border-slate-600 pt-2">
+                            <span class="font-bold">Total services</span>
+                            <span class="text-green-400 font-bold">8 000 000 €/an</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-800 border-t border-slate-700 mt-12">
+        <div class="container mx-auto px-4 py-6">
+            <div class="flex justify-between items-center">
+                <div>
+                    <p class="text-slate-400">&copy; 2024 Zone ECOWAS - Analyse Financière</p>
+                </div>
+                <nav class="flex space-x-4">
+                    <a href="zone-ecowas.html" class="text-slate-400 hover:text-white transition-colors">
+                        Retour à la zone
+                    </a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

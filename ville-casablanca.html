@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World State City - Métropole Intelligente</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0f172a;
+            color: #e2e8f0;
+        }
+        
+        .nav-tab {
+            padding: 8px 16px;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: 500;
+            transition: all 0.2s;
+            border: none;
+            background: transparent;
+            color: #64748b;
+            cursor: pointer;
+        }
+        
+        .nav-tab.active {
+            background-color: #1e40af;
+            color: #ffffff;
+        }
+        
+        .nav-tab:hover:not(.active) {
+            background-color: #1e293b;
+            color: #94a3b8;
+        }
+        
+        .zone-card {
+            background: #1e293b;
+            border-radius: 12px;
+            padding: 20px;
+            border: 1px solid #334155;
+            transition: all 0.3s;
+            cursor: pointer;
+        }
+        
+        .zone-card:hover {
+            border-color: #3b82f6;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(59, 130, 246, 0.1);
+        }
+        
+        .city-map {
+            background: linear-gradient(45deg, #1e293b 25%, transparent 25%), 
+                        linear-gradient(-45deg, #1e293b 25%, transparent 25%), 
+                        linear-gradient(45deg, transparent 75%, #1e293b 75%), 
+                        linear-gradient(-45deg, transparent 75%, #1e293b 75%);
+            background-size: 40px 40px;
+            background-position: 0 0, 0 20px, 20px -20px, -20px 0px;
+            border: 2px dashed #475569;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="bg-slate-900 border-b border-slate-700">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center space-x-4">
+                    <span class="text-white font-medium">🏙️ World State City</span>
+                    <span class="text-slate-400">Métropole Intelligente</span>
+                </div>
+                
+                <!-- Navigation -->
+                <div class="flex items-center space-x-4">
+                    <a href="index.html" class="text-blue-400 hover:text-blue-300 transition-colors">
+                        → Secteur Nord-Est
+                    </a>
+                </div>
+                
+                <!-- Controls -->
+                <div class="flex items-center space-x-4">
+                    <div class="flex items-center space-x-2">
+                        <svg class="w-5 h-5 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                        <span class="text-slate-300">FR</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <!-- Vue d'ensemble -->
+        <div class="mb-8">
+            <h1 class="text-4xl font-bold text-white mb-4">🏙️ World State City</h1>
+            <p class="text-xl text-slate-400 mb-6">Métropole intelligente du futur • Smart City innovante</p>
+        </div>
+
+        <!-- Carte de la ville -->
+        <div class="mb-8 bg-slate-800 rounded-lg border border-slate-700 p-6">
+            <h2 class="text-2xl font-semibold text-white mb-6">🗺️ Carte de la Métropole</h2>
+            <div class="city-map h-96 rounded-lg flex items-center justify-center mb-6">
+                             <div class="text-center">
+                     <svg class="w-24 h-24 text-slate-400 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-1.447-.894L15 4m0 13V4m-6 3l6-3"></path>
+                     </svg>
+                     <p class="text-lg font-medium text-white">Carte Interactive de World State City</p>
+                     <p class="text-sm text-slate-400">Secteur Nord-Est en surbrillance</p>
+                 </div>
+            </div>
+            
+            <!-- Zones principales -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                                 <div class="p-4 bg-slate-700 rounded-lg border border-slate-600">
+                     <h4 class="font-medium text-slate-300">🏛️ Centre-Ville</h4>
+                     <p class="text-sm text-slate-400">Cœur technologique et économique</p>
+                 </div>
+                <div class="p-4 bg-blue-900/20 rounded-lg border border-blue-700/30">
+                    <h4 class="font-medium text-blue-400">🔵 Secteur Nord-Est</h4>
+                    <p class="text-sm text-blue-300">Nouveau développement smart city</p>
+                </div>
+                <div class="p-4 bg-slate-700 rounded-lg border border-slate-600">
+                    <h4 class="font-medium text-slate-300">🏭 Zones Industrielles</h4>
+                    <p class="text-sm text-slate-400">Pôles économiques existants</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Secteur Nord-Est - Intégration -->
+        <div class="mb-8 bg-blue-900/10 rounded-lg border border-blue-700/30 p-6">
+            <h2 class="text-2xl font-semibold text-white mb-6">🔵 Secteur Nord-Est - Intégration Urbaine</h2>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <div>
+                    <h3 class="text-lg font-medium text-blue-400 mb-4">📍 Positionnement</h3>
+                                         <ul class="space-y-2 text-sm text-slate-300">
+                         <li>• Extension naturelle vers le nord-est de la smart city</li>
+                         <li>• Connexion directe aux axes routiers principaux</li>
+                         <li>• Intégration avec le réseau de transport intelligent</li>
+                         <li>• Proximité des zones résidentielles et commerciales</li>
+                     </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-medium text-blue-400 mb-4">🔗 Connexions</h3>
+                                         <ul class="space-y-2 text-sm text-slate-300">
+                         <li>• 3 ponts routiers vers les zones adjacentes</li>
+                         <li>• Ligne de transport intelligent T1 traversante</li>
+                         <li>• Pistes cyclables interconnectées</li>
+                         <li>• Réseaux techniques mutualisés</li>
+                     </ul>
+                </div>
+            </div>
+            
+            <div class="mt-6">
+                <a href="index.html" class="inline-flex items-center px-6 py-3 bg-blue-600 text-white font-medium rounded-lg hover:bg-blue-700 transition-colors">
+                    <span>Explorer le Secteur Nord-Est</span>
+                    <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                    </svg>
+                </a>
+            </div>
+        </div>
+
+        <!-- Zones du projet dans le contexte urbain -->
+        <div class="mb-8">
+            <h2 class="text-2xl font-semibold text-white mb-6">🏗️ Les 5 Zones du Projet</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="zone-card" onclick="window.location.href='zone-residentielle.html'">
+                    <div class="flex items-center mb-3">
+                        <div class="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center mr-3">
+                            <span class="text-white text-lg">🏘️</span>
+                        </div>
+                        <div>
+                            <h3 class="font-medium text-white">Zone Résidentielle</h3>
+                            <p class="text-sm text-slate-400">21 920 habitants</p>
+                        </div>
+                    </div>
+                    <p class="text-sm text-slate-300">Nouveau quartier résidentiel moderne avec villas, appartements et équipements de proximité.</p>
+                </div>
+
+                <div class="zone-card" onclick="window.location.href='zone-logistique.html'">
+                    <div class="flex items-center mb-3">
+                        <div class="w-10 h-10 bg-green-600 rounded-lg flex items-center justify-center mr-3">
+                            <span class="text-white text-lg">📦</span>
+                        </div>
+                        <div>
+                            <h3 class="font-medium text-white">Zone Logistique</h3>
+                            <p class="text-sm text-slate-400">357 emplois</p>
+                        </div>
+                    </div>
+                    <p class="text-sm text-slate-300">Hub logistique moderne avec entrepôts automatisés et centre de distribution.</p>
+                </div>
+
+                <div class="zone-card" onclick="window.location.href='zone-commerciale.html'">
+                    <div class="flex items-center mb-3">
+                        <div class="w-10 h-10 bg-purple-600 rounded-lg flex items-center justify-center mr-3">
+                            <span class="text-white text-lg">🛍️</span>
+                        </div>
+                        <div>
+                            <h3 class="font-medium text-white">Zone Commerciale</h3>
+                            <p class="text-sm text-slate-400">650 boutiques</p>
+                        </div>
+                    </div>
+                    <p class="text-sm text-slate-300">Centre commercial majeur avec outlet, shopping et divertissement familial.</p>
+                </div>
+
+                <div class="zone-card" onclick="window.location.href='zone-ecowas.html'">
+                    <div class="flex items-center mb-3">
+                        <div class="w-10 h-10 bg-yellow-600 rounded-lg flex items-center justify-center mr-3">
+                            <span class="text-white text-lg">🌍</span>
+                        </div>
+                        <div>
+                            <h3 class="font-medium text-white">Zone ECOWAS</h3>
+                            <p class="text-sm text-slate-400">10 bâtiments</p>
+                        </div>
+                    </div>
+                    <p class="text-sm text-slate-300">Pôle économique régional avec bureaux, services et équipements internationaux.</p>
+                </div>
+
+                <div class="zone-card" onclick="window.location.href='zone-touristique.html'">
+                    <div class="flex items-center mb-3">
+                        <div class="w-10 h-10 bg-pink-600 rounded-lg flex items-center justify-center mr-3">
+                            <span class="text-white text-lg">🏖️</span>
+                        </div>
+                        <div>
+                            <h3 class="font-medium text-white">Zone Touristique</h3>
+                            <p class="text-sm text-slate-400">7 équipements</p>
+                        </div>
+                    </div>
+                    <p class="text-sm text-slate-300">Destination touristique avec hôtel, golf, centre de congrès et loisirs.</p>
+                </div>
+            </div>
+        </div>
+
+                 <!-- Impact sur la ville -->
+         <div class="bg-slate-800 rounded-lg border border-slate-700 p-6">
+             <h2 class="text-2xl font-semibold text-white mb-6">📊 Impact sur World State City</h2>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                <div class="text-center p-4 bg-green-900/20 rounded-lg border border-green-700/30">
+                    <div class="text-3xl font-bold text-green-400 mb-2">+25 000</div>
+                    <div class="text-sm text-green-300">Nouveaux habitants</div>
+                </div>
+                <div class="text-center p-4 bg-blue-900/20 rounded-lg border border-blue-700/30">
+                    <div class="text-3xl font-bold text-blue-400 mb-2">+10 000</div>
+                    <div class="text-sm text-blue-300">Emplois créés</div>
+                </div>
+                <div class="text-center p-4 bg-purple-900/20 rounded-lg border border-purple-700/30">
+                    <div class="text-3xl font-bold text-purple-400 mb-2">+47 ha</div>
+                    <div class="text-sm text-purple-300">Surface développée</div>
+                </div>
+                <div class="text-center p-4 bg-yellow-900/20 rounded-lg border border-yellow-700/30">
+                    <div class="text-3xl font-bold text-yellow-400 mb-2">+15%</div>
+                    <div class="text-sm text-yellow-300">Croissance économique</div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 border-t border-slate-700 mt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+                         <div class="text-center text-slate-400">
+                 <p>🏙️ World State City - Développement Urbain Durable</p>
+                 <p class="text-sm mt-2">Secteur Nord-Est - Intégration dans la smart city</p>
+             </div>
+        </div>
+    </footer>
+</body>
+</html>

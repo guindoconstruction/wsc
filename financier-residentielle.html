@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Financier - Zone Résidentielle</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-900 text-white min-h-screen">
+    <!-- Header -->
+    <header class="bg-slate-800 border-b border-slate-700">
+        <div class="container mx-auto px-4 py-6">
+            <div class="flex justify-between items-center">
+                <div>
+                    <h1 class="text-3xl font-bold text-blue-400">Zone Résidentielle</h1>
+                    <p class="text-slate-400 mt-2">Analyse Financière Détaillée</p>
+                </div>
+                <nav class="flex space-x-4">
+                    <a href="zone-residentielle.html" class="px-4 py-2 bg-blue-600 hover:bg-blue-700 rounded-lg transition-colors">
+                        Vue d'overview
+                    </a>
+                    <a href="plans-residentielle.html" class="px-4 py-2 bg-slate-700 hover:bg-slate-600 rounded-lg transition-colors">
+                        Plans
+                    </a>
+                    <a href="couts-et-timeline-residentielle.html" class="px-4 py-2 bg-slate-700 hover:bg-slate-600 rounded-lg transition-colors">
+                        Coûts et Timeline
+                    </a>
+                    <a href="esg-residentielle.html" class="px-4 py-2 bg-slate-700 hover:bg-slate-600 rounded-lg transition-colors">
+                        ESG
+                    </a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-8">
+        <!-- Résumé Financier -->
+        <section class="mb-12">
+            <h2 class="text-2xl font-bold mb-6 text-blue-400">💰 Résumé Financier Global</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-slate-800 p-6 rounded-lg border border-slate-700">
+                    <h3 class="text-lg font-semibold mb-2">Investissement Total</h3>
+                    <p class="text-3xl font-bold text-green-400">855 000 000 €</p>
+                    <p class="text-slate-400 text-sm">Coût total de construction</p>
+                </div>
+                <div class="bg-slate-800 p-6 rounded-lg border border-slate-700">
+                    <h3 class="text-lg font-semibold mb-2">Surface Totale</h3>
+                    <p class="text-3xl font-bold text-blue-400">1 000 000 m²</p>
+                    <p class="text-slate-400 text-sm">Surface bâtie totale</p>
+                </div>
+                <div class="bg-slate-800 p-6 rounded-lg border border-slate-700">
+                    <h3 class="text-lg font-semibold mb-2">Coût au m²</h3>
+                    <p class="text-3xl font-bold text-yellow-400">855 €/m²</p>
+                    <p class="text-slate-400 text-sm">Coût moyen par m²</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Répartition par Équipement -->
+        <section class="mb-12">
+            <h2 class="text-2xl font-bold mb-6 text-blue-400">🏠 Répartition par Équipement</h2>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <div class="bg-slate-800 p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-4 text-green-400">Villas Individuelles</h3>
+                    <div class="space-y-3">
+                        <div class="flex justify-between">
+                            <span>Coût total</span>
+                            <span class="text-green-400 font-bold">155 000 000 €</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Surface</span>
+                            <span class="text-blue-400 font-bold">201 000 m²</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Coût au m²</span>
+                            <span class="text-yellow-400 font-bold">771 €/m²</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>% du total</span>
+                            <span class="text-purple-400 font-bold">18.1%</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Unités</span>
+                            <span class="text-blue-400 font-bold">201 villas</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-slate-800 p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-4 text-green-400">Complexes Résidentiels</h3>
+                    <div class="space-y-3">
+                        <div class="flex justify-between">
+                            <span>Coût total</span>
+                            <span class="text-green-400 font-bold">187 500 000 €</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Surface</span>
+                            <span class="text-blue-400 font-bold">250 000 m²</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Coût au m²</span>
+                            <span class="text-yellow-400 font-bold">750 €/m²</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>% du total</span>
+                            <span class="text-purple-400 font-bold">21.9%</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Unités</span>
+                            <span class="text-blue-400 font-bold">25 000 appartements</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-slate-800 p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-4 text-green-400">Tours d'Habitation</h3>
+                    <div class="space-y-3">
+                        <div class="flex justify-between">
+                            <span>Coût total</span>
+                            <span class="text-green-400 font-bold">225 000 000 €</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Surface</span>
+                            <span class="text-blue-400 font-bold">300 000 m²</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Coût au m²</span>
+                            <span class="text-yellow-400 font-bold">750 €/m²</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>% du total</span>
+                            <span class="text-purple-400 font-bold">26.3%</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Unités</span>
+                            <span class="text-blue-400 font-bold">720 appartements</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-slate-800 p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-4 text-green-400">École Internationale</h3>
+                    <div class="space-y-3">
+                        <div class="flex justify-between">
+                            <span>Coût total</span>
+                            <span class="text-green-400 font-bold">112 500 000 €</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Surface</span>
+                            <span class="text-blue-400 font-bold">150 000 m²</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Coût au m²</span>
+                            <span class="text-yellow-400 font-bold">750 €/m²</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>% du total</span>
+                            <span class="text-purple-400 font-bold">13.2%</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Capacité</span>
+                            <span class="text-blue-400 font-bold">2 000 élèves</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-slate-800 p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-4 text-green-400">Hôpital Général</h3>
+                    <div class="space-y-3">
+                        <div class="flex justify-between">
+                            <span>Coût total</span>
+                            <span class="text-green-400 font-bold">175 000 000 €</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Surface</span>
+                            <span class="text-blue-400 font-bold">100 000 m²</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Coût au m²</span>
+                            <span class="text-yellow-400 font-bold">1 750 €/m²</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>% du total</span>
+                            <span class="text-purple-400 font-bold">20.5%</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Capacité</span>
+                            <span class="text-blue-400 font-bold">500 lits</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Répartition par Phase -->
+        <section class="mb-12">
+            <h2 class="text-2xl font-bold mb-6 text-blue-400">📊 Répartition par Phase de Construction</h2>
+            <div class="grid grid-cols-1 md:grid-cols-5 gap-6">
+                <div class="bg-slate-800 p-6 rounded-lg text-center">
+                    <h3 class="text-lg font-semibold mb-2 text-blue-400">Phase 1</h3>
+                    <p class="text-2xl font-bold text-green-400 mb-2">85 500 000 €</p>
+                    <p class="text-slate-400 text-sm">Préparation du site</p>
+                    <p class="text-xs text-slate-500 mt-2">10.0%</p>
+                </div>
+                <div class="bg-slate-800 p-6 rounded-lg text-center">
+                    <h3 class="text-lg font-semibold mb-2 text-blue-400">Phase 2</h3>
+                    <p class="text-2xl font-bold text-green-400 mb-2">299 250 000 €</p>
+                    <p class="text-slate-400 text-sm">Structure & gros œuvre</p>
+                    <p class="text-xs text-slate-500 mt-2">35.0%</p>
+                </div>
+                <div class="bg-slate-800 p-6 rounded-lg text-center">
+                    <h3 class="text-lg font-semibold mb-2 text-blue-400">Phase 3</h3>
+                    <p class="text-2xl font-bold text-green-400 mb-2">213 750 000 €</p>
+                    <p class="text-slate-400 text-sm">Équipements techniques</p>
+                    <p class="text-xs text-slate-500 mt-2">25.0%</p>
+                </div>
+                <div class="bg-slate-800 p-6 rounded-lg text-center">
+                    <h3 class="text-lg font-semibold mb-2 text-blue-400">Phase 4</h3>
+                    <p class="text-2xl font-bold text-green-400 mb-2">171 000 000 €</p>
+                    <p class="text-slate-400 text-sm">Aménagements & finitions</p>
+                    <p class="text-xs text-slate-500 mt-2">20.0%</p>
+                </div>
+                <div class="bg-slate-800 p-6 rounded-lg text-center">
+                    <h3 class="text-lg font-semibold mb-2 text-blue-400">Phase 5</h3>
+                    <p class="text-2xl font-bold text-green-400 mb-2">85 500 000 €</p>
+                    <p class="text-slate-400 text-sm">Mise en service</p>
+                    <p class="text-xs text-slate-500 mt-2">10.0%</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Métriques Clés -->
+        <section class="mb-12">
+            <h2 class="text-2xl font-bold mb-6 text-blue-400">📈 Métriques Clés</h2>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                <div class="bg-slate-800 p-6 rounded-lg text-center">
+                    <div class="text-3xl font-bold text-blue-400 mb-2">5</div>
+                    <div class="text-slate-400">Équipements Principaux</div>
+                </div>
+                <div class="bg-slate-800 p-6 rounded-lg text-center">
+                    <div class="text-3xl font-bold text-green-400 mb-2">1 000 000</div>
+                    <div class="text-slate-400">m² Surface Totale</div>
+                </div>
+                <div class="bg-slate-800 p-6 rounded-lg text-center">
+                    <div class="text-3xl font-bold text-yellow-400 mb-2">48</div>
+                    <div class="text-slate-400">Mois Durée Max</div>
+                </div>
+                <div class="bg-slate-800 p-6 rounded-lg text-center">
+                    <div class="text-3xl font-bold text-red-400 mb-2">855M</div>
+                    <div class="text-slate-400">€ Investissement Total</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Analyse de Rentabilité -->
+        <section class="mb-12">
+            <h2 class="text-2xl font-bold mb-6 text-blue-400">💹 Analyse de Rentabilité</h2>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <div class="bg-slate-800 p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-4 text-green-400">Revenus Annuels Estimés</h3>
+                    <div class="space-y-3">
+                        <div class="flex justify-between">
+                            <span>Loyers résidentiels</span>
+                            <span class="text-green-400 font-bold">120 000 000 €/an</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Services éducatifs</span>
+                            <span class="text-green-400 font-bold">25 000 000 €/an</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Services médicaux</span>
+                            <span class="text-green-400 font-bold">40 000 000 €/an</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Services annexes</span>
+                            <span class="text-green-400 font-bold">15 000 000 €/an</span>
+                        </div>
+                        <div class="flex justify-between border-t border-slate-600 pt-2">
+                            <span class="font-bold">Total revenus</span>
+                            <span class="text-green-400 font-bold text-lg">200 000 000 €/an</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-slate-800 p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-4 text-green-400">Indicateurs de Performance</h3>
+                    <div class="space-y-3">
+                        <div class="flex justify-between">
+                            <span>ROI annuel</span>
+                            <span class="text-green-400 font-bold">23.4%</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Période de retour</span>
+                            <span class="text-blue-400 font-bold">4.3 ans</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Marge opérationnelle</span>
+                            <span class="text-yellow-400 font-bold">70%</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Valeur locative</span>
+                            <span class="text-purple-400 font-bold">200 €/m²/an</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Détail des Revenus par Secteur -->
+        <section class="mb-12">
+            <h2 class="text-2xl font-bold mb-6 text-blue-400">🏠 Détail des Revenus par Secteur</h2>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <div class="bg-slate-800 p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-4 text-green-400">Secteur Résidentiel</h3>
+                    <div class="space-y-3">
+                        <div class="flex justify-between">
+                            <span>Villas individuelles</span>
+                            <span class="text-green-400 font-bold">45 000 000 €/an</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Complexes résidentiels</span>
+                            <span class="text-green-400 font-bold">40 000 000 €/an</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Tours d'habitation</span>
+                            <span class="text-green-400 font-bold">35 000 000 €/an</span>
+                        </div>
+                        <div class="flex justify-between border-t border-slate-600 pt-2">
+                            <span class="font-bold">Total résidentiel</span>
+                            <span class="text-green-400 font-bold">120 000 000 €/an</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-slate-800 p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-4 text-green-400">Secteur Éducatif</h3>
+                    <div class="space-y-3">
+                        <div class="flex justify-between">
+                            <span>Frais de scolarité</span>
+                            <span class="text-green-400 font-bold">20 000 000 €/an</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Services éducatifs</span>
+                            <span class="text-green-400 font-bold">3 000 000 €/an</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Services annexes</span>
+                            <span class="text-green-400 font-bold">2 000 000 €/an</span>
+                        </div>
+                        <div class="flex justify-between border-t border-slate-600 pt-2">
+                            <span class="font-bold">Total éducatif</span>
+                            <span class="text-green-400 font-bold">25 000 000 €/an</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-slate-800 p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-4 text-green-400">Secteur Médical</h3>
+                    <div class="space-y-3">
+                        <div class="flex justify-between">
+                            <span>Services hospitaliers</span>
+                            <span class="text-green-400 font-bold">30 000 000 €/an</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Consultations</span>
+                            <span class="text-green-400 font-bold">8 000 000 €/an</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Services spécialisés</span>
+                            <span class="text-green-400 font-bold">2 000 000 €/an</span>
+                        </div>
+                        <div class="flex justify-between border-t border-slate-600 pt-2">
+                            <span class="font-bold">Total médical</span>
+                            <span class="text-green-400 font-bold">40 000 000 €/an</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-slate-800 p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-4 text-green-400">Services Annexes</h3>
+                    <div class="space-y-3">
+                        <div class="flex justify-between">
+                            <span>Restauration</span>
+                            <span class="text-green-400 font-bold">6 000 000 €/an</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Parking</span>
+                            <span class="text-green-400 font-bold">4 000 000 €/an</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Services divers</span>
+                            <span class="text-green-400 font-bold">5 000 000 €/an</span>
+                        </div>
+                        <div class="flex justify-between border-t border-slate-600 pt-2">
+                            <span class="font-bold">Total services</span>
+                            <span class="text-green-400 font-bold">15 000 000 €/an</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-800 border-t border-slate-700 mt-12">
+        <div class="container mx-auto px-4 py-6">
+            <div class="flex justify-between items-center">
+                <div>
+                    <p class="text-slate-400">&copy; 2024 Zone Résidentielle - Analyse Financière</p>
+                </div>
+                <nav class="flex space-x-4">
+                    <a href="zone-residentielle.html" class="text-slate-400 hover:text-white transition-colors">
+                        Retour à la zone
+                    </a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

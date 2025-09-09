@@ -1,0 +1,107 @@
+STRUCTURE COMMUNE - DONNÉES PHYSIQUES PAR ZONE
+A. IDENTIFICATION ZONE
+
+Nom de la zone :TOURISTIQUE
+Code zone : WSC-Z25005
+Position dans la smart city : Nord-Est
+Zones adjacentes : Résidentiel, Golf, Highway, Équipements sportifs
+
+B. DONNÉES PHYSIQUES ZONE
+SUPERFICIE & OCCUPATION
+
+Surface totale zone : 47 hectares
+Surface constructible : 14.1 hectares (30% de la zone)
+Surface bâtie totale : 472 000 m²
+Coefficient d'occupation sols global : 0.14
+Nombre total d'assets : 7 bâtiments/équipements
+Densité de construction : 6 090 m² plancher/hectare
+
+ESPACES & AMÉNAGEMENTS-
+
+Espaces verts et espace de vie +équipements : 33 hectares (70% de la zone)
+Voirie interne : 6 km linéaires (20 m de large moyen)
+Places de parking : 3300 places (30% couvertes)
+Espaces piétons : 25000 m² (allées, promenades, places)
+Pistes cyclables : 3.58 km linéaires
+Plans d'eau/bassins : 12 000 m² (si applicable)
+
+RELIEF & TOPOGRAPHIE
+
+Altitude minimale : ___ m
+Altitude maximale : ___ m
+Dénivelé moyen : ___ m
+Pente moyenne : ___%
+Points de vue remarquables : [Liste des panoramas]
+
+INFRASTRUCTURES ZONE
+
+Longueur réseaux électriques : 5.75 km
+Longueur réseaux eau : ___ km
+Longueur réseaux assainissement :5.75 km
+Longueur réseaux télécoms : 5.75 km
+Postes de transformation : 2 unités
+Stations de traitement : 1 unités
+
+CIRCULATION & TRANSPORT
+
+Entrées/sorties zone : 4 accès principaux
+Capacité de circulation : 1652 véhicules/heure
+Transport en commun : Tram T1 (station “Touristique”)
+Navettes internes : 0 véhicules (0 places chacune)
+Hélistation : Non
+Distance centre-ville : 1.7 km (4 minutes)
+
+SERVICES MUTUALISÉS
+
+Centrale énergétique :  23 MW installés
+Station épuration : 565 m³/jour
+Collecte déchets : 5.36 tonnes/jour
+Sécurité incendie : 1 casernes/postes
+Maintenance technique : 1 centres de service
+Espaces de stockage communs : 1800 m²
+
+ENVIRONNEMENT & DURABILITÉ
+
+Certification environnementale zone : [Label obtenu]
+Production énergies renouvelables : 0 MW
+Taux d'autonomie énergétique : 0%
+Gestion eaux pluviales : 0 m³ de rétention
+Biodiversité :  espèces végétales répertoriées
+Qualité de l'air : Indice “Bon” – PM10 < 25 µg/m³ Toitures végétalisées : 15 000 m² + revêtements clairs sur allées
+
+SMART ZONE
+
+Capteurs IoT déployés : 120 unités
+Bornes wifi publiques : 15 points d'accès
+Éclairage intelligent : 560 points lumineux connectés
+Système de gestion centralisé : [Description]
+Applications mobiles dédiées : [Liste]
+
+CAPACITÉS GLOBALES
+
+Population/utilisateurs max : 15 200 personnes
+Emplois zone : 1860 postes de travail
+Visiteurs/jour : 7500 personnes (estimation)
+Véhicules/jour :  3600 passages
+Consommation électrique zone : 31 500 MWh/an
+Consommation eau zone : 856 000m³/an
+
+INTERFACES ZONE
+
+Connexions avec autres zones :
+3 ponts routiers vers zones tertiaires et logistiques
+2 passages piétons tramway vers le centre (Polo Club, commerces)
+1 tunnel technique pour réseaux souterrains (eau, fibre, énergie)
+Services partagés :
+Poste de sécurité commun avec zone commerciale
+Station d’épuration mutualisée avec zones ouest
+Ligne de tramway en traversée
+Station de navette partagée avec zone tertiaire
+Espaces verts linéaires connectés
+Flux inter-zones : ˜ 5 200 personnes/jour
+(résidents se rendant au travail ou aux services des autres zones, et inversement)
+Transport inter-zones :
+Tramway (1 ligne traversante, 1 station)
+Navettes électriques
+Voiries internes connectées à 3 accès principaux
+Pistes cyclables interconnectées aux zones voisines

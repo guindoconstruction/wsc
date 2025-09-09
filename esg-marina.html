@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESG - Zone Marina | World State City</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-900 text-white min-h-screen">
+    <header class="bg-slate-800 border-b border-slate-700">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-4">
+                    <a href="world-state-city.html" class="text-slate-400 hover:text-white transition-colors">← Retour à World State City</a>
+                    <div class="w-px h-6 bg-slate-600"></div>
+                    <h1 class="text-xl font-semibold">Zone Marina</h1>
+                </div>
+                <div class="flex items-center space-x-1">
+                    <a href="zone-marina.html" class="nav-tab">Zone</a>
+                    <a href="timeline-marina.html" class="nav-tab">Timeline</a>
+                    <a href="couts-marina.html" class="nav-tab">Coûts</a>
+                    <a href="financier-marina.html" class="nav-tab">Financier</a>
+                    <a href="esg-marina.html" class="nav-tab active">ESG</a>
+                    <a href="plans-marina.html" class="nav-tab">Plans</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-8">
+        <div class="mb-8">
+            <h2 class="text-2xl font-bold mb-2">🌱 ESG Zone Marina</h2>
+            <p class="text-slate-400">Environnement, Social et Gouvernance pour la zone lacustre</p>
+        </div>
+
+        <!-- KPIs ESG -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+            <div class="bg-slate-800 rounded-lg border border-slate-700 p-6">
+                <div class="flex items-center mb-4">
+                    <div class="w-12 h-12 bg-green-600 rounded-lg flex items-center justify-center mr-4">
+                        <span class="text-2xl">🌿</span>
+                    </div>
+                    <div>
+                        <h3 class="font-semibold">Score Environnemental</h3>
+                        <p class="text-2xl font-bold text-green-400">A+</p>
+                    </div>
+                </div>
+                <div class="text-sm text-slate-400">
+                    <div class="flex justify-between">
+                        <span>Émissions CO2:</span>
+                        <span>-65%</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span>Énergies vertes:</span>
+                        <span>20%</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-slate-800 rounded-lg border border-slate-700 p-6">
+                <div class="flex items-center mb-4">
+                    <div class="w-12 h-12 bg-blue-600 rounded-lg flex items-center justify-center mr-4">
+                        <span class="text-2xl">👥</span>
+                    </div>
+                    <div>
+                        <h3 class="font-semibold">Score Social</h3>
+                        <p class="text-2xl font-bold text-blue-400">A</p>
+                    </div>
+                </div>
+                <div class="text-sm text-slate-400">
+                    <div class="flex justify-between">
+                        <span>Emplois créés:</span>
+                        <span>300</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span>Formation:</span>
+                        <span>100%</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-slate-800 rounded-lg border border-slate-700 p-6">
+                <div class="flex items-center mb-4">
+                    <div class="w-12 h-12 bg-purple-600 rounded-lg flex items-center justify-center mr-4">
+                        <span class="text-2xl">⚖️</span>
+                    </div>
+                    <div>
+                        <h3 class="font-semibold">Score Gouvernance</h3>
+                        <p class="text-2xl font-bold text-purple-400">A+</p>
+                    </div>
+                </div>
+                <div class="text-sm text-slate-400">
+                    <div class="flex justify-between">
+                        <span>Transparence:</span>
+                        <span>95%</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span>Conformité:</span>
+                        <span>100%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Environnement -->
+        <div class="bg-slate-800 rounded-lg border border-slate-700 p-6 mb-8">
+            <h3 class="text-lg font-semibold mb-6">🌿 Impact Environnemental</h3>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <div class="space-y-4">
+                    <div class="flex justify-between items-center">
+                        <span class="text-slate-300">☀️ Énergies Renouvelables</span>
+                        <span class="font-semibold">0.5 MW</span>
+                    </div>
+                    <div class="w-full bg-slate-700 rounded-full h-3">
+                        <div class="bg-green-500 h-3 rounded-full" style="width: 20%"></div>
+                    </div>
+                    
+                    <div class="flex justify-between items-center">
+                        <span class="text-slate-300">🌱 Espèces Végétales</span>
+                        <span class="font-semibold">60 espèces</span>
+                    </div>
+                    <div class="w-full bg-slate-700 rounded-full h-3">
+                        <div class="bg-blue-500 h-3 rounded-full" style="width: 85%"></div>
+                    </div>
+                    
+                    <div class="flex justify-between items-center">
+                        <span class="text-slate-300">💧 Gestion Eaux Pluviales</span>
+                        <span class="font-semibold">3 000 m³</span>
+                    </div>
+                    <div class="w-full bg-slate-700 rounded-full h-3">
+                        <div class="bg-purple-500 h-3 rounded-full" style="width: 75%"></div>
+                    </div>
+                    
+                    <div class="flex justify-between items-center">
+                        <span class="text-slate-300">🌍 Réduction CO2</span>
+                        <span class="font-semibold">-65%</span>
+                    </div>
+                    <div class="w-full bg-slate-700 rounded-full h-3">
+                        <div class="bg-orange-500 h-3 rounded-full" style="width: 65%"></div>
+                    </div>
+                </div>
+                
+                <div class="bg-slate-700 rounded-lg p-4">
+                    <h4 class="font-semibold mb-3">🎯 Objectifs Environnementaux</h4>
+                    <div class="space-y-3 text-sm">
+                        <div class="flex items-center">
+                            <span class="text-green-400 mr-2">✓</span>
+                            <span>Certification HQE Aménagement</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="text-green-400 mr-2">✓</span>
+                            <span>Bâtiments basse consommation</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="text-green-400 mr-2">✓</span>
+                            <span>Mobilité électrique</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="text-green-400 mr-2">✓</span>
+                            <span>Gestion intelligente des ressources</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="text-yellow-400 mr-2">⏳</span>
+                            <span>Zéro émission nette d'ici 2030</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Social -->
+        <div class="bg-slate-800 rounded-lg border border-slate-700 p-6 mb-8">
+            <h3 class="text-lg font-semibold mb-6">👥 Impact Social</h3>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                <div class="space-y-4">
+                    <div class="flex justify-between items-center">
+                        <span class="text-slate-300">💼 Emplois Créés</span>
+                        <span class="font-semibold">300</span>
+                    </div>
+                    <div class="w-full bg-slate-700 rounded-full h-3">
+                        <div class="bg-blue-500 h-3 rounded-full" style="width: 100%"></div>
+                    </div>
+                    
+                    <div class="flex justify-between items-center">
+                        <span class="text-slate-300">🎓 Formation</span>
+                        <span class="font-semibold">100%</span>
+                    </div>
+                    <div class="w-full bg-slate-700 rounded-full h-3">
+                        <div class="bg-green-500 h-3 rounded-full" style="width: 100%"></div>
+                    </div>
+                    
+                    <div class="flex justify-between items-center">
+                        <span class="text-slate-300">👨‍👩‍👧‍👦 Inclusion</span>
+                        <span class="font-semibold">45%</span>
+                    </div>
+                    <div class="w-full bg-slate-700 rounded-full h-3">
+                        <div class="bg-purple-500 h-3 rounded-full" style="width: 45%"></div>
+                    </div>
+                </div>
+                
+                <div class="space-y-4">
+                    <div class="flex justify-between items-center">
+                        <span class="text-slate-300">🏥 Santé & Sécurité</span>
+                        <span class="font-semibold">0 accident</span>
+                    </div>
+                    <div class="w-full bg-slate-700 rounded-full h-3">
+                        <div class="bg-green-500 h-3 rounded-full" style="width: 100%"></div>
+                    </div>
+                    
+                    <div class="flex justify-between items-center">
+                        <span class="text-slate-300">🎯 Satisfaction</span>
+                        <span class="font-semibold">4.6/5</span>
+                    </div>
+                    <div class="w-full bg-slate-700 rounded-full h-3">
+                        <div class="bg-orange-500 h-3 rounded-full" style="width: 92%"></div>
+                    </div>
+                    
+                    <div class="flex justify-between items-center">
+                        <span class="text-slate-300">🤝 Partenariats Locaux</span>
+                        <span class="font-semibold">15</span>
+                    </div>
+                    <div class="w-full bg-slate-700 rounded-full h-3">
+                        <div class="bg-red-500 h-3 rounded-full" style="width: 75%"></div>
+                    </div>
+                </div>
+                
+                <div class="bg-slate-700 rounded-lg p-4">
+                    <h4 class="font-semibold mb-3">🎯 Initiatives Sociales</h4>
+                    <div class="space-y-2 text-sm">
+                        <div class="flex items-center">
+                            <span class="text-blue-400 mr-2">•</span>
+                            <span>Formation continue du personnel</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="text-blue-400 mr-2">•</span>
+                            <span>Intégration des populations locales</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="text-blue-400 mr-2">•</span>
+                            <span>Programmes de sensibilisation</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="text-blue-400 mr-2">•</span>
+                            <span>Partenariats avec écoles</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="text-blue-400 mr-2">•</span>
+                            <span>Événements culturels</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Gouvernance -->
+        <div class="bg-slate-800 rounded-lg border border-slate-700 p-6 mb-8">
+            <h3 class="text-lg font-semibold mb-6">⚖️ Gouvernance</h3>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <div class="space-y-4">
+                    <div class="flex justify-between items-center">
+                        <span class="text-slate-300">📊 Transparence</span>
+                        <span class="font-semibold">95%</span>
+                    </div>
+                    <div class="w-full bg-slate-700 rounded-full h-3">
+                        <div class="bg-purple-500 h-3 rounded-full" style="width: 95%"></div>
+                    </div>
+                    
+                    <div class="flex justify-between items-center">
+                        <span class="text-slate-300">✅ Conformité</span>
+                        <span class="font-semibold">100%</span>
+                    </div>
+                    <div class="w-full bg-slate-700 rounded-full h-3">
+                        <div class="bg-green-500 h-3 rounded-full" style="width: 100%"></div>
+                    </div>
+                    
+                    <div class="flex justify-between items-center">
+                        <span class="text-slate-300">🔒 Sécurité</span>
+                        <span class="font-semibold">99.9%</span>
+                    </div>
+                    <div class="w-full bg-slate-700 rounded-full h-3">
+                        <div class="bg-blue-500 h-3 rounded-full" style="width: 99.9%"></div>
+                    </div>
+                    
+                    <div class="flex justify-between items-center">
+                        <span class="text-slate-300">📱 Digitalisation</span>
+                        <span class="font-semibold">85%</span>
+                    </div>
+                    <div class="w-full bg-slate-700 rounded-full h-3">
+                        <div class="bg-orange-500 h-3 rounded-full" style="width: 85%"></div>
+                    </div>
+                </div>
+                
+                <div class="bg-slate-700 rounded-lg p-4">
+                    <h4 class="font-semibold mb-3">🎯 Principes de Gouvernance</h4>
+                    <div class="space-y-2 text-sm">
+                        <div class="flex items-center">
+                            <span class="text-purple-400 mr-2">•</span>
+                            <span>Éthique et intégrité</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="text-purple-400 mr-2">•</span>
+                            <span>Transparence des données</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="text-purple-400 mr-2">•</span>
+                            <span>Gestion des risques</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="text-purple-400 mr-2">•</span>
+                            <span>Conformité réglementaire</span>
+                        </div>
+                        <div class="flex items-center">
+                            <span class="text-purple-400 mr-2">•</span>
+                            <span>Innovation responsable</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Certifications et Labels -->
+        <div class="bg-slate-800 rounded-lg border border-slate-700 p-6">
+            <h3 class="text-lg font-semibold mb-6">🏆 Certifications et Labels</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+                <div class="bg-slate-700 rounded-lg p-4 text-center">
+                    <div class="w-12 h-12 bg-green-600 rounded-lg flex items-center justify-center mx-auto mb-3">
+                        <span class="text-xl">🏗️</span>
+                    </div>
+                    <h4 class="font-semibold mb-1">HQE Aménagement</h4>
+                    <p class="text-sm text-slate-400">Certification visée</p>
+                </div>
+                
+                <div class="bg-slate-700 rounded-lg p-4 text-center">
+                    <div class="w-12 h-12 bg-blue-600 rounded-lg flex items-center justify-center mx-auto mb-3">
+                        <span class="text-xl">🌱</span>
+                    </div>
+                    <h4 class="font-semibold mb-1">BREEAM</h4>
+                    <p class="text-sm text-slate-400">Excellent</p>
+                </div>
+                
+                <div class="bg-slate-700 rounded-lg p-4 text-center">
+                    <div class="w-12 h-12 bg-purple-600 rounded-lg flex items-center justify-center mx-auto mb-3">
+                        <span class="text-xl">⚡</span>
+                    </div>
+                    <h4 class="font-semibold mb-1">ISO 14001</h4>
+                    <p class="text-sm text-slate-400">Environnement</p>
+                </div>
+                
+                <div class="bg-slate-700 rounded-lg p-4 text-center">
+                    <div class="w-12 h-12 bg-orange-600 rounded-lg flex items-center justify-center mx-auto mb-3">
+                        <span class="text-xl">👥</span>
+                    </div>
+                    <h4 class="font-semibold mb-1">ISO 45001</h4>
+                    <p class="text-sm text-slate-400">Sécurité</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <style>
+        .nav-tab {
+            padding: 8px 16px;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: 500;
+            transition: all 0.2s;
+            border: none;
+            background: transparent;
+            color: #64748b;
+            cursor: pointer;
+            text-decoration: none;
+        }
+        
+        .nav-tab.active {
+            background-color: #1e40af;
+            color: #ffffff;
+        }
+        
+        .nav-tab:hover:not(.active) {
+            background-color: #1e293b;
+            color: #94a3b8;
+        }
+    </style>
+</body>
+</html>

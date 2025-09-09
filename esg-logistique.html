@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESG - Zone Logistique | World State City</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-900 text-white min-h-screen">
+    <!-- Header -->
+    <header class="bg-slate-800 border-b border-slate-700">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-4">
+                    <a href="world-state-city.html" class="text-slate-400 hover:text-white transition-colors">
+                        ← Retour à World State City
+                    </a>
+                    <div class="w-px h-6 bg-slate-600"></div>
+                    <h1 class="text-xl font-semibold">Zone Logistique</h1>
+                </div>
+                
+                <!-- Navigation Tabs -->
+                <div class="flex items-center space-x-1">
+                    <button class="nav-tab" onclick="window.location.href='zone-logistique.html'">Zone</button>
+                    <button class="nav-tab" onclick="window.location.href='timeline-logistique.html'">Timeline</button>
+                    <button class="nav-tab" onclick="window.location.href='couts-logistique.html'">Coûts</button>
+                    <button class="nav-tab" onclick="window.location.href='financier-logistique.html'">Financier</button>
+                    <button class="nav-tab active">ESG</button>
+                    <button class="nav-tab" onclick="window.location.href='plans-logistique.html'">Plans</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-8">
+        <div class="mb-8">
+            <h2 class="text-2xl font-bold mb-2">🌱 ESG Zone Logistique</h2>
+            <p class="text-slate-400">Environnement, Social et Gouvernance pour la zone logistique</p>
+        </div>
+
+        <!-- Indicateurs ESG -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-8">
+            <!-- Environnement -->
+            <div class="bg-slate-800 rounded-lg border border-slate-700 p-6">
+                <div class="flex items-center mb-4">
+                    <div class="w-12 h-12 bg-green-600 rounded-lg flex items-center justify-center mr-4">
+                        <span class="text-2xl">🌿</span>
+                    </div>
+                    <h3 class="text-lg font-semibold">Environnement</h3>
+                </div>
+                <div class="space-y-4">
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm text-slate-400">Espaces verts</span>
+                        <span class="font-semibold">0.35 ha (10%)</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm text-slate-400">Énergies renouvelables</span>
+                        <span class="font-semibold">2 MW</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm text-slate-400">Autonomie énergétique</span>
+                        <span class="font-semibold">10%</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm text-slate-400">Gestion eaux pluviales</span>
+                        <span class="font-semibold">900 m³</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm text-slate-400">Qualité de l'air</span>
+                        <span class="font-semibold text-yellow-400">Moyenne</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Social -->
+            <div class="bg-slate-800 rounded-lg border border-slate-700 p-6">
+                <div class="flex items-center mb-4">
+                    <div class="w-12 h-12 bg-blue-600 rounded-lg flex items-center justify-center mr-4">
+                        <span class="text-2xl">👥</span>
+                    </div>
+                    <h3 class="text-lg font-semibold">Social</h3>
+                </div>
+                <div class="space-y-4">
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm text-slate-400">Emplois créés</span>
+                        <span class="font-semibold">5 000 postes</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm text-slate-400">Formation continue</span>
+                        <span class="font-semibold">Disponible</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm text-slate-400">Sécurité</span>
+                        <span class="font-semibold text-green-400">Règlementée</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm text-slate-400">Accès transport</span>
+                        <span class="font-semibold text-green-400">Tram T1</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gouvernance -->
+            <div class="bg-slate-800 rounded-lg border border-slate-700 p-6">
+                <div class="flex items-center mb-4">
+                    <div class="w-12 h-12 bg-purple-600 rounded-lg flex items-center justify-center mr-4">
+                        <span class="text-2xl">🏛️</span>
+                    </div>
+                    <h3 class="text-lg font-semibold">Gouvernance</h3>
+                </div>
+                <div class="space-y-4">
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm text-slate-400">Certification</span>
+                        <span class="font-semibold">ISO 14001</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm text-slate-400">Conformité</span>
+                        <span class="font-semibold text-green-400">100%</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm text-slate-400">Transparence</span>
+                        <span class="font-semibold text-green-400">Élevée</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm text-slate-400">Gestion des risques</span>
+                        <span class="font-semibold text-green-400">Optimale</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm text-slate-400">Reporting</span>
+                        <span class="font-semibold text-green-400">Mensuel</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Détails Environnementaux -->
+        <div class="bg-slate-800 rounded-lg border border-slate-700 p-6 mb-8">
+            <h3 class="text-lg font-semibold mb-6">🌿 Détails Environnementaux</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-slate-700 rounded-lg p-4">
+                    <div class="flex items-center mb-3">
+                        <div class="w-8 h-8 bg-green-600 rounded-lg flex items-center justify-center mr-3">
+                            <span class="text-sm">☀️</span>
+                        </div>
+                        <h4 class="font-medium text-sm">Énergies Renouvelables</h4>
+                    </div>
+                    <div class="text-xs text-slate-400 space-y-1">
+                        <div>• 2 MW installés</div>
+                        <div>• 10% d'autonomie</div>
+                        <div>• Toitures photovoltaïques</div>
+                    </div>
+                </div>
+                
+                <div class="bg-slate-700 rounded-lg p-4">
+                    <div class="flex items-center mb-3">
+                        <div class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center mr-3">
+                            <span class="text-sm">💧</span>
+                        </div>
+                        <h4 class="font-medium text-sm">Gestion de l'Eau</h4>
+                    </div>
+                    <div class="text-xs text-slate-400 space-y-1">
+                        <div>• 900 m³ rétention</div>
+                        <div>• Bassins d'infiltration</div>
+                        <div>• Station d'épuration</div>
+                    </div>
+                </div>
+                
+                <div class="bg-slate-700 rounded-lg p-4">
+                    <div class="flex items-center mb-3">
+                        <div class="w-8 h-8 bg-green-600 rounded-lg flex items-center justify-center mr-3">
+                            <span class="text-sm">🌳</span>
+                        </div>
+                        <h4 class="font-medium text-sm">Biodiversité</h4>
+                    </div>
+                    <div class="text-xs text-slate-400 space-y-1">
+                        <div>• 0.35 ha espaces verts</div>
+                        <div>• 18 espèces végétales</div>
+                        <div>• Buffers paysagers</div>
+                    </div>
+                </div>
+                
+                <div class="bg-slate-700 rounded-lg p-4">
+                    <div class="flex items-center mb-3">
+                        <div class="w-8 h-8 bg-purple-600 rounded-lg flex items-center justify-center mr-3">
+                            <span class="text-sm">♻️</span>
+                        </div>
+                        <h4 class="font-medium text-sm">Gestion Déchets</h4>
+                    </div>
+                    <div class="text-xs text-slate-400 space-y-1">
+                        <div>• 4 tonnes/jour</div>
+                        <div>• Tri sélectif</div>
+                        <div>• Recyclage logistique</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Impact Social -->
+        <div class="bg-slate-800 rounded-lg border border-slate-700 p-6 mb-8">
+            <h3 class="text-lg font-semibold mb-6">👥 Impact Social</h3>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <div>
+                    <h4 class="font-medium mb-4">🏭 Emploi & Formation</h4>
+                    <div class="space-y-3">
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm">Emplois directs</span>
+                            <span class="font-semibold">3 400 postes</span>
+                        </div>
+                        <div class="w-full bg-slate-700 rounded-full h-2">
+                            <div class="bg-green-600 h-2 rounded-full" style="width: 85%"></div>
+                        </div>
+                        
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm">Formation continue</span>
+                            <span class="font-semibold">Disponible</span>
+                        </div>
+                        <div class="w-full bg-slate-700 rounded-full h-2">
+                            <div class="bg-blue-600 h-2 rounded-full" style="width: 90%"></div>
+                        </div>
+                        
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm">Sécurité au travail</span>
+                            <span class="font-semibold">Règlementée</span>
+                        </div>
+                        <div class="w-full bg-slate-700 rounded-full h-2">
+                            <div class="bg-purple-600 h-2 rounded-full" style="width: 95%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-medium mb-4">🚛 Logistique & Transport</h4>
+                    <div class="space-y-3">
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm">Capacité circulation</span>
+                            <span class="font-semibold">3 500 véhicules/h</span>
+                        </div>
+                        <div class="w-full bg-slate-700 rounded-full h-2">
+                            <div class="bg-green-600 h-2 rounded-full" style="width: 80%"></div>
+                        </div>
+                        
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm">Transport en commun</span>
+                            <span class="font-semibold">Tram T1</span>
+                        </div>
+                        <div class="w-full bg-slate-700 rounded-full h-2">
+                            <div class="bg-blue-600 h-2 rounded-full" style="width: 85%"></div>
+                        </div>
+                        
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm">Navettes internes</span>
+                            <span class="font-semibold">3 véhicules</span>
+                        </div>
+                        <div class="w-full bg-slate-700 rounded-full h-2">
+                            <div class="bg-purple-600 h-2 rounded-full" style="width: 60%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Gouvernance & Conformité -->
+        <div class="bg-slate-800 rounded-lg border border-slate-700 p-6 mb-8">
+            <h3 class="text-lg font-semibold mb-6">🏛️ Gouvernance & Conformité</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                <div class="bg-slate-700 rounded-lg p-4">
+                    <div class="flex items-center mb-3">
+                        <div class="w-8 h-8 bg-green-600 rounded-lg flex items-center justify-center mr-3">
+                            <span class="text-sm">📋</span>
+                        </div>
+                        <div>
+                            <h4 class="font-medium text-sm">Certifications</h4>
+                            <p class="text-xs text-slate-400">ISO 14001</p>
+                        </div>
+                    </div>
+                    <div class="text-xs text-slate-500">
+                        <div class="flex justify-between mb-1">
+                            <span>Validité</span>
+                            <span>3 ans</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Renouvellement</span>
+                            <span>2027</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-slate-700 rounded-lg p-4">
+                    <div class="flex items-center mb-3">
+                        <div class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center mr-3">
+                            <span class="text-sm">📊</span>
+                        </div>
+                        <div>
+                            <h4 class="font-medium text-sm">Reporting ESG</h4>
+                            <p class="text-xs text-slate-400">Mensuel</p>
+                        </div>
+                    </div>
+                    <div class="text-xs text-slate-500">
+                        <div class="flex justify-between mb-1">
+                            <span>Fréquence</span>
+                            <span>Mensuelle</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Transparence</span>
+                            <span>Élevée</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-slate-700 rounded-lg p-4">
+                    <div class="flex items-center mb-3">
+                        <div class="w-8 h-8 bg-purple-600 rounded-lg flex items-center justify-center mr-3">
+                            <span class="text-sm">🛡️</span>
+                        </div>
+                        <div>
+                            <h4 class="font-medium text-sm">Gestion des Risques</h4>
+                            <p class="text-xs text-slate-400">Optimale</p>
+                        </div>
+                    </div>
+                    <div class="text-xs text-slate-500">
+                        <div class="flex justify-between mb-1">
+                            <span>Évaluation</span>
+                            <span>Trimestrielle</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Niveau</span>
+                            <span>Faible</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Objectifs de Développement Durable -->
+        <div class="bg-slate-800 rounded-lg border border-slate-700 p-6">
+            <h3 class="text-lg font-semibold mb-6">🎯 Objectifs de Développement Durable (ODD)</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                <div class="bg-slate-700 rounded-lg p-4">
+                    <div class="flex items-center mb-2">
+                        <div class="w-6 h-6 bg-green-600 rounded-full flex items-center justify-center mr-2">
+                            <span class="text-xs">7</span>
+                        </div>
+                        <h4 class="font-medium text-sm">Énergie Propre</h4>
+                    </div>
+                    <p class="text-xs text-slate-400">10% d'autonomie énergétique avec 2 MW d'énergies renouvelables</p>
+                </div>
+                
+                <div class="bg-slate-700 rounded-lg p-4">
+                    <div class="flex items-center mb-2">
+                        <div class="w-6 h-6 bg-blue-600 rounded-full flex items-center justify-center mr-2">
+                            <span class="text-xs">8</span>
+                        </div>
+                        <h4 class="font-medium text-sm">Travail Décent</h4>
+                    </div>
+                    <p class="text-xs text-slate-400">3 400 emplois créés avec formation continue et sécurité au travail</p>
+                </div>
+                
+                <div class="bg-slate-700 rounded-lg p-4">
+                    <div class="flex items-center mb-2">
+                        <div class="w-6 h-6 bg-purple-600 rounded-full flex items-center justify-center mr-2">
+                            <span class="text-xs">9</span>
+                        </div>
+                        <h4 class="font-medium text-sm">Industrie & Innovation</h4>
+                    </div>
+                    <p class="text-xs text-slate-400">Infrastructure logistique moderne avec technologies intelligentes</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-800 border-t border-slate-700 mt-12">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-4">
+                    <a href="world-state-city.html" class="text-slate-400 hover:text-white transition-colors">
+                        ← Retour à World State City
+                    </a>
+                </div>
+                
+                <!-- Navigation Tabs -->
+                <div class="flex items-center space-x-1">
+                    <button class="nav-tab" onclick="window.location.href='zone-logistique.html'">Zone</button>
+                    <button class="nav-tab" onclick="window.location.href='timeline-logistique.html'">Timeline</button>
+                    <button class="nav-tab" onclick="window.location.href='couts-logistique.html'">Coûts</button>
+                    <button class="nav-tab" onclick="window.location.href='financier-logistique.html'">Financier</button>
+                    <button class="nav-tab active">ESG</button>
+                    <button class="nav-tab" onclick="window.location.href='plans-logistique.html'">Plans</button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <style>
+        .nav-tab {
+            @apply px-3 py-2 text-sm font-medium rounded-md transition-colors;
+            @apply text-slate-400 hover:text-white hover:bg-slate-700;
+        }
+        .nav-tab.active {
+            @apply text-white bg-blue-600;
+        }
+    </style>
+</body>
+</html>

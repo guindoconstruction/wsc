@@ -1,0 +1,94 @@
+STRUCTURE COMMUNE - DONNÉES PHYSIQUES PAR ZONE
+A. IDENTIFICATION ZONE 
+
+Nom de la zone : LOGISTIQUE 
+Code zone : WSC-Z25002
+Position dans la smart city : EST 
+Zones adjacentes : Au nord : Zone centrale (Polo Club, équipements culturels) - À l’ouest : Zone résidentielle  Au sud : Limite extérieure de la ville (ceinture verte, voie logistique)
+
+B. DONNÉES PHYSIQUES ZONE
+SUPERFICIE & OCCUPATION
+
+Surface totale zone : 14.7 hectares
+Surface constructible : __9.7_ hectares (65.95 % de la zone)
+Surface bâtie totale : 93,150 m²
+Coefficient d'occupation sols global : 0.63
+Nombre total d'assets : 14 Warehouse en charpente métalliques  bâtiments/équipements
+Densité de construction :  6337 m² plancher/hectare
+
+ESPACES & AMÉNAGEMENTS
+
+Espaces verts : 1.13 hectares ( 15% de la zone)
+Voirie interne : 4.255 km linéaires (14 m de large moyen)
+Places de parking : 200 places (20% couvertes)
+Espaces piétons : 3205 m² (allées, promenades, places)
+Pistes cyclables : 0 km linéaires
+Plans d'eau/bassins : 300 m² (prévue )
+
+INFRASTRUCTURES ZONE
+
+Longueur réseaux électriques : 3.85 km
+Longueur réseaux eau : 3.85 km
+Longueur réseaux assainissement : 4.25 km
+Longueur réseaux télécoms : 5.12 km
+Stations de traitement : 2 unités
+
+CIRCULATION & TRANSPORT
+
+Entrées/sorties zone : 3 accès principaux
+Capacité de circulation : 1755 véhicules/heure
+Transport en commun : Ligne Tram T1 (1 station en limite de zone) 
+Hélistation : NON [Oui/Non - nombre de places]
+Distance centre-ville :1046.546  km (___ minutes)
+
+SERVICES MUTUALISÉS
+
+Centrale énergétique : 3.05 MW installés
+Station épuration : 45 m³/jour
+Collecte déchets : 8 tonnes/jour
+Sécurité incendie : Règlementer 
+Maintenance technique : 1centres de service
+Espaces de stockage communs : 5040 m²
+
+ENVIRONNEMENT & DURABILITÉ
+
+Certification environnementale zone : ISO 14001 (visée) [Label obtenu]
+Production énergies renouvelables : 1,0.1 MW (panneaux solaires sur toitures des entrepôts) MW
+Taux d'autonomie énergétique : 33.2%
+Gestion eaux pluviales : 7 560 m³ de rétention 
+Biodiversité : espèces végétales répertoriées
+Qualité de l'air : Modérée (PM10 ≈ 35 µg/m³)
+
+SMART ZONE
+
+Capteurs IoT déployés : 30 unités
+Bornes wifi publiques : 6 points d'accès
+Éclairage intelligent : ___ 150 ralisé : [Description]
+Applications mobiles dédiées : [Liste]
+
+CAPACITÉS GLOBALES
+
+Population/utilisateurs max : 357 personnes
+Emplois zone : 357 postes de travail
+Visiteurs/jour : 102 personnes (estimation)
+Véhicules/jour : 571 passages
+Consommation électrique zone : ___ MWh/an
+Consommation eau zone : 6280 m³/an
+
+INTERFACES ZONE
+
+Connexions avec autres zones :
+2 routes principales vers la zone tertiaire et la zone résidentielle
+1 passage tramway partagé (ligne T1)
+Voies techniques connectées à la zone de services / maintenance
+Services partagés :
+Station d’épuration mutualisée
+Poste sécurité inter-zones
+Ligne de tram transversale
+Réseau électrique haute tension partagé avec les zones industrielles/tertiaires
+Flux inter-zones : ≈ 300 personnes / jour
+(employés, prestataires, livraison entre logistique et commerces)
+Transport inter-zones :Tramway (ligne T1)
+Voiries pour poids lourds interconnectées
+Pistes cyclables continues vers zone centrale
+

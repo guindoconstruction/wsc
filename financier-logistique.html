@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Financier - Zone Logistique</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-900 text-white min-h-screen">
+    <!-- Header -->
+    <header class="bg-slate-800 border-b border-slate-700">
+        <div class="container mx-auto px-4 py-6">
+            <div class="flex justify-between items-center">
+                <div>
+                    <h1 class="text-3xl font-bold text-blue-400">Zone Logistique</h1>
+                    <p class="text-slate-400 mt-2">Analyse Financière Détaillée</p>
+                </div>
+                <nav class="flex space-x-4">
+                    <a href="zone-logistique.html" class="px-4 py-2 bg-blue-600 hover:bg-blue-700 rounded-lg transition-colors">
+                        Vue d'overview
+                    </a>
+                    <a href="plans-logistique.html" class="px-4 py-2 bg-slate-700 hover:bg-slate-600 rounded-lg transition-colors">
+                        Plans
+                    </a>
+                    <a href="couts-et-timeline-logistique.html" class="px-4 py-2 bg-slate-700 hover:bg-slate-600 rounded-lg transition-colors">
+                        Coûts et Timeline
+                    </a>
+                    <a href="esg-logistique.html" class="px-4 py-2 bg-slate-700 hover:bg-slate-600 rounded-lg transition-colors">
+                        ESG
+                    </a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-8">
+        <!-- Résumé Financier -->
+        <section class="mb-12">
+            <h2 class="text-2xl font-bold mb-6 text-blue-400">💰 Résumé Financier Global</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-slate-800 p-6 rounded-lg border border-slate-700">
+                    <h3 class="text-lg font-semibold mb-2">Investissement Total</h3>
+                    <p class="text-3xl font-bold text-green-400">115 436 638 €</p>
+                    <p class="text-slate-400 text-sm">Coût total de construction</p>
+                </div>
+                <div class="bg-slate-800 p-6 rounded-lg border border-slate-700">
+                    <h3 class="text-lg font-semibold mb-2">Surface Totale</h3>
+                    <p class="text-3xl font-bold text-blue-400">93 150 m²</p>
+                    <p class="text-slate-400 text-sm">Surface bâtie totale</p>
+                </div>
+                <div class="bg-slate-800 p-6 rounded-lg border border-slate-700">
+                    <h3 class="text-lg font-semibold mb-2">Coût au m²</h3>
+                    <p class="text-3xl font-bold text-yellow-400">1 239 €/m²</p>
+                    <p class="text-slate-400 text-sm">Coût moyen par m²</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Répartition par Équipement -->
+        <section class="mb-12">
+            <h2 class="text-2xl font-bold mb-6 text-blue-400">🏭 Répartition par Équipement</h2>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <div class="bg-slate-800 p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-4 text-green-400">Entrepôt de Traitement Automatisé</h3>
+                    <div class="space-y-3">
+                        <div class="flex justify-between">
+                            <span>Coût total</span>
+                            <span class="text-green-400 font-bold">44 805 000 €</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Surface</span>
+                            <span class="text-blue-400 font-bold">15 000 m²</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Coût au m²</span>
+                            <span class="text-yellow-400 font-bold">2 987 €/m²</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>% du total</span>
+                            <span class="text-purple-400 font-bold">38.8%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-slate-800 p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-4 text-green-400">Entrepôt à Température Contrôlée</h3>
+                    <div class="space-y-3">
+                        <div class="flex justify-between">
+                            <span>Coût total</span>
+                            <span class="text-green-400 font-bold">27 346 500 €</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Surface</span>
+                            <span class="text-blue-400 font-bold">12 000 m²</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Coût au m²</span>
+                            <span class="text-yellow-400 font-bold">2 279 €/m²</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>% du total</span>
+                            <span class="text-purple-400 font-bold">23.7%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-slate-800 p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-4 text-green-400">Centre de Distribution E-commerce</h3>
+                    <div class="space-y-3">
+                        <div class="flex justify-between">
+                            <span>Coût total</span>
+                            <span class="text-green-400 font-bold">19 581 388 €</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Surface</span>
+                            <span class="text-blue-400 font-bold">18 000 m²</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Coût au m²</span>
+                            <span class="text-yellow-400 font-bold">1 088 €/m²</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>% du total</span>
+                            <span class="text-purple-400 font-bold">17.0%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-slate-800 p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-4 text-green-400">Hub de Logistique Inversée</h3>
+                    <div class="space-y-3">
+                        <div class="flex justify-between">
+                            <span>Coût total</span>
+                            <span class="text-green-400 font-bold">14 688 750 €</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Surface</span>
+                            <span class="text-blue-400 font-bold">15 000 m²</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Coût au m²</span>
+                            <span class="text-yellow-400 font-bold">979 €/m²</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>% du total</span>
+                            <span class="text-purple-400 font-bold">12.7%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-slate-800 p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-4 text-green-400">Entrepôt Polyvalent</h3>
+                    <div class="space-y-3">
+                        <div class="flex justify-between">
+                            <span>Coût total</span>
+                            <span class="text-green-400 font-bold">9 015 000 €</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Surface</span>
+                            <span class="text-blue-400 font-bold">18 150 m²</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Coût au m²</span>
+                            <span class="text-yellow-400 font-bold">497 €/m²</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>% du total</span>
+                            <span class="text-purple-400 font-bold">7.8%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Répartition par Phase -->
+        <section class="mb-12">
+            <h2 class="text-2xl font-bold mb-6 text-blue-400">📊 Répartition par Phase de Construction</h2>
+            <div class="grid grid-cols-1 md:grid-cols-5 gap-6">
+                <div class="bg-slate-800 p-6 rounded-lg text-center">
+                    <h3 class="text-lg font-semibold mb-2 text-blue-400">Phase 1</h3>
+                    <p class="text-2xl font-bold text-green-400 mb-2">15 000 000 €</p>
+                    <p class="text-slate-400 text-sm">Préparation du site</p>
+                    <p class="text-xs text-slate-500 mt-2">13.0%</p>
+                </div>
+                <div class="bg-slate-800 p-6 rounded-lg text-center">
+                    <h3 class="text-lg font-semibold mb-2 text-blue-400">Phase 2</h3>
+                    <p class="text-2xl font-bold text-green-400 mb-2">43 750 000 €</p>
+                    <p class="text-slate-400 text-sm">Structure & gros œuvre</p>
+                    <p class="text-xs text-slate-500 mt-2">37.9%</p>
+                </div>
+                <div class="bg-slate-800 p-6 rounded-lg text-center">
+                    <h3 class="text-lg font-semibold mb-2 text-blue-400">Phase 3</h3>
+                    <p class="text-2xl font-bold text-green-400 mb-2">31 250 000 €</p>
+                    <p class="text-slate-400 text-sm">Équipements techniques</p>
+                    <p class="text-xs text-slate-500 mt-2">27.1%</p>
+                </div>
+                <div class="bg-slate-800 p-6 rounded-lg text-center">
+                    <h3 class="text-lg font-semibold mb-2 text-blue-400">Phase 4</h3>
+                    <p class="text-2xl font-bold text-green-400 mb-2">19 875 000 €</p>
+                    <p class="text-slate-400 text-sm">Aménagements & finitions</p>
+                    <p class="text-xs text-slate-500 mt-2">17.2%</p>
+                </div>
+                <div class="bg-slate-800 p-6 rounded-lg text-center">
+                    <h3 class="text-lg font-semibold mb-2 text-blue-400">Phase 5</h3>
+                    <p class="text-2xl font-bold text-green-400 mb-2">3 297 750 €</p>
+                    <p class="text-slate-400 text-sm">Mise en service</p>
+                    <p class="text-xs text-slate-500 mt-2">2.9%</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Métriques Clés -->
+        <section class="mb-12">
+            <h2 class="text-2xl font-bold mb-6 text-blue-400">📈 Métriques Clés</h2>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                <div class="bg-slate-800 p-6 rounded-lg text-center">
+                    <div class="text-3xl font-bold text-blue-400 mb-2">5</div>
+                    <div class="text-slate-400">Équipements Principaux</div>
+                </div>
+                <div class="bg-slate-800 p-6 rounded-lg text-center">
+                    <div class="text-3xl font-bold text-green-400 mb-2">93 150</div>
+                    <div class="text-slate-400">m² Surface Totale</div>
+                </div>
+                <div class="bg-slate-800 p-6 rounded-lg text-center">
+                    <div class="text-3xl font-bold text-yellow-400 mb-2">15</div>
+                    <div class="text-slate-400">Mois Durée Max</div>
+                </div>
+                <div class="bg-slate-800 p-6 rounded-lg text-center">
+                    <div class="text-3xl font-bold text-red-400 mb-2">115.4M</div>
+                    <div class="text-slate-400">€ Investissement Total</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Analyse de Rentabilité -->
+        <section class="mb-12">
+            <h2 class="text-2xl font-bold mb-6 text-blue-400">💹 Analyse de Rentabilité</h2>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <div class="bg-slate-800 p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-4 text-green-400">Revenus Annuels Estimés</h3>
+                    <div class="space-y-3">
+                        <div class="flex justify-between">
+                            <span>Loyers entrepôts</span>
+                            <span class="text-green-400 font-bold">18 000 000 €/an</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Services logistiques</span>
+                            <span class="text-green-400 font-bold">12 000 000 €/an</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Services e-commerce</span>
+                            <span class="text-green-400 font-bold">8 000 000 €/an</span>
+                        </div>
+                        <div class="flex justify-between border-t border-slate-600 pt-2">
+                            <span class="font-bold">Total revenus</span>
+                            <span class="text-green-400 font-bold text-lg">38 000 000 €/an</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-slate-800 p-6 rounded-lg">
+                    <h3 class="text-xl font-semibold mb-4 text-green-400">Indicateurs de Performance</h3>
+                    <div class="space-y-3">
+                        <div class="flex justify-between">
+                            <span>ROI annuel</span>
+                            <span class="text-green-400 font-bold">32.9%</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Période de retour</span>
+                            <span class="text-blue-400 font-bold">3.0 ans</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Marge opérationnelle</span>
+                            <span class="text-yellow-400 font-bold">65%</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Valeur locative</span>
+                            <span class="text-purple-400 font-bold">408 €/m²/an</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-800 border-t border-slate-700 mt-12">
+        <div class="container mx-auto px-4 py-6">
+            <div class="flex justify-between items-center">
+                <div>
+                    <p class="text-slate-400">&copy; 2024 Zone Logistique - Analyse Financière</p>
+                </div>
+                <nav class="flex space-x-4">
+                    <a href="zone-logistique.html" class="text-slate-400 hover:text-white transition-colors">
+                        Retour à la zone
+                    </a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

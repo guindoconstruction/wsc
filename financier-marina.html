@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Financier - Zone Marina | World State City</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-900 text-white min-h-screen">
+    <header class="bg-slate-800 border-b border-slate-700">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-4">
+                    <a href="world-state-city.html" class="text-slate-400 hover:text-white transition-colors">← Retour à World State City</a>
+                    <div class="w-px h-6 bg-slate-600"></div>
+                    <h1 class="text-xl font-semibold">Zone Marina</h1>
+                </div>
+                <div class="flex items-center space-x-1">
+                    <a href="zone-marina.html" class="nav-tab">Zone</a>
+                    <a href="timeline-marina.html" class="nav-tab">Timeline</a>
+                    <a href="couts-marina.html" class="nav-tab">Coûts</a>
+                    <a href="financier-marina.html" class="nav-tab active">Financier</a>
+                    <a href="esg-marina.html" class="nav-tab">ESG</a>
+                    <a href="plans-marina.html" class="nav-tab">Plans</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-8">
+        <div class="mb-8">
+            <h2 class="text-2xl font-bold mb-2">📊 Financier Zone Marina</h2>
+            <p class="text-slate-400">Analyse financière et projections pour la zone lacustre</p>
+        </div>
+
+        <!-- KPIs Principaux -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+            <div class="bg-slate-800 rounded-lg border border-slate-700 p-6">
+                <div class="flex items-center justify-between mb-4">
+                    <div class="w-12 h-12 bg-blue-600 rounded-lg flex items-center justify-center">
+                        <span class="text-2xl">💰</span>
+                    </div>
+                    <span class="text-green-400 text-sm font-medium">+12.5%</span>
+                </div>
+                <h3 class="text-lg font-semibold mb-2">CA Annuel</h3>
+                <p class="text-3xl font-bold text-blue-400">8.2 M €</p>
+                <p class="text-sm text-slate-400 mt-2">Chiffre d'affaires projeté</p>
+            </div>
+
+            <div class="bg-slate-800 rounded-lg border border-slate-700 p-6">
+                <div class="flex items-center justify-between mb-4">
+                    <div class="w-12 h-12 bg-green-600 rounded-lg flex items-center justify-center">
+                        <span class="text-2xl">📈</span>
+                    </div>
+                    <span class="text-green-400 text-sm font-medium">+8.3%</span>
+                </div>
+                <h3 class="text-lg font-semibold mb-2">EBITDA</h3>
+                <p class="text-3xl font-bold text-green-400">2.1 M €</p>
+                <p class="text-sm text-slate-400 mt-2">Marge opérationnelle</p>
+            </div>
+
+            <div class="bg-slate-800 rounded-lg border border-slate-700 p-6">
+                <div class="flex items-center justify-between mb-4">
+                    <div class="w-12 h-12 bg-purple-600 rounded-lg flex items-center justify-center">
+                        <span class="text-2xl">🎯</span>
+                    </div>
+                    <span class="text-green-400 text-sm font-medium">+15.2%</span>
+                </div>
+                <h3 class="text-lg font-semibold mb-2">ROI</h3>
+                <p class="text-3xl font-bold text-purple-400">18.5%</p>
+                <p class="text-sm text-slate-400 mt-2">Retour sur investissement</p>
+            </div>
+
+            <div class="bg-slate-800 rounded-lg border border-slate-700 p-6">
+                <div class="flex items-center justify-between mb-4">
+                    <div class="w-12 h-12 bg-orange-600 rounded-lg flex items-center justify-center">
+                        <span class="text-2xl">⏱️</span>
+                    </div>
+                    <span class="text-green-400 text-sm font-medium">+6.8%</span>
+                </div>
+                <h3 class="text-lg font-semibold mb-2">Payback</h3>
+                <p class="text-3xl font-bold text-orange-400">5.4 ans</p>
+                <p class="text-sm text-slate-400 mt-2">Délai de retour</p>
+            </div>
+        </div>
+
+        <!-- Analyse des Revenus -->
+        <div class="bg-slate-800 rounded-lg border border-slate-700 p-6 mb-8">
+            <h3 class="text-lg font-semibold mb-6">🌊 Répartition des Revenus</h3>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                <div class="space-y-4">
+                    <div class="flex justify-between items-center">
+                        <span class="text-slate-300">🛎️ Hôtellerie</span>
+                        <span class="font-semibold">4.1 M €</span>
+                    </div>
+                    <div class="w-full bg-slate-700 rounded-full h-3">
+                        <div class="bg-blue-500 h-3 rounded-full" style="width: 50%"></div>
+                    </div>
+                    
+                    <div class="flex justify-between items-center">
+                        <span class="text-slate-300">🎡 Loisirs</span>
+                        <span class="font-semibold">2.5 M €</span>
+                    </div>
+                    <div class="w-full bg-slate-700 rounded-full h-3">
+                        <div class="bg-green-500 h-3 rounded-full" style="width: 30.5%"></div>
+                    </div>
+                    
+                    <div class="flex justify-between items-center">
+                        <span class="text-slate-300">🍽️ Restauration</span>
+                        <span class="font-semibold">1.2 M €</span>
+                    </div>
+                    <div class="w-full bg-slate-700 rounded-full h-3">
+                        <div class="bg-purple-500 h-3 rounded-full" style="width: 14.6%"></div>
+                    </div>
+                </div>
+                
+                <div class="space-y-4">
+                    <div class="flex justify-between items-center">
+                        <span class="text-slate-300">🅿️ Parking</span>
+                        <span class="font-semibold">0.3 M €</span>
+                    </div>
+                    <div class="w-full bg-slate-700 rounded-full h-3">
+                        <div class="bg-orange-500 h-3 rounded-full" style="width: 3.7%"></div>
+                    </div>
+                    
+                    <div class="flex justify-between items-center">
+                        <span class="text-slate-300">🛍️ Boutiques</span>
+                        <span class="font-semibold">0.1 M €</span>
+                    </div>
+                    <div class="w-full bg-slate-700 rounded-full h-3">
+                        <div class="bg-red-500 h-3 rounded-full" style="width: 1.2%"></div>
+                    </div>
+                </div>
+                
+                <div class="bg-slate-700 rounded-lg p-4">
+                    <h4 class="font-semibold mb-3">📊 Métriques Clés</h4>
+                    <div class="space-y-2 text-sm">
+                        <div class="flex justify-between">
+                            <span class="text-slate-400">Taux d'occupation</span>
+                            <span class="font-semibold">78%</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-slate-400">Prix moyen/nuit</span>
+                            <span class="font-semibold">180 €</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-slate-400">Dépense moyenne/visiteur</span>
+                            <span class="font-semibold">65 €</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-slate-400">Visiteurs/an</span>
+                            <span class="font-semibold">1.1 M</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Projections Financières -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-8">
+            <div class="bg-slate-800 rounded-lg border border-slate-700 p-6">
+                <h3 class="text-lg font-semibold mb-4">📈 Projections 5 Ans</h3>
+                <div class="space-y-4">
+                    <div class="flex justify-between items-center">
+                        <span class="text-slate-400">Année 1</span>
+                        <span class="font-semibold">8.2 M €</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-slate-400">Année 2</span>
+                        <span class="font-semibold">9.1 M €</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-slate-400">Année 3</span>
+                        <span class="font-semibold">10.2 M €</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-slate-400">Année 4</span>
+                        <span class="font-semibold">11.4 M €</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-slate-400">Année 5</span>
+                        <span class="font-semibold">12.8 M €</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-slate-800 rounded-lg border border-slate-700 p-6">
+                <h3 class="text-lg font-semibold mb-4">💼 Structure des Coûts</h3>
+                <div class="space-y-4">
+                    <div class="flex justify-between items-center">
+                        <span class="text-slate-400">Personnel</span>
+                        <span class="font-semibold">2.8 M €</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-slate-400">Énergie & Maintenance</span>
+                        <span class="font-semibold">1.5 M €</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-slate-400">Marketing</span>
+                        <span class="font-semibold">0.8 M €</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-slate-400">Administration</span>
+                        <span class="font-semibold">0.6 M €</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-slate-400">Autres</span>
+                        <span class="font-semibold">0.4 M €</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Indicateurs de Performance -->
+        <div class="bg-slate-800 rounded-lg border border-slate-700 p-6">
+            <h3 class="text-lg font-semibold mb-6">🎯 Indicateurs de Performance</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-3">
+                        <span class="text-2xl">⭐</span>
+                    </div>
+                    <h4 class="font-semibold mb-1">Satisfaction Client</h4>
+                    <p class="text-2xl font-bold text-blue-400">4.6/5</p>
+                    <p class="text-sm text-slate-400">Note moyenne</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-green-600 rounded-full flex items-center justify-center mx-auto mb-3">
+                        <span class="text-2xl">🔄</span>
+                    </div>
+                    <h4 class="font-semibold mb-1">Taux de Retour</h4>
+                    <p class="text-2xl font-bold text-green-400">72%</p>
+                    <p class="text-sm text-slate-400">Clients fidèles</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-purple-600 rounded-full flex items-center justify-center mx-auto mb-3">
+                        <span class="text-2xl">📱</span>
+                    </div>
+                    <h4 class="font-semibold mb-1">Réservations Digitales</h4>
+                    <p class="text-2xl font-bold text-purple-400">85%</p>
+                    <p class="text-sm text-slate-400">Via plateformes</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-orange-600 rounded-full flex items-center justify-center mx-auto mb-3">
+                        <span class="text-2xl">🌍</span>
+                    </div>
+                    <h4 class="font-semibold mb-1">Clients Internationaux</h4>
+                    <p class="text-2xl font-bold text-orange-400">45%</p>
+                    <p class="text-sm text-slate-400">Touristes étrangers</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <style>
+        .nav-tab {
+            padding: 8px 16px;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: 500;
+            transition: all 0.2s;
+            border: none;
+            background: transparent;
+            color: #64748b;
+            cursor: pointer;
+            text-decoration: none;
+        }
+        
+        .nav-tab.active {
+            background-color: #1e40af;
+            color: #ffffff;
+        }
+        
+        .nav-tab:hover:not(.active) {
+            background-color: #1e293b;
+            color: #94a3b8;
+        }
+    </style>
+</body>
+</html>

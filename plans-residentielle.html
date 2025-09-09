@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plans - Zone Résidentielle | World State City</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="site-background.css">
+    <script src="auth.js"></script>
+</head>
+<body class="bg-slate-900 text-white min-h-screen site-bg">
+    <!-- Header -->
+    <header class="bg-slate-800 border-b border-slate-700">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-4">
+                    <a href="world-state-city.html" class="text-slate-400 hover:text-white transition-colors">
+                        ← Retour à World State City
+                    </a>
+                    <div class="w-px h-6 bg-slate-600"></div>
+                    <h1 class="text-xl font-semibold">Zone Résidentielle</h1>
+                </div>
+                
+                <!-- Navigation Tabs -->
+                <div class="flex items-center space-x-1">
+                    <button class="nav-tab" onclick="window.location.href='zone-residentielle.html'">Zone</button>
+                     <button class="nav-tab" onclick="window.location.href='timeline-residentielle.html'">Timeline</button>
+                    <button class="nav-tab" onclick="window.location.href='couts-residentielle.html'">Coûts</button>
+                    <button class="nav-tab" onclick="window.location.href='financier-residentielle.html'">Financier</button>
+                    <button class="nav-tab" onclick="window.location.href='esg-residentielle.html'">ESG</button>
+                    <button class="nav-tab active">Plans</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-8">
+        <div class="mb-8">
+            <h2 class="text-2xl font-bold mb-2">📋 Plans Zone Résidentielle</h2>
+            <p class="text-slate-400">Plans et documents techniques pour le développement de la zone résidentielle</p>
+        </div>
+
+                 
+
+         <!-- Plan de la Zone Résidentielle -->
+         <div class="bg-slate-800 rounded-lg border border-slate-700 p-6 mb-8">
+             <h3 class="text-lg font-semibold mb-6">🗺️ Plan de la Zone Résidentielle</h3>
+             <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                 <div>
+                     <div class="bg-slate-700 rounded-lg p-4 mb-4">
+                         <div class="aspect-video bg-slate-600 rounded-lg flex items-center justify-center overflow-hidden relative" onclick="event.stopPropagation();">
+                             <img src="zone/01 Residentielle/Vue Aérienne Générale.png" alt="Plan Zone Résidentielle" class="w-full h-full object-cover rounded-lg hover:scale-105 transition-transform duration-300 cursor-pointer" onclick="openZoneZoomModal(); event.stopPropagation();">
+                          
+                             <div class="absolute inset-0 bg-black bg-opacity-0 hover:bg-opacity-20 transition-all duration-300 flex items-center justify-center pointer-events-none">
+                                 <div class="text-white opacity-0 hover:opacity-100 transition-opacity duration-300">
+                                     <div class="text-2xl mb-2">🔍</div>
+                                     <p class="text-sm">Cliquez pour zoomer</p>
+                                 </div>
+                             </div>
+                         </div>
+                     </div>
+                     <div class="space-y-2 text-sm">
+                         <div class="flex justify-between">
+                             <span class="text-slate-400">Villas individuelles</span>
+                             <span>201 unités</span>
+                         </div>
+                         <div class="flex justify-between">
+                             <span class="text-slate-400">Tours d'appartements</span>
+                             <span>4 tours</span>
+                         </div>
+                         <div class="flex justify-between">
+                             <span class="text-slate-400">Complexes résidentiels</span>
+                             <span>5 buildings</span>
+                         </div>
+                         <div class="flex justify-between">
+                             <span class="text-slate-400">Équipements publics</span>
+                             <span>3 structures</span>
+                         </div>
+                     </div>
+                 </div>
+                 <div>
+                     <h4 class="font-medium mb-3">🏗️ Répartition Spatiale</h4>
+                     <div class="space-y-3">
+                         <div class="flex items-center justify-between">
+                             <span class="text-sm">Villas Premium</span>
+                             <span class="font-semibold">Zone Nord-Ouest</span>
+                         </div>
+                         <div class="w-full bg-slate-700 rounded-full h-2">
+                             <div class="bg-blue-600 h-2 rounded-full" style="width: 35%"></div>
+                         </div>
+                         
+                         <div class="flex items-center justify-between">
+                             <span class="text-sm">Tours Résidentielles</span>
+                             <span class="font-semibold">Zone Centre-Est</span>
+                         </div>
+                         <div class="w-full bg-slate-700 rounded-full h-2">
+                             <div class="bg-green-600 h-2 rounded-full" style="width: 25%"></div>
+                         </div>
+                         
+                         <div class="flex items-center justify-between">
+                             <span class="text-sm">Complexes Mixtes</span>
+                             <span class="font-semibold">Zone Sud</span>
+                         </div>
+                         <div class="w-full bg-slate-700 rounded-full h-2">
+                             <div class="bg-purple-600 h-2 rounded-full" style="width: 20%"></div>
+                         </div>
+                         
+                         <div class="flex items-center justify-between">
+                             <span class="text-sm">Espaces Verts</span>
+                             <span class="font-semibold">Répartis</span>
+                         </div>
+                         <div class="w-full bg-slate-700 rounded-full h-2">
+                             <div class="bg-orange-600 h-2 rounded-full" style="width: 20%"></div>
+                         </div>
+                     </div>
+                     
+                     <div class="mt-4 pt-4 border-t border-slate-700">
+                         <h5 class="font-medium mb-2">🎯 Points Clés</h5>
+                         <div class="text-xs space-y-1 text-slate-400">
+                             <div>• 201 villas individuelles avec jardins privés</div>
+                             <div>• 4 tours d'appartements (15-20 étages)</div>
+                             <div>• 5 complexes résidentiels mixtes</div>
+                             <div>• École, poste de police, lieux de culte</div>
+                             <div>• 6.75 ha d'espaces verts publics</div>
+                         </div>
+                     </div>
+                 </div>
+             </div>
+         </div>
+
+                   <!-- Images 3D de la zone -->
+          <div class="bg-slate-800 rounded-lg border border-slate-700 p-6 mb-8">
+              <h3 class="text-lg font-semibold mb-6">🎨 Images 3D de la Zone</h3>
+              <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                  <div class="bg-slate-700 rounded-lg p-4">
+                      <div class="aspect-video bg-slate-600 rounded-lg flex items-center justify-center mb-3 overflow-hidden">
+                          <img src="zone/01 Residentielle/Vue Aérienne Générale.png" alt="Vue Aérienne Générale" class="w-full h-full object-cover rounded-lg hover:scale-105 transition-transform duration-300 cursor-pointer" onclick="openImageModal('zone/01 Residentielle/Vue Aérienne Générale.png', 'Vue Aérienne Générale'); event.stopPropagation();">
+                      </div>
+                      <h4 class="font-medium text-sm mb-1">Vue Aérienne Générale</h4>
+                      <p class="text-xs text-slate-400">Perspective 3D de l'ensemble de la zone résidentielle</p>
+                  </div>
+                  
+                  <div class="bg-slate-700 rounded-lg p-4">
+                      <div class="aspect-video bg-slate-600 rounded-lg flex items-center justify-center mb-3 overflow-hidden">
+                          <img src="zone/01 Residentielle/Quartier des Villas.png" alt="Quartier des Villas" class="w-full h-full object-cover rounded-lg hover:scale-105 transition-transform duration-300 cursor-pointer" onclick="openImageModal('zone/01 Residentielle/Quartier des Villas.png', 'Quartier des Villas'); event.stopPropagation();">
+                      </div>
+                      <h4 class="font-medium text-sm mb-1">Quartier des Villas</h4>
+                      <p class="text-xs text-slate-400">Rendu 3D du quartier résidentiel avec villas individuelles</p>
+                  </div>
+                  
+                  <div class="bg-slate-700 rounded-lg p-4">
+                      <div class="aspect-video bg-slate-600 rounded-lg flex items-center justify-center mb-3 overflow-hidden">
+                          <img src="zone/01 Residentielle/Tours Résidentielles.png" alt="Tours Résidentielles" class="w-full h-full object-cover rounded-lg hover:scale-105 transition-transform duration-300 cursor-pointer" onclick="openImageModal('zone/01 Residentielle/Tours Résidentielles.png', 'Tours Résidentielles'); event.stopPropagation();">
+                      </div>
+                      <h4 class="font-medium text-sm mb-1">Tours Résidentielles</h4>
+                      <p class="text-xs text-slate-400">Visualisation 3D des 4 tours d'appartements</p>
+                  </div>
+                  
+                  <div class="bg-slate-700 rounded-lg p-4">
+                      <div class="aspect-video bg-slate-600 rounded-lg flex items-center justify-center mb-3 overflow-hidden">
+                          <img src="zone/01 Residentielle/Espaces Verts.png" alt="Espaces Verts" class="w-full h-full object-cover rounded-lg hover:scale-105 transition-transform duration-300 cursor-pointer" onclick="openImageModal('zone/01 Residentielle/Espaces Verts.png', 'Espaces Verts'); event.stopPropagation();">
+                      </div>
+                      <h4 class="font-medium text-sm mb-1">Espaces Verts</h4>
+                      <p class="text-xs text-slate-400">Rendu des parcs et jardins publics (6.75 ha)</p>
+                  </div>
+                  
+                  <div class="bg-slate-700 rounded-lg p-4">
+                      <div class="aspect-video bg-slate-600 rounded-lg flex items-center justify-center mb-3 overflow-hidden">
+                          <img src="zone/01 Residentielle/station-tramway-s1.png" alt="Station Tramway S1" class="w-full h-full object-cover rounded-lg hover:scale-105 transition-transform duration-300 cursor-pointer" onclick="openImageModal('zone/01 Residentielle/station-tramway-s1.png', 'Station Tramway S1'); event.stopPropagation();">
+                      </div>
+                      <h4 class="font-medium text-sm mb-1">Station Tramway S1</h4>
+                      <p class="text-xs text-slate-400">Intégration de la station de transport en commun</p>
+                  </div>
+                  
+                  <div class="bg-slate-700 rounded-lg p-4">
+                      <div class="aspect-video bg-slate-600 rounded-lg flex items-center justify-center mb-3 overflow-hidden">
+                          <img src="zone/01 Residentielle/Équipements Publics.png" alt="Équipements Publics" class="w-full h-full object-cover rounded-lg hover:scale-105 transition-transform duration-300 cursor-pointer" onclick="openImageModal('zone/01 Residentielle/Équipements Publics.png', 'Équipements Publics'); event.stopPropagation();">
+                      </div>
+                      <h4 class="font-medium text-sm mb-1">Équipements Publics</h4>
+                      <p class="text-xs text-slate-400">École, poste de police et lieux de culte</p>
+                  </div>
+              </div>
+          </div>
+
+         
+
+        <!-- Plans Techniques -->
+        <div class="bg-slate-800 rounded-lg border border-slate-700 p-6 mb-8">
+            <h3 class="text-lg font-semibold mb-6">🔧 Plans Techniques</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-slate-700 rounded-lg p-4">
+                    <div class="w-12 h-12 bg-blue-600 rounded-lg flex items-center justify-center mb-3">
+                        <span class="text-xl">⚡</span>
+                    </div>
+                    <h4 class="font-medium mb-2">Réseaux Électriques</h4>
+                    <p class="text-sm text-slate-400 mb-3">7.89 km de réseaux</p>
+                    <div class="text-xs text-slate-500">
+                        <div class="flex justify-between mb-1">
+                            <span>Postes de transformation</span>
+                            <span>6 unités</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Centrale énergétique</span>
+                            <span>7.89 MW</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-slate-700 rounded-lg p-4">
+                    <div class="w-12 h-12 bg-green-600 rounded-lg flex items-center justify-center mb-3">
+                        <span class="text-xl">💧</span>
+                    </div>
+                    <h4 class="font-medium mb-2">Réseaux Eau</h4>
+                    <p class="text-sm text-slate-400 mb-3">6.89 km de réseaux</p>
+                    <div class="text-xs text-slate-500">
+                        <div class="flex justify-between mb-1">
+                            <span>Consommation</span>
+                            <span>2.2 M m³/an</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Stations traitement</span>
+                            <span>2 unités</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-slate-700 rounded-lg p-4">
+                    <div class="w-12 h-12 bg-purple-600 rounded-lg flex items-center justify-center mb-3">
+                        <span class="text-xl">📡</span>
+                    </div>
+                    <h4 class="font-medium mb-2">Télécommunications</h4>
+                    <p class="text-sm text-slate-400 mb-3">10.25 km de réseaux</p>
+                    <div class="text-xs text-slate-500">
+                        <div class="flex justify-between mb-1">
+                            <span>Fibre optique</span>
+                            <span>100%</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Points WiFi</span>
+                            <span>14 unités</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-slate-700 rounded-lg p-4">
+                    <div class="w-12 h-12 bg-orange-600 rounded-lg flex items-center justify-center mb-3">
+                        <span class="text-xl">🚗</span>
+                    </div>
+                    <h4 class="font-medium mb-2">Voirie & Circulation</h4>
+                    <p class="text-sm text-slate-400 mb-3">6.2 km de voirie</p>
+                    <div class="text-xs text-slate-500">
+                        <div class="flex justify-between mb-1">
+                            <span>Parking</span>
+                            <span>1009 places</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Pistes cyclables</span>
+                            <span>1.95 km</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Plans Paysagers -->
+        <div class="bg-slate-800 rounded-lg border border-slate-700 p-6 mb-8">
+            <h3 class="text-lg font-semibold mb-6">🌱 Plans Paysagers</h3>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <div>
+                    <h4 class="font-medium mb-4">🌳 Espaces Verts (6.75 hectares)</h4>
+                    <div class="space-y-3">
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm">Parcs publics</span>
+                            <span class="font-semibold">3.2 ha</span>
+                        </div>
+                        <div class="w-full bg-slate-700 rounded-full h-2">
+                            <div class="bg-green-600 h-2 rounded-full" style="width: 47%"></div>
+                        </div>
+                        
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm">Jardins privés</span>
+                            <span class="font-semibold">2.1 ha</span>
+                        </div>
+                        <div class="w-full bg-slate-700 rounded-full h-2">
+                            <div class="bg-blue-600 h-2 rounded-full" style="width: 31%"></div>
+                        </div>
+                        
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm">Espaces piétons</span>
+                            <span class="font-semibold">1.45 ha</span>
+                        </div>
+                        <div class="w-full bg-slate-700 rounded-full h-2">
+                            <div class="bg-purple-600 h-2 rounded-full" style="width: 22%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-medium mb-4">💧 Gestion des Eaux</h4>
+                    <div class="space-y-3">
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm">Plans d'eau</span>
+                            <span class="font-semibold">2,770 m²</span>
+                        </div>
+                        <div class="w-full bg-slate-700 rounded-full h-2">
+                            <div class="bg-blue-600 h-2 rounded-full" style="width: 60%"></div>
+                        </div>
+                        
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm">Bassins de rétention</span>
+                            <span class="font-semibold">4,500 m³</span>
+                        </div>
+                        <div class="w-full bg-slate-700 rounded-full h-2">
+                            <div class="bg-green-600 h-2 rounded-full" style="width: 75%"></div>
+                        </div>
+                        
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm">Système d'irrigation</span>
+                            <span class="font-semibold">100% automatique</span>
+                        </div>
+                        <div class="w-full bg-slate-700 rounded-full h-2">
+                            <div class="bg-purple-600 h-2 rounded-full" style="width: 100%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Documents Administratifs -->
+        <div class="bg-slate-800 rounded-lg border border-slate-700 p-6 mb-8">
+            <h3 class="text-lg font-semibold mb-6">📄 Documents Administratifs</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                <div class="bg-slate-700 rounded-lg p-4">
+                    <div class="flex items-center mb-3">
+                        <div class="w-8 h-8 bg-red-600 rounded-lg flex items-center justify-center mr-3">
+                            <span class="text-sm">📋</span>
+                        </div>
+                        <div>
+                            <h4 class="font-medium text-sm">Permis de Construire</h4>
+                            <p class="text-xs text-slate-400">Validé - 2024</p>
+                        </div>
+                    </div>
+                    <div class="text-xs text-slate-500">
+                        <div class="flex justify-between mb-1">
+                            <span>Numéro</span>
+                            <span>PC-2024-001</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Date</span>
+                            <span>15/03/2024</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-slate-700 rounded-lg p-4">
+                    <div class="flex items-center mb-3">
+                        <div class="w-8 h-8 bg-green-600 rounded-lg flex items-center justify-center mr-3">
+                            <span class="text-sm">🌍</span>
+                        </div>
+                        <div>
+                            <h4 class="font-medium text-sm">Étude d'Impact</h4>
+                            <p class="text-xs text-slate-400">Approuvée - 2023</p>
+                        </div>
+                    </div>
+                    <div class="text-xs text-slate-500">
+                        <div class="flex justify-between mb-1">
+                            <span>Référence</span>
+                            <span>EI-2023-058</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Validité</span>
+                            <span>5 ans</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-slate-700 rounded-lg p-4">
+                    <div class="flex items-center mb-3">
+                        <div class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center mr-3">
+                            <span class="text-sm">🏗️</span>
+                        </div>
+                        <div>
+                            <h4 class="font-medium text-sm">Cahier des Charges</h4>
+                            <p class="text-xs text-slate-400">Version 2.1 - 2024</p>
+                        </div>
+                    </div>
+                    <div class="text-xs text-slate-500">
+                        <div class="flex justify-between mb-1">
+                            <span>Pages</span>
+                            <span>156</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Dernière MAJ</span>
+                            <span>01/04/2024</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Centre de Téléchargement -->
+        <div class="bg-slate-800 rounded-lg border border-slate-700 p-6">
+            <h3 class="text-lg font-semibold mb-6">⬇️ Centre de Téléchargement</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+                <button class="bg-slate-700 rounded-lg p-4 hover:bg-slate-600 transition-colors text-left">
+                    <div class="flex items-center mb-2">
+                        <div class="w-8 h-8 bg-red-600 rounded-lg flex items-center justify-center mr-3">
+                            <span class="text-sm">📄</span>
+                        </div>
+                        <span class="font-medium text-sm">Plan Masse PDF</span>
+                    </div>
+                    <p class="text-xs text-slate-400">Plan masse général haute résolution</p>
+                    <p class="text-xs text-slate-500 mt-2">15.2 MB</p>
+                </button>
+                
+                <button class="bg-slate-700 rounded-lg p-4 hover:bg-slate-600 transition-colors text-left">
+                    <div class="flex items-center mb-2">
+                        <div class="w-8 h-8 bg-green-600 rounded-lg flex items-center justify-center mr-3">
+                            <span class="text-sm">📋</span>
+                        </div>
+                        <span class="font-medium text-sm">Cahier des Charges</span>
+                    </div>
+                    <p class="text-xs text-slate-400">Spécifications techniques complètes</p>
+                    <p class="text-xs text-slate-500 mt-2">8.7 MB</p>
+                </button>
+                
+                <button class="bg-slate-700 rounded-lg p-4 hover:bg-slate-600 transition-colors text-left">
+                    <div class="flex items-center mb-2">
+                        <div class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center mr-3">
+                            <span class="text-sm">🌍</span>
+                        </div>
+                        <span class="font-medium text-sm">Étude d'Impact</span>
+                    </div>
+                    <p class="text-xs text-slate-400">Évaluation environnementale</p>
+                    <p class="text-xs text-slate-500 mt-2">12.3 MB</p>
+                </button>
+                
+                <button class="bg-slate-700 rounded-lg p-4 hover:bg-slate-600 transition-colors text-left">
+                    <div class="flex items-center mb-2">
+                        <div class="w-8 h-8 bg-purple-600 rounded-lg flex items-center justify-center mr-3">
+                            <span class="text-sm">📊</span>
+                        </div>
+                        <span class="font-medium text-sm">Rapport Financier</span>
+                    </div>
+                    <p class="text-xs text-slate-400">Analyse économique détaillée</p>
+                    <p class="text-xs text-slate-500 mt-2">6.8 MB</p>
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-800 border-t border-slate-700 mt-12">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-4">
+                    <a href="world-state-city.html" class="text-slate-400 hover:text-white transition-colors">
+                        ← Retour à World State City
+                    </a>
+                </div>
+                
+                <!-- Navigation Tabs -->
+                <div class="flex items-center space-x-1">
+                    <button class="nav-tab" onclick="window.location.href='zone-residentielle.html'">Zone</button>
+                    <button class="nav-tab" onclick="window.location.href='timeline-residentielle.html'">Timeline</button>
+                    <button class="nav-tab" onclick="window.location.href='couts-residentielle.html'">Coûts</button>
+                    <button class="nav-tab" onclick="window.location.href='financier-residentielle.html'">Financier</button>
+                    <button class="nav-tab" onclick="window.location.href='esg-residentielle.html'">ESG</button>
+                    <button class="nav-tab active">Plans</button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+         
+
+     <!-- Modal de Zoom pour la Zone Résidentielle -->
+     <div id="zoneZoomModal" class="fixed inset-0 bg-black bg-opacity-90 z-50 hidden flex items-center justify-center p-4">
+         <div class="relative w-full h-full flex items-center justify-center">
+             <!-- Bouton Fermer -->
+             <button onclick="closeZoneZoomModal()" class="absolute top-4 right-4 text-white text-2xl hover:text-gray-300 z-10">
+                 ✕
+             </button>
+             
+             <!-- Contrôles de Zoom -->
+             <div class="absolute top-4 left-4 flex space-x-2 z-10">
+                 <button onclick="zoneZoomIn()" class="bg-slate-800 text-white px-3 py-2 rounded-lg hover:bg-slate-700">
+                     🔍+
+                 </button>
+                 <button onclick="zoneZoomOut()" class="bg-slate-800 text-white px-3 py-2 rounded-lg hover:bg-slate-700">
+                     🔍-
+                 </button>
+                 <button onclick="zoneResetZoom()" class="bg-slate-800 text-white px-3 py-2 rounded-lg hover:bg-slate-700">
+                     🔄 Reset
+                 </button>
+             </div>
+             
+             <!-- Titre de la Zone -->
+             <div class="absolute top-20 left-4 bg-blue-600 text-white px-3 py-2 rounded-lg z-10">
+                 🏠 Zone Résidentielle - Plan Détaillé
+             </div>
+             
+             <!-- Image avec Zoom -->
+             <div id="zoneZoomContainer" class="relative overflow-hidden rounded-lg max-w-full max-h-full">
+                 <img id="zoneZoomImage" src="zone/01 Residentielle/plan residentiel.jpg" alt="Plan Zone Résidentielle" 
+                      class="max-w-none transition-transform duration-300 cursor-move" 
+                      style="transform: scale(1); transform-origin: center;">
+             </div>
+         </div>
+     </div>
+
+     <!-- Modal générique pour les images 3D -->
+     <div id="imageModal" class="fixed inset-0 bg-black bg-opacity-90 z-50 hidden flex items-center justify-center p-4">
+         <div class="relative w-full h-full flex items-center justify-center">
+             <!-- Bouton Fermer -->
+             <button onclick="closeImageModal()" class="absolute top-4 right-4 text-white text-2xl hover:text-gray-300 z-10">
+                 ✕
+             </button>
+             
+             <!-- Contrôles de Zoom -->
+             <div class="absolute top-4 left-4 flex space-x-2 z-10">
+                 <button onclick="imageZoomIn()" class="bg-slate-800 text-white px-3 py-2 rounded-lg hover:bg-slate-700">
+                     🔍+
+                 </button>
+                 <button onclick="imageZoomOut()" class="bg-slate-800 text-white px-3 py-2 rounded-lg hover:bg-slate-700">
+                     🔍-
+                 </button>
+                 <button onclick="imageResetZoom()" class="bg-slate-800 text-white px-3 py-2 rounded-lg hover:bg-slate-700">
+                     🔄 Reset
+                 </button>
+             </div>
+             
+             <!-- Titre de l'Image -->
+             <div id="imageModalTitle" class="absolute top-20 left-4 bg-blue-600 text-white px-3 py-2 rounded-lg z-10">
+                 Image 3D
+             </div>
+             
+             <!-- Image avec Zoom -->
+             <div id="imageModalContainer" class="relative overflow-hidden rounded-lg max-w-full max-h-full">
+                 <img id="imageModalImage" src="" alt="Image 3D" 
+                      class="max-w-none transition-transform duration-300 cursor-move" 
+                      style="transform: scale(1); transform-origin: center;">
+             </div>
+         </div>
+     </div>
+
+     <style>
+         .nav-tab {
+             @apply px-3 py-2 text-sm font-medium rounded-md transition-colors;
+             @apply text-slate-400 hover:text-white hover:bg-slate-700;
+         }
+         .nav-tab.active {
+             @apply text-white bg-blue-600;
+         }
+         
+         
+     </style>
+
+           <script>
+
+         // JavaScript pour le modal de la Zone Résidentielle
+         let zoneCurrentZoom = 1;
+         let zoneIsDragging = false;
+         let zoneStartX, zoneStartY, zoneTranslateX = 0, zoneTranslateY = 0;
+         
+         function openZoneZoomModal() {
+             document.getElementById('zoneZoomModal').classList.remove('hidden');
+             document.body.style.overflow = 'hidden';
+             zoneResetZoom();
+         }
+         
+         function closeZoneZoomModal() {
+             document.getElementById('zoneZoomModal').classList.add('hidden');
+             document.body.style.overflow = 'auto';
+         }
+         
+         function zoneZoomIn() {
+             zoneCurrentZoom = Math.min(zoneCurrentZoom * 1.2, 5);
+             zoneUpdateZoom();
+         }
+         
+         function zoneZoomOut() {
+             zoneCurrentZoom = Math.max(zoneCurrentZoom / 1.2, 0.5);
+             zoneUpdateZoom();
+         }
+         
+         function zoneResetZoom() {
+             zoneCurrentZoom = 1;
+             zoneTranslateX = 0;
+             zoneTranslateY = 0;
+             zoneUpdateZoom();
+         }
+         
+         function zoneUpdateZoom() {
+             const image = document.getElementById('zoneZoomImage');
+             image.style.transform = `scale(${zoneCurrentZoom}) translate(${zoneTranslateX}px, ${zoneTranslateY}px)`;
+         }
+         
+         // JavaScript pour le modal générique des images 3D
+         let imageCurrentZoom = 1;
+         let imageIsDragging = false;
+         let imageStartX, imageStartY, imageTranslateX = 0, imageTranslateY = 0;
+         
+         function openImageModal(imageSrc, title) {
+             document.getElementById('imageModalImage').src = imageSrc;
+             document.getElementById('imageModalTitle').textContent = title;
+             document.getElementById('imageModal').classList.remove('hidden');
+             document.body.style.overflow = 'hidden';
+             imageResetZoom();
+         }
+         
+         function closeImageModal() {
+             document.getElementById('imageModal').classList.add('hidden');
+             document.body.style.overflow = 'auto';
+         }
+         
+         function imageZoomIn() {
+             imageCurrentZoom = Math.min(imageCurrentZoom * 1.2, 5);
+             imageUpdateZoom();
+         }
+         
+         function imageZoomOut() {
+             imageCurrentZoom = Math.max(imageCurrentZoom / 1.2, 0.5);
+             imageUpdateZoom();
+         }
+         
+         function imageResetZoom() {
+             imageCurrentZoom = 1;
+             imageTranslateX = 0;
+             imageTranslateY = 0;
+             imageUpdateZoom();
+         }
+         
+         function imageUpdateZoom() {
+             const image = document.getElementById('imageModalImage');
+             image.style.transform = `scale(${imageCurrentZoom}) translate(${imageTranslateX}px, ${imageTranslateY}px)`;
+         }
+         
+         // Gestion du drag pour déplacer l'image de la zone
+         document.addEventListener('DOMContentLoaded', function() {
+             const zoneImage = document.getElementById('zoneZoomImage');
+             const imageModalImage = document.getElementById('imageModalImage');
+             
+             zoneImage.addEventListener('mousedown', function(e) {
+                 if (zoneCurrentZoom > 1) {
+                     zoneIsDragging = true;
+                     zoneStartX = e.clientX - zoneTranslateX;
+                     zoneStartY = e.clientY - zoneTranslateY;
+                     zoneImage.style.cursor = 'grabbing';
+                 }
+             });
+             
+             imageModalImage.addEventListener('mousedown', function(e) {
+                 if (imageCurrentZoom > 1) {
+                     imageIsDragging = true;
+                     imageStartX = e.clientX - imageTranslateX;
+                     imageStartY = e.clientY - imageTranslateY;
+                     imageModalImage.style.cursor = 'grabbing';
+                 }
+             });
+             
+             document.addEventListener('mousemove', function(e) {
+                 if (zoneIsDragging) {
+                     zoneTranslateX = e.clientX - zoneStartX;
+                     zoneTranslateY = e.clientY - zoneStartY;
+                     zoneUpdateZoom();
+                 }
+                 if (imageIsDragging) {
+                     imageTranslateX = e.clientX - imageStartX;
+                     imageTranslateY = e.clientY - imageStartY;
+                     imageUpdateZoom();
+                 }
+             });
+             
+             document.addEventListener('mouseup', function() {
+                 zoneIsDragging = false;
+                 imageIsDragging = false;
+                 zoneImage.style.cursor = 'grab';
+                 imageModalImage.style.cursor = 'grab';
+             });
+             
+             // Fermer les modals avec Escape
+             document.addEventListener('keydown', function(e) {
+                 if (e.key === 'Escape') {
+                     closeZoneZoomModal();
+                     closeImageModal();
+                 }
+             });
+         });
+     </script>
+ </body>
+ </html>
+rit zones poutes toutes les zones 
+e
